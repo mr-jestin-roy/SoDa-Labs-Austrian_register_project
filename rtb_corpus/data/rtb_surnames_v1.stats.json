@@ -1,0 +1,40 @@
+{
+ "version": "1",
+ "built": "2026-12-01 00:23:48",
+ "sources": {
+  "master_RTB_1_Aach-Berlichingen_mapped.csv": "8024ce0a023819371adc80c42c0c2ead01eb3b26962e52d79e5151f1a6224dfe",
+  "master_RTB_2_Berlin-Dotterwies_mapped.csv": "4902ebc6804337c645da90136aa2177feb5596cc89d8c75c7ac411d80d38d9fb",
+  "master_RTB_3_Drachhausen-Kaprun_mapped.csv": "dc99b390726c7747a48cf380307bd25c25ed4b4f39ad6f58923e5886b3ccccb1",
+  "master_RTB_4_Karbow-Quittainen_mapped.csv": "4fc04c54af1554dd215fb206c56bad06398e46507d9de769dcbc7e11f750e284",
+  "master_RTB_5_Raab-Zygry_mapped.csv": "117e7b0dd3dd1048fc51bad964fb02194b2e75f830c4367b88551899ab3a0d5b",
+  "ocr_variant_map.tsv": "63e0b852406808afcbd51009940711ede18779b440d3713a2e1f3c0d20705cf6"
+ },
+ "stats": {
+  "rows_total": 1883448,
+  "rows_with_surname": 1077448,
+  "rows_institution_filtered": 19992,
+  "per_volume": {
+   "1": 138192,
+   "2": 350119,
+   "3": 506329,
+   "4": 493160,
+   "5": 395648
+  },
+  "distinct_raw_surnames": 179018,
+  "distinct_canonical_surnames": 174977,
+  "variants_merged": 4041,
+  "regions": 18966,
+  "styria_regions": 381,
+  "austria_regions": 2259,
+  "styria_rows": 3290,
+  "styria_surnames": 2202,
+  "canonical_freq_ge": {
+   "1": 174977,
+   "2": 81675,
+   "3": 55430,
+   "5": 33582,
+   "10": 16262,
+   "50": 2697
+  }
+ }
+}

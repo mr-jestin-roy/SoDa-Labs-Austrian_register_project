@@ -4,3 +4,24 @@
 .DS_store
 /Austrian Dataset - Althofen Parish records
 /test_images/batch_outputs
+
+# Python caches and local environments
+__pycache__/
+/venv
+/Phase 2 Parish Pernegg/.venv_spreads
+
+# Local config (may hold credentials)
+/config
+
+# RTB corpus database: 181 MB, rebuilt from RTB_mapped by rtb_corpus/build.py
+/rtb_corpus/data/*.sqlite
+
+# Pipeline working state (status DBs, parsed JSON); deliverables live in out/
+/Phase 2 Parish Pernegg/run_*/work/
+/Graz-Seckau OCR/vm_snapshot/*/work/
+/Graz-Seckau OCR/vm_snapshot/*/halves/
+
+# Census crawl working files (80 MB inventory cache; rebuilt by crawl_inventory.py)
+/Matricula Österreich Mapping/austria_census/work/inventory.jsonl
+/Matricula Österreich Mapping/austria_census/work/inventory_failures.jsonl
+/Matricula Österreich Mapping/austria_census/work_inventory.log
