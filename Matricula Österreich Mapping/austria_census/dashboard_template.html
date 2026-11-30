@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matricula Austria · non-index registers 1900–1938</title>
+<style>
+:root{--bg:#f7f6f2;--fg:#1f2328;--mut:#6b7280;--card:#fff;--bd:#d9d6cc;--link:#cfcabd;
+--done:#cdebd5;--doneS:#2e8b57;--todo:#f6d0cc;--todoS:#e2a49d;--col:#3d5a98}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8e6e0;--mut:#9aa0a6;--card:#1e2125;--bd:#33373d;--link:#3e434a;
+--done:#24533a;--doneS:#5fd08e;--todo:#5a2c2a;--todoS:#b5615a;--col:#8fa9e0}}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,sans-serif}
+header{position:fixed;top:0;left:0;right:0;min-height:58px;display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:var(--card);border-bottom:1px solid var(--bd);z-index:3}
+header h1{font-size:15px;margin:0 6px 0 0}
+.lg{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-size:13px}.sw{width:12px;height:12px;border-radius:50%}
+input[type=search]{padding:6px 8px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);min-width:200px;font:inherit;font-size:13px}
+button,label.tg{padding:5px 9px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);cursor:pointer;font:inherit;font-size:13px;display:inline-flex;gap:5px;align-items:center}
+aside{position:fixed;top:58px;left:0;bottom:0;width:380px;overflow:auto;background:var(--card);border-right:1px solid var(--bd);padding:14px}
+aside h2{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kp div{border:1px solid var(--bd);border-radius:6px;padding:8px}
+.kp b{display:block;font-size:19px;font-variant-numeric:tabular-nums}.kp span{font-size:11.5px;color:var(--mut)}
+.bar{height:10px;border-radius:5px;background:var(--todo);border:1px solid var(--todoS);overflow:hidden}.bar i{display:block;height:100%;background:var(--doneS)}
+.big{margin-top:10px}.big .bar{height:14px}.big p{margin:4px 0 0;font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:5px 4px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:middle}
+th{color:var(--mut);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--bg)}td .bar{width:70px;height:8px}
+.sub{color:var(--mut);font-size:11px}
+main{position:fixed;top:58px;left:380px;right:0;bottom:0}svg{width:100%;height:100%;display:block}
+text{fill:var(--fg);font-size:11px;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+.lnk{fill:none;stroke:var(--link);stroke-width:1.2px}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font-size:12px;display:none;max-width:340px;z-index:4;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+#note{font-size:12px;color:var(--mut);margin-top:12px}
+@media (max-width:860px){header{height:auto;position:static}aside{position:static;width:auto}main{position:relative;left:0;top:0;height:85vh}}
+</style></head><body>
+<header><h1>Matricula Österreich · non-index registers 1900–1938</h1>
+<span class="lg"><span class="sw" style="background:var(--done);border:2px solid var(--doneS)"></span>completed</span>
+<span class="lg"><span class="sw" style="background:var(--todo)"></span>not yet</span>
+<input id="q" type="search" placeholder="find parish or archival ID">
+<button id="collapse">Collapse</button><button id="expand">Expand dioceses</button>
+<label class="tg"><input type="checkbox" id="hide0" checked>hide parishes with no books</label>
+<label class="tg"><input type="checkbox" id="onlyDone">only parishes with completed books</label>
+</header>
+<aside><div class="kp" id="kp"></div><div class="big" id="big"></div>
+<h2>Dioceses and collections</h2><table id="tbl"></table><div id="note"></div></aside>
+<main><svg></svg></main><div id="tip"></div>
+<!--D3-->
+<script>
+function fitTop(){if(innerWidth<=860)return;const h=document.querySelector("header").offsetHeight+"px";document.querySelector("aside").style.top=h;document.querySelector("main").style.top=h}
+fitTop();addEventListener("resize",fitTop);
+const D=/*DATA*/null, fmt=d3.format(","), pct=d3.format(".1%");
+const K=D.k;
+const kp=[["dioceses",D.c.length],["parishes",d3.sum(D.c,c=>c.c.length)],["parishes with books",d3.sum(D.c,c=>c.c.filter(p=>p.k.non_index_books).length)],
+ ["non-index books",K.non_index_books],["completed",K.non_index_completed],["remaining",K.non_index_remaining]];
+d3.select("#kp").selectAll("div").data(kp).join("div").html(d=>`<b>${fmt(d[1])}</b><span>${d[0]}</span>`);
+const share=K.non_index_books?K.non_index_completed/K.non_index_books:0;
+d3.select("#big").html(`<div class="bar"><i style="width:${Math.max(share*100,share?0.6:0)}%"></i></div><p>${pct(share)} of non-index books completed · ${fmt(K.index_books)} index books counted, not shown</p>`);
+const rows=[...D.c].sort((a,b)=>b.k.non_index_books-a.k.non_index_books);
+const tb=d3.select("#tbl");tb.append("tr").html('<th>Diocese / collection</th><th class=n>Parishes</th><th class=n>Books</th><th class=n>Done</th><th></th>');
+tb.selectAll("tr.row").data(rows).join("tr").attr("class","row").html(c=>{const s=c.k.non_index_books?c.k.non_index_completed/c.k.non_index_books:0;
+ return `<td>${c.n}<div class=sub>${c.t}</div></td><td class=n>${fmt(c.c.length)}</td><td class=n>${fmt(c.k.non_index_books)}</td><td class=n>${fmt(c.k.non_index_completed)}</td><td><div class="bar"><i style="width:${s*100}%"></i></div></td>`}).on("click",(e,c)=>focusCol(c.n));
+d3.select("#note").html("Books = non-index registers whose date range overlaps 1900–1938. Completed = listed in completed_books.csv. Circle size follows the number of non-index books. Click a circle to open or close it; click a book to open it on Matricula.");
+
+const tip=d3.select("#tip"),svg=d3.select("svg"),g=svg.append("g");
+const zoom=d3.zoom().scaleExtent([.03,3]).on("zoom",e=>g.attr("transform",e.transform));svg.call(zoom);
+const r=d3.scaleSqrt().domain([0,600]).range([4,22]).clamp(true);
+const arc=d3.arc();
+let root,uid=0;
+let Q="";
+function hit(p){if(!Q)return true;return p.n.toLowerCase().includes(Q)||p.b.some(b=>b[0].toLowerCase()===Q)}
+function build(){const h0=d3.select("#hide0").property("checked"),od=d3.select("#onlyDone").property("checked");
+ return {name:D.n,kind:"country",k:D.k,children:D.c.map(c=>({name:c.n,kind:"diocese",t:c.t,k:c.k,url:c.u,
+  children:c.c.filter(p=>(!h0||p.k.non_index_books)&&(!od||p.k.non_index_completed)&&hit(p)).map(p=>({name:p.n,kind:"parish",k:p.k,url:p.u,
+   children:p.b.map(b=>({name:b[0],kind:"book",type:b[1],dates:b[2],done:b[3],url:b[4]}))}))}))}}
+function init(){g.selectAll("*").remove();const data=build();
+ if(Q)data.children=data.children.filter(c=>c.children.length);
+ root=d3.hierarchy(data,d=>d.children&&d.children.length?d.children:null);root.x0=0;root.y0=0;
+ const nHits=d3.sum(root.children||[],c=>(c.children||[]).length);
+ root.descendants().forEach(d=>{d.id=++uid;const keepOpen=Q&&(d.depth===1||(d.depth===2&&nHits<=12));if(d.depth>=1&&d.children&&!keepOpen){d._children=d.children;d.children=null}});
+ update(root);home()}
+function frac(d){const k=d.data.k;return k&&k.non_index_books?k.non_index_completed/k.non_index_books:0}
+function rad(d){return d.data.kind==="book"?5:d.data.kind==="country"?10:r(d.data.k.non_index_books)}
+function label(d){const x=d.data;if(x.kind==="book")return `${x.name} · ${x.type} · ${x.dates}`;
+ if(x.kind==="country")return `${x.name} · ${fmt(x.k.non_index_books)} books`;
+ return `${x.name} · ${fmt(x.k.non_index_completed)}/${fmt(x.k.non_index_books)}`}
+function update(src){d3.tree().nodeSize([18,280]).separation((a,b)=>a.parent===b.parent?1:1.3)(root);
+ const nodes=root.descendants(),links=root.links();
+ const node=g.selectAll("g.nd").data(nodes,d=>d.id);
+ const ne=node.enter().append("g").attr("class","nd").attr("transform",`translate(${src.y0||0},${src.x0||0})`).style("cursor","pointer")
+  .on("click",(e,d)=>{if(d.data.kind==="book"){window.open(d.data.url,"_blank","noopener");return}tog(d);update(d)})
+  .on("mousemove",(e,d)=>tip.style("display","block").style("left",(e.clientX+14)+"px").style("top",(e.clientY+10)+"px").html(tipHtml(d)))
+  .on("mouseleave",()=>tip.style("display","none"));
+ ne.append("circle").attr("class","bg");ne.append("path").attr("class","pr");ne.append("text").attr("dy","0.32em");
+ const nu=ne.merge(node);
+ nu.transition().duration(250).attr("transform",d=>`translate(${d.y},${d.x})`);
+ nu.select("circle.bg").attr("r",rad).attr("fill",d=>d.data.kind==="book"?(d.data.done?"var(--done)":"var(--todo)"):(frac(d)===1?"var(--done)":"var(--todo)"))
+  .attr("stroke",d=>d.data.kind==="book"?(d.data.done?"var(--doneS)":"none"):(frac(d)===1?"var(--doneS)":"var(--todoS)"))
+  .attr("stroke-width",d=>d.data.kind==="book"?(d.data.done?2:0):1.2)
+  .attr("stroke-dasharray",d=>(d._children&&d._children.length)?null:(d.data.kind==="book"?null:"2 2"));
+ nu.select("path.pr").attr("d",d=>{const f=frac(d);if(d.data.kind==="book"||f===0||f===1)return null;const R=rad(d);return arc({innerRadius:R-2.5,outerRadius:R+1,startAngle:0,endAngle:2*Math.PI*f})}).attr("fill","var(--doneS)");
+ nu.select("text").attr("x",d=>rad(d)+5).text(label);
+ node.exit().remove();
+ const lk=g.selectAll("path.lnk").data(links,d=>d.target.id);
+ lk.enter().insert("path","g").attr("class","lnk").merge(lk).transition().duration(250).attr("d",d3.linkHorizontal().x(d=>d.y).y(d=>d.x));
+ lk.exit().remove();nodes.forEach(d=>{d.x0=d.x;d.y0=d.y})}
+function tipHtml(d){const x=d.data;
+ if(x.kind==="book")return `<b>${x.name}</b> · archival ID<br>${x.type} · ${x.dates}<br>${x.done?"<b>completed</b>":"not yet"} · ${d.parent.data.name}`;
+ const k=x.k;return `<b>${x.name}</b>${x.t?"<br>"+x.t:""}<br>${fmt(k.non_index_books)} non-index books · ${fmt(k.non_index_completed)} completed · ${fmt(k.non_index_remaining)} remaining<br><span style="color:var(--mut)">${fmt(k.index_books)} index books (not shown)</span>`}
+function tog(d){if(d.children){d._children=d.children;d.children=null}else{d.children=d._children;d._children=null}}
+function home(){svg.call(zoom.transform,d3.zoomIdentity.translate(50,svg.node().clientHeight/2).scale(.85))}
+function collapse(){root.children&&root.children.forEach(c=>{if(c.children){c._children=c.children;c.children=null}});update(root);home()}
+function focusCol(n){collapse();const c=root.children.find(x=>x.data.name===n);if(!c||!c._children)return;tog(c);update(c);
+ svg.transition().call(zoom.transform,d3.zoomIdentity.translate(50,svg.node().clientHeight/2-c.x*.8).scale(.8))}
+d3.select("#collapse").on("click",collapse);
+d3.select("#expand").on("click",()=>{root.children.forEach(c=>{if(!c.children&&c._children){c.children=c._children;c._children=null}});update(root);svg.call(zoom.transform,d3.zoomIdentity.translate(50,40).scale(.3))});
+d3.selectAll("#hide0,#onlyDone").on("change",init);
+d3.select("#q").on("input",function(){const q=this.value.trim().toLowerCase();if(q.length&&q.length<3)return;Q=q;init()});
+init();
+</script></body></html>

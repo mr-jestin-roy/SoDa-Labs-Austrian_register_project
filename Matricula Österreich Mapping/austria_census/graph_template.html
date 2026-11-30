@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matricula Austria · registers 1900–1938</title>
+<style>
+:root{--bg:#f7f6f2;--fg:#1f2328;--mut:#6b7280;--card:#fff;--bd:#d9d6cc;--col:#3d5a98;--par:#7a7f78;--idx:#c0602d;--reg:#2e7d5b;--link:#c9c5b8}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8e6e0;--mut:#9aa0a6;--card:#1e2125;--bd:#33373d;--col:#8fa9e0;--par:#a3a9a0;--idx:#e8925f;--reg:#5cc495;--link:#3e434a}}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,sans-serif}
+#bar{position:fixed;top:0;left:0;right:0;display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--bd);z-index:3}
+#bar h1{font-size:15px;margin:0 6px 0 0}
+.chip{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-size:13px}.dot{width:11px;height:11px;border-radius:50%}
+input[type=search]{padding:6px 8px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);min-width:220px}
+button,label.tg{padding:6px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);cursor:pointer;font:inherit;font-size:13px}
+#side{position:fixed;top:56px;left:0;bottom:0;width:360px;overflow:auto;background:var(--card);border-right:1px solid var(--bd);padding:14px;z-index:2}
+#side h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 0 6px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kp div{border:1px solid var(--bd);border-radius:6px;padding:8px}.kp b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kp span{font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:5px 4px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--bg)}
+#main{position:fixed;top:56px;left:360px;right:0;bottom:0}
+svg{width:100%;height:100%}
+text{fill:var(--fg);font-size:11px;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+.lnk{fill:none;stroke:var(--link);stroke-width:1.2px}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font-size:12px;display:none;max-width:340px;z-index:4;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+#note{font-size:12px;color:var(--mut);margin-top:12px}
+@media (max-width:820px){#side{position:static;width:auto;margin-top:96px;border-right:0}#main{position:relative;left:0;top:0;height:80vh}}
+</style></head><body>
+<div id="bar"><h1>Matricula · Österreich · registers overlapping 1900–1938</h1>
+<span class="chip"><span class="dot" style="background:var(--col)"></span>collection</span>
+<span class="chip"><span class="dot" style="background:var(--par)"></span>parish</span>
+<span class="chip"><span class="dot" style="background:var(--reg)"></span>register book</span>
+<span class="chip"><span class="dot" style="background:var(--idx)"></span>index book</span>
+<input id="q" type="search" placeholder="search parish or archival ID (signature)">
+<button id="collapse">Collapse all</button><button id="expand">Expand collections</button>
+<label class="tg"><input type="checkbox" id="hide0" checked> hide parishes with 0 books</label>
+</div>
+<aside id="side"><div class="kp" id="kp"></div><h2>Per collection</h2><table id="tbl"></table><div id="note"></div></aside>
+<div id="main"><svg></svg></div><div id="tip"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+function fitTop(){if(innerWidth<=820)return;const h=document.getElementById("bar").offsetHeight+"px";document.getElementById("side").style.top=h;document.getElementById("main").style.top=h}
+fitTop();addEventListener("resize",fitTop);
+const DATA=/*DATA*/null, SUM=/*SUMMARY*/null, BASE="https://data.matricula-online.eu/de/oesterreich/";
+const fmt=d3.format(",");
+// ---- side panel ----
+const kp=[["collections",SUM.collections],["parishes",SUM.parishes],["books 1900–1938",SUM.books_1900_1938],["parishes with books",SUM.parishes_with_1900_1938_books],["register books",SUM.non_index_books],["index books",SUM.index_books]];
+d3.select("#kp").selectAll("div").data(kp).join("div").html(d=>`<b>${fmt(d[1])}</b><span>${d[0]}</span>`);
+DATA.c.forEach(c=>{c.parishes=c.c.length;c.books=d3.sum(c.c,p=>p.c.length);c.idx=d3.sum(c.c,p=>d3.sum(p.c,b=>b[3]));c.withb=c.c.filter(p=>p.c.length).length});
+const rows=[...DATA.c].sort((a,b)=>b.books-a.books);
+const tb=d3.select("#tbl");tb.append("tr").html('<th>Collection</th><th class=n>Parishes</th><th class=n>Books</th><th class=n>Index</th>');
+tb.selectAll("tr.row").data(rows).join("tr").attr("class","row").html(c=>`<td>${c.n}<br><span style="color:var(--mut)">${c.k}</span></td><td class=n>${fmt(c.parishes)}</td><td class=n>${fmt(c.books)}</td><td class=n>${fmt(c.idx)}</td>`).on("click",(e,c)=>focusCollection(c.n));
+d3.select("#note").html(`Rule: a book counts when its date range overlaps 1900–1938 (start ≤ 1938 and end ≥ 1900). ${fmt(SUM.undated_books_excluded)} undated books excluded. Index = register type starting “Index”. Click a book to open it on Matricula.`);
+// ---- tree ----
+const tip=d3.select("#tip"),svg=d3.select("svg"),g=svg.append("g");
+const zoom=d3.zoom().scaleExtent([.05,3]).on("zoom",e=>g.attr("transform",e.transform));svg.call(zoom);
+function build(){
+  const hide=d3.select("#hide0").property("checked");
+  return {name:DATA.n,kind:"country",children:DATA.c.map(c=>({name:c.n,kind:"collection",k:c.k,s:c.s,books:c.books,idx:c.idx,
+    children:c.c.filter(p=>!hide||p.c.length).map(p=>({name:p.n,kind:"parish",slug:p.u,books:p.c.length,idx:d3.sum(p.c,b=>b[3]),
+      children:p.c.map(b=>({name:b[0],kind:"book",type:b[1],dates:b[2],isIdx:b[3],path:b[4]}))}))}))};
+}
+let root,uid=0;
+function init(){
+  root=d3.hierarchy(build(),d=>d.children&&d.children.length?d.children:null);root.x0=0;root.y0=0;
+  root.descendants().forEach(d=>{d.id=++uid;if(d.depth>=1&&d.children){d._children=d.children;d.children=null}});
+  update(root);center();
+}
+function col(d){return d.data.kind==="collection"?"var(--col)":d.data.kind==="parish"?"var(--par)":d.data.kind==="book"?(d.data.isIdx?"var(--idx)":"var(--reg)"):"var(--fg)"}
+function label(d){const x=d.data;if(x.kind==="collection")return `${x.name} · ${fmt(x.books)}`;if(x.kind==="parish")return `${x.name} · ${x.books}`;if(x.kind==="book")return `${x.name} · ${x.type} · ${x.dates}`;return x.name}
+function update(src){
+  const tree=d3.tree().nodeSize([16,260]);tree(root);
+  const nodes=root.descendants(),links=root.links();
+  const node=g.selectAll("g.nd").data(nodes,d=>d.id);
+  const ne=node.enter().append("g").attr("class","nd").attr("transform",`translate(${src.y0||0},${src.x0||0})`).style("cursor","pointer")
+    .on("click",(e,d)=>{if(d.data.kind==="book"){window.open(BASE+pathOf(d),"_blank");return}toggle(d);update(d)})
+    .on("mousemove",(e,d)=>{tip.style("display","block").style("left",(e.clientX+14)+"px").style("top",(e.clientY+10)+"px").html(tipHtml(d))})
+    .on("mouseleave",()=>tip.style("display","none"));
+  ne.append("circle").attr("r",d=>d.data.kind==="book"?3.5:d.data.kind==="parish"?4.5:6);
+  ne.append("text").attr("dy","0.32em").attr("x",9);
+  const nu=ne.merge(node);
+  nu.transition().duration(250).attr("transform",d=>`translate(${d.y},${d.x})`);
+  nu.select("circle").attr("fill",d=>(d._children&&d._children.length)?col(d):"var(--card)").attr("stroke",col).attr("stroke-width",1.6);
+  nu.select("text").text(label);
+  node.exit().remove();
+  const lk=g.selectAll("path.lnk").data(links,d=>d.target.id);
+  lk.enter().insert("path","g").attr("class","lnk").merge(lk).transition().duration(250).attr("d",d3.linkHorizontal().x(d=>d.y).y(d=>d.x));
+  lk.exit().remove();
+  nodes.forEach(d=>{d.x0=d.x;d.y0=d.y});
+}
+function pathOf(d){const p=d.parent,c=p.parent;return `${c.data.s}/${p.data.slug}/${d.data.path}/`}
+function tipHtml(d){const x=d.data;
+  if(x.kind==="book")return `<b>${x.name}</b> (archival ID)<br>${x.type}<br>${x.dates}<br><span style="color:var(--mut)">${x.isIdx?"index book":"register book"} · ${d.parent.data.name}</span>`;
+  if(x.kind==="parish")return `<b>${x.name}</b><br>${x.books} books 1900–1938 (${x.idx} index, ${x.books-x.idx} register)`;
+  if(x.kind==="collection")return `<b>${x.name}</b><br>${x.k}<br>${fmt(x.books)} books · ${fmt(x.idx)} index`;
+  return `<b>${x.name}</b>`}
+function toggle(d){if(d.children){d._children=d.children;d.children=null}else{d.children=d._children;d._children=null}}
+function center(){const w=svg.node().clientWidth,h=svg.node().clientHeight;svg.call(zoom.transform,d3.zoomIdentity.translate(40,h/2).scale(.9))}
+function collapseAll(){root.children.forEach(c=>{if(c.children){c._children=c.children;c.children=null}});update(root);center()}
+function focusCollection(name){collapseAll();const c=root.children.find(x=>x.data.name===name);if(c){toggle(c);update(c);svg.transition().call(zoom.transform,d3.zoomIdentity.translate(40,svg.node().clientHeight/2-c.x*.8).scale(.8))}}
+d3.select("#collapse").on("click",collapseAll);
+d3.select("#expand").on("click",()=>{root.children.forEach(c=>{if(!c.children){c.children=c._children;c._children=null}});update(root);svg.call(zoom.transform,d3.zoomIdentity.translate(40,40).scale(.25))});
+d3.select("#hide0").on("change",()=>{g.selectAll("*").remove();init()});
+d3.select("#q").on("change",function(){const q=this.value.trim().toLowerCase();if(!q)return;collapseAll();let hits=0,first=null;
+  root.children.forEach(c=>{(c._children||c.children||[]).forEach(p=>{const pm=p.data.name.toLowerCase().includes(q);const bs=(p._children||p.children||[]).filter(b=>b.data.name.toLowerCase()===q||b.data.name.toLowerCase().startsWith(q+" "));
+    if(pm||bs.length){hits++;if(hits>40)return;if(!c.children){c.children=c._children;c._children=null}if(bs.length&&!p.children){p.children=p._children;p._children=null}first=first||p}})});
+  update(root);if(first)svg.transition().call(zoom.transform,d3.zoomIdentity.translate(40-first.y*.8+300,svg.node().clientHeight/2-first.x*.8).scale(.8));});
+init();
+</script></body></html>
