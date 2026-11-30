@@ -1,0 +1,217 @@
+{
+ "audit": {
+  "12876": {
+   "labels": 136,
+   "spreads": 134,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 136
+  },
+  "12877": {
+   "labels": 247,
+   "spreads": 245,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 247
+  },
+  "12878": {
+   "labels": 286,
+   "spreads": 284,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 286
+  },
+  "12880": {
+   "labels": 77,
+   "spreads": 75,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 77
+  },
+  "8788": {
+   "labels": 239,
+   "spreads": 237,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 239
+  },
+  "8791": {
+   "labels": 231,
+   "spreads": 229,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 231
+  }
+ },
+ "timings": {
+  "build_s": 15.7,
+  "book_workbooks_s": 1.1,
+  "verify_s": 12.0
+ },
+ "books": [
+  {
+   "sig": "12876",
+   "book": "12876 Trauungsbuch 6 1912-1938",
+   "type": "marriage",
+   "images": 136,
+   "spread_files": 134,
+   "single_pages": 2,
+   "aligned": 79,
+   "needs_review": 55,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 404,
+   "verify_failed": 0,
+   "surname_items": 1500,
+   "surname_items_placed": 1500
+  },
+  {
+   "sig": "12877",
+   "book": "12877 Taufbuch 7 1881-1905",
+   "type": "baptism",
+   "images": 247,
+   "spread_files": 245,
+   "single_pages": 2,
+   "aligned": 196,
+   "needs_review": 49,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 1435,
+   "verify_failed": 0,
+   "surname_items": 4177,
+   "surname_items_placed": 4177
+  },
+  {
+   "sig": "12878",
+   "book": "12878 Taufbuch 8 1906-1927",
+   "type": "baptism",
+   "images": 286,
+   "spread_files": 284,
+   "single_pages": 2,
+   "aligned": 220,
+   "needs_review": 64,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 1376,
+   "verify_failed": 0,
+   "surname_items": 4186,
+   "surname_items_placed": 4186
+  },
+  {
+   "sig": "12880",
+   "book": "12880 Sterbebuch 6 1912-1938",
+   "type": "death",
+   "images": 77,
+   "spread_files": 75,
+   "single_pages": 2,
+   "aligned": 72,
+   "needs_review": 3,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 823,
+   "verify_failed": 0,
+   "surname_items": 796,
+   "surname_items_placed": 796
+  },
+  {
+   "sig": "8788",
+   "book": "8788 Trauungsbuch 5 1856-1911",
+   "type": "marriage_old",
+   "images": 239,
+   "spread_files": 237,
+   "single_pages": 2,
+   "aligned": 178,
+   "needs_review": 59,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 643,
+   "verify_failed": 0,
+   "surname_items": 553,
+   "surname_items_placed": 553
+  },
+  {
+   "sig": "8791",
+   "book": "8791 Sterbebuch 5 1847-1911",
+   "type": "death_mid",
+   "images": 231,
+   "spread_files": 229,
+   "single_pages": 2,
+   "aligned": 225,
+   "needs_review": 4,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 3243,
+   "verify_failed": 0,
+   "surname_items": 2687,
+   "surname_items_placed": 2687
+  }
+ ],
+ "coverage": [
+  {
+   "sig": "12876",
+   "type": "marriage",
+   "table_cells": 7445,
+   "mapped": 7371,
+   "unmapped": 74,
+   "mapped_pct": 99.01,
+   "files_with_unmapped": 21,
+   "files": 136,
+   "halves_without_table": 0
+  },
+  {
+   "sig": "12877",
+   "type": "baptism",
+   "table_cells": 22913,
+   "mapped": 21417,
+   "unmapped": 1496,
+   "mapped_pct": 93.47,
+   "files_with_unmapped": 87,
+   "files": 247,
+   "halves_without_table": 10
+  },
+  {
+   "sig": "12878",
+   "type": "baptism",
+   "table_cells": 19474,
+   "mapped": 18836,
+   "unmapped": 638,
+   "mapped_pct": 96.72,
+   "files_with_unmapped": 75,
+   "files": 286,
+   "halves_without_table": 11
+  },
+  {
+   "sig": "12880",
+   "type": "death",
+   "table_cells": 9394,
+   "mapped": 9366,
+   "unmapped": 28,
+   "mapped_pct": 99.7,
+   "files_with_unmapped": 5,
+   "files": 77,
+   "halves_without_table": 1
+  },
+  {
+   "sig": "8788",
+   "type": "marriage_old",
+   "table_cells": 10720,
+   "mapped": 10595,
+   "unmapped": 125,
+   "mapped_pct": 98.83,
+   "files_with_unmapped": 31,
+   "files": 239,
+   "halves_without_table": 1
+  },
+  {
+   "sig": "8791",
+   "type": "death_mid",
+   "table_cells": 35362,
+   "mapped": 35014,
+   "unmapped": 348,
+   "mapped_pct": 99.02,
+   "files_with_unmapped": 15,
+   "files": 231,
+   "halves_without_table": 2
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "generated": "2026-11-30 14:31:55",
+ "books": [
+  {
+   "signature": "16295",
+   "book": "16295 Taufbuch 3 1876-1938",
+   "images": 77,
+   "halves": 152,
+   "halves_done": 152,
+   "rows": 1043,
+   "flagged_first_pass": 89,
+   "flagged_after_retry": 14,
+   "rows_to_review": 744,
+   "missing": 0,
+   "tokens": 409260,
+   "ocr_wall_h": 0.153,
+   "pages_per_h": 496.7
+  },
+  {
+   "signature": "16298",
+   "book": "16298 Trauungsbuch 3 C 1877-1938",
+   "images": 59,
+   "halves": 116,
+   "halves_done": 116,
+   "rows": 949,
+   "flagged_first_pass": 21,
+   "flagged_after_retry": 9,
+   "rows_to_review": 736,
+   "missing": 0,
+   "tokens": 215703,
+   "ocr_wall_h": 0.106,
+   "pages_per_h": 548.4
+  },
+  {
+   "signature": "16302",
+   "book": "16302 Sterbebuch 2 B 1808-1900",
+   "images": 86,
+   "halves": 170,
+   "halves_done": 170,
+   "rows": 1068,
+   "flagged_first_pass": 18,
+   "flagged_after_retry": 6,
+   "rows_to_review": 570,
+   "missing": 0,
+   "tokens": 258828,
+   "ocr_wall_h": 0.072,
+   "pages_per_h": 1182.5
+  },
+  {
+   "signature": "16300",
+   "book": "16300 Sterbebuch 3 C 1901-1938",
+   "images": 23,
+   "halves": 44,
+   "halves_done": 44,
+   "rows": 296,
+   "flagged_first_pass": 4,
+   "flagged_after_retry": 3,
+   "rows_to_review": 143,
+   "missing": 0,
+   "tokens": 72595,
+   "ocr_wall_h": 0.042,
+   "pages_per_h": 528.5
+  }
+ ],
+ "totals": {
+  "images": 245,
+  "halves": 482,
+  "halves_done": 482,
+  "rows": 3356,
+  "flagged_first_pass": 132,
+  "flagged_after_retry": 32,
+  "rows_to_review": 2193,
+  "missing": 0
+ },
+ "review_counts": {
+  "half-page issues": 149,
+  "filler rows p>0.5": 1184,
+  "RTB name suggestions": 1428,
+  "date-range violations": 174,
+  "missing or skipped": 0,
+  "per-book summary": 4
+ }
+}

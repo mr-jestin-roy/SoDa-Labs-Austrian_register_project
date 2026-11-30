@@ -1,0 +1,149 @@
+{
+ "audit": {
+  "16295": {
+   "labels": 77,
+   "spreads": 75,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 77
+  },
+  "16298": {
+   "labels": 59,
+   "spreads": 57,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 59
+  },
+  "16300": {
+   "labels": 23,
+   "spreads": 21,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 23
+  },
+  "16302": {
+   "labels": 86,
+   "spreads": 84,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 86
+  }
+ },
+ "timings": {
+  "build_s": 2.4,
+  "book_workbooks_s": 0.1,
+  "verify_s": 1.5
+ },
+ "books": [
+  {
+   "sig": "16295",
+   "book": "16295 Taufbuch 3 1876-1938",
+   "type": "baptism",
+   "images": 77,
+   "spread_files": 75,
+   "single_pages": 2,
+   "aligned": 51,
+   "needs_review": 24,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 295,
+   "verify_failed": 0,
+   "surname_items": 898,
+   "surname_items_placed": 898
+  },
+  {
+   "sig": "16298",
+   "book": "16298 Trauungsbuch 3 C 1877-1938",
+   "type": "marriage",
+   "images": 59,
+   "spread_files": 57,
+   "single_pages": 2,
+   "aligned": 37,
+   "needs_review": 20,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 77,
+   "verify_failed": 0,
+   "surname_items": 279,
+   "surname_items_placed": 279
+  },
+  {
+   "sig": "16300",
+   "book": "16300 Sterbebuch 3 C 1901-1938",
+   "type": "death",
+   "images": 23,
+   "spread_files": 21,
+   "single_pages": 2,
+   "aligned": 20,
+   "needs_review": 1,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 141,
+   "verify_failed": 0,
+   "surname_items": 148,
+   "surname_items_placed": 148
+  },
+  {
+   "sig": "16302",
+   "book": "16302 Sterbebuch 2 B 1808-1900",
+   "type": "death_old",
+   "images": 86,
+   "spread_files": 84,
+   "single_pages": 2,
+   "aligned": 79,
+   "needs_review": 5,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 721,
+   "verify_failed": 0,
+   "surname_items": 668,
+   "surname_items_placed": 668
+  }
+ ],
+ "coverage": [
+  {
+   "sig": "16295",
+   "type": "baptism",
+   "table_cells": 4966,
+   "mapped": 4746,
+   "unmapped": 220,
+   "mapped_pct": 95.57,
+   "files_with_unmapped": 24,
+   "files": 77,
+   "halves_without_table": 9
+  },
+  {
+   "sig": "16298",
+   "type": "marriage",
+   "table_cells": 1880,
+   "mapped": 1856,
+   "unmapped": 24,
+   "mapped_pct": 98.72,
+   "files_with_unmapped": 9,
+   "files": 59,
+   "halves_without_table": 0
+  },
+  {
+   "sig": "16300",
+   "type": "death",
+   "table_cells": 1741,
+   "mapped": 1738,
+   "unmapped": 3,
+   "mapped_pct": 99.83,
+   "files_with_unmapped": 2,
+   "files": 23,
+   "halves_without_table": 2
+  },
+  {
+   "sig": "16302",
+   "type": "death_old",
+   "table_cells": 6669,
+   "mapped": 6658,
+   "unmapped": 11,
+   "mapped_pct": 99.84,
+   "files_with_unmapped": 4,
+   "files": 86,
+   "halves_without_table": 1
+  }
+ ]
+}

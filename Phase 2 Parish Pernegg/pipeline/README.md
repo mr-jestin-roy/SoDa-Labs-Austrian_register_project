@@ -65,11 +65,18 @@ python3 pipeline/spread_merge.py --parish roethelstein --sync     # pull that pa
 Other parishes read `Graz-Seckau OCR/vm_snapshot/<slug>/out/xlsx/<book>/` and
 `.../out/surnames_v2/books/*_<book>_surnames.csv`, and write `.../out/xlsx_spreads/`. Book types and
 year ranges come from `books_1900_1938.csv`. A missing surname CSV only leaves those columns empty.
+Outside Pernegg only non-index books are in scope; index books are left out of the build and the QA.
 Pernegg writes to `run_2026-11-30/out/xlsx_spreads/`. Needs only `openpyxl`.
 
 Outputs: `<sig>/<label>.xlsx` (sheets `Entries`, verbatim `Left_Page` / `Right_Page`, `Column_map`,
 `Text blocks`), `<sig>/_book_<sig>_all_spreads.xlsx`, `<parish>_parish_all_books.xlsx` (a sheet per
-book, surname dictionary, QA), `QA_spread_report.csv`, `QA_book_summary.csv`, `mapping_coverage.csv`.
+book, surname dictionary, QA), `QA_spread_report.csv`, `QA_book_summary.csv`, `mapping_coverage.csv`, and `QA_verification_<parish>.csv` (per book: spreads
+expected from the raw manifest + state db vs files present, both halves, canonical header, cells lost,
+surname IDs matching their OCR cell, aligned / needs_review, one-line verdict). A book whose halves
+carry the older death form ("Zeit des Sterbens", e.g. Roethelstein 16302) or the older marriage form
+(no Post-Nr., e.g. St. Dionysen 9407) or the 12-column death form (Breitenau 8791) gets that form's
+columns. `form_check` in the verification report warns when a book's usual table width does not match
+the chosen form; look at the columns of any new parish before relying on them.
 
 - Layout: baptism / marriage L + R side by side; death entries stacked with a `side` column; index
   one row per name (`Register, Name, Datum, Seite`).

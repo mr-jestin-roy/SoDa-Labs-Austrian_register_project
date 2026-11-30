@@ -1,0 +1,4524 @@
+{
+ "totals": {
+  "raw_images_in_manifest": 1540,
+  "halves_expected": 3059,
+  "halves_in_state": 3060,
+  "xlsx_present": 3059,
+  "xlsx_header_only_or_empty": 45,
+  "flagged_halves_after_retry": 182,
+  "surname_occurrences": 30503,
+  "stoplist_removals": 3092,
+  "copydown_pages": 308,
+  "raw_missing_at_source": [
+   "12276: Seite 264 (K) (failed: <HTTPError 404: 'Not Found'>)"
+  ]
+ },
+ "books": [
+  {
+   "book": "8708",
+   "title": "8708 Taufbuch 7 1882-1900",
+   "raw_images_in_manifest": 202,
+   "raw_missing_at_source": [],
+   "halves_expected": 402,
+   "halves_in_state": 402,
+   "state_status": {
+    "written": 402
+   },
+   "xlsx_present": 402,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 2,
+   "flagged_halves_after_retry": 16,
+   "flagged_list": [
+    "Seite 10_R: text_blocks",
+    "Seite 18_R: token_loop",
+    "Seite 25_R: truncated, token_loop",
+    "Seite 33_R: text_blocks",
+    "Seite 39_R: truncated, token_loop",
+    "Seite 43_R: truncated",
+    "Seite 50_R: text_blocks",
+    "Seite 67_R: truncated",
+    "Seite 85_L: truncated, empty_cell_loop, repeated_rows",
+    "Seite 87_L: truncated, empty_cell_loop",
+    "Seite 100_L: truncated, empty_cell_loop",
+    "Seite 134_L: truncated, empty_cell_loop",
+    "Seite 137_R: text_blocks",
+    "Seite 143_L: truncated, empty_cell_loop",
+    "Seite 168_L: truncated, empty_cell_loop",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 3532,
+   "stoplist_removals": 408,
+   "copydown_pages": 0,
+   "outcomes": {
+    "attested": 2493,
+    "new_or_rare": 927,
+    "possible_misread": 112
+   }
+  },
+  {
+   "book": "12276",
+   "title": "12276 Taufbuch 8 1901-1924",
+   "raw_images_in_manifest": 306,
+   "raw_missing_at_source": [
+    "Seite 264 (K) (failed: <HTTPError 404: 'Not Found'>)"
+   ],
+   "halves_expected": 608,
+   "halves_in_state": 609,
+   "state_status": {
+    "written": 608,
+    "missing": 1
+   },
+   "xlsx_present": 608,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 0,
+   "flagged_halves_after_retry": 21,
+   "flagged_list": [
+    "Seite 3_L: truncated, empty_cell_loop",
+    "Seite 22_R: text_blocks",
+    "Seite 32_R: text_blocks",
+    "Seite 35_L: truncated, empty_cell_loop",
+    "Seite 40_R: text_blocks",
+    "Seite 50_L: truncated, repeated_rows",
+    "Seite 50_R: text_blocks",
+    "Seite 66_L: truncated, empty_cell_loop",
+    "Seite 70_R: text_blocks",
+    "Seite 93_R: text_blocks",
+    "Seite 127_R: truncated",
+    "Seite 162_R: truncated",
+    "Seite 163_R: truncated, token_loop",
+    "Seite 172_L: truncated, empty_cell_loop",
+    "Seite 180_L: truncated",
+    "Seite 239_L: truncated",
+    "Seite 242_L: truncated, empty_cell_loop",
+    "Seite 252_R: truncated, empty_cell_loop",
+    "Seite 254_L: truncated, empty_cell_loop",
+    "Seite 292 (K)_L: truncated, token_loop",
+    "Seite 300 (K)_R: text_blocks"
+   ],
+   "surname_occurrences": 5088,
+   "stoplist_removals": 534,
+   "copydown_pages": 0,
+   "outcomes": {
+    "new_or_rare": 1410,
+    "attested": 3418,
+    "possible_misread": 260
+   }
+  },
+  {
+   "book": "6346-TB-09",
+   "title": "6346-TB-09 Taufbuch 9 1925-1938",
+   "raw_images_in_manifest": 18,
+   "raw_missing_at_source": [],
+   "halves_expected": 34,
+   "halves_in_state": 34,
+   "state_status": {
+    "written": 34
+   },
+   "xlsx_present": 34,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 0,
+   "flagged_halves_after_retry": 0,
+   "flagged_list": [],
+   "surname_occurrences": 192,
+   "stoplist_removals": 30,
+   "copydown_pages": 0,
+   "outcomes": {
+    "attested": 142,
+    "new_or_rare": 45,
+    "possible_misread": 5
+   }
+  },
+  {
+   "book": "11197",
+   "title": "11197 Trauungsbuch 6 1886-1921",
+   "raw_images_in_manifest": 400,
+   "raw_missing_at_source": [],
+   "halves_expected": 798,
+   "halves_in_state": 798,
+   "state_status": {
+    "written": 798
+   },
+   "xlsx_present": 798,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 1,
+   "flagged_halves_after_retry": 35,
+   "flagged_list": [
+    "Seite 5_L: truncated, empty_cell_loop",
+    "Seite 39_L: truncated, empty_cell_loop",
+    "Seite 60_L: truncated, empty_cell_loop",
+    "Seite 97_L: truncated",
+    "Seite 112_L: truncated, empty_cell_loop",
+    "Seite 133_L: truncated, empty_cell_loop",
+    "Seite 203_L: truncated, empty_cell_loop",
+    "Seite 220_L: truncated, empty_cell_loop",
+    "Seite 230_L: truncated, empty_cell_loop",
+    "Seite 235_R: truncated, empty_cell_loop",
+    "Seite 265_L: truncated, token_loop",
+    "Seite 295_L: truncated, empty_cell_loop",
+    "Seite 300_R: truncated, empty_cell_loop",
+    "Seite 302_R: truncated, empty_cell_loop",
+    "Seite 304_R: truncated, empty_cell_loop",
+    "Seite 306_R: truncated, empty_cell_loop",
+    "Seite 308_R: truncated, empty_cell_loop",
+    "Seite 309_R: truncated, empty_cell_loop",
+    "Seite 310_R: truncated, empty_cell_loop",
+    "Seite 315_R: truncated, empty_cell_loop",
+    "Seite 320_R: truncated, empty_cell_loop",
+    "Seite 323_R: truncated, empty_cell_loop",
+    "Seite 325_R: truncated, empty_cell_loop",
+    "Seite 329_L: truncated, empty_cell_loop",
+    "Seite 329_R: truncated, empty_cell_loop",
+    "Seite 333_L: truncated, empty_cell_loop",
+    "Seite 341_R: truncated, empty_cell_loop",
+    "Seite 345_L: truncated, empty_cell_loop",
+    "Seite 356_R: truncated, empty_cell_loop",
+    "Seite 358_R: truncated, empty_cell_loop",
+    "Seite 367_L: truncated, empty_cell_loop",
+    "Seite 372_R: truncated, empty_cell_loop",
+    "Seite 376_R: truncated, empty_cell_loop",
+    "Seite 392_R: truncated, empty_cell_loop",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 2068,
+   "stoplist_removals": 508,
+   "copydown_pages": 0,
+   "outcomes": {
+    "attested": 1120,
+    "new_or_rare": 866,
+    "possible_misread": 82
+   }
+  },
+  {
+   "book": "12287",
+   "title": "12287 Trauungsbuch 7 1921-1938",
+   "raw_images_in_manifest": 171,
+   "raw_missing_at_source": [],
+   "halves_expected": 340,
+   "halves_in_state": 340,
+   "state_status": {
+    "written": 340
+   },
+   "xlsx_present": 340,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 0,
+   "flagged_halves_after_retry": 6,
+   "flagged_list": [
+    "Seite 8_L: truncated, empty_cell_loop",
+    "Seite 25_R: truncated, empty_cell_loop",
+    "Seite 26_R: truncated, empty_cell_loop",
+    "Seite 27_R: truncated, empty_cell_loop",
+    "Seite 28_R: truncated, empty_cell_loop",
+    "Seite 141_R: truncated, empty_cell_loop"
+   ],
+   "surname_occurrences": 1529,
+   "stoplist_removals": 388,
+   "copydown_pages": 0,
+   "outcomes": {
+    "attested": 854,
+    "new_or_rare": 618,
+    "possible_misread": 57
+   }
+  },
+  {
+   "book": "8758",
+   "title": "8758 Sterbebuch 6 1894-1938",
+   "raw_images_in_manifest": 200,
+   "raw_missing_at_source": [],
+   "halves_expected": 397,
+   "halves_in_state": 397,
+   "state_status": {
+    "written": 397
+   },
+   "xlsx_present": 397,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 0,
+   "flagged_halves_after_retry": 10,
+   "flagged_list": [
+    "Seite 73-74_R: truncated",
+    "Seite 155-156_R: truncated, token_loop",
+    "Seite 181-182_R: truncated, token_loop",
+    "Seite 201-202_L: truncated, empty_cell_loop",
+    "Seite 257-258_R: truncated, empty_cell_loop",
+    "Seite 316-317_R: truncated, empty_cell_loop",
+    "Seite 330-331_L: truncated, empty_cell_loop",
+    "Seite 354-355_R: truncated, empty_cell_loop",
+    "Seite 358-359_R: truncated, empty_cell_loop",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 1892,
+   "stoplist_removals": 169,
+   "copydown_pages": 0,
+   "outcomes": {
+    "new_or_rare": 721,
+    "attested": 1096,
+    "possible_misread": 75
+   }
+  },
+  {
+   "book": "8762",
+   "title": "8762 Taufindex 1892-1938",
+   "raw_images_in_manifest": 81,
+   "raw_missing_at_source": [],
+   "halves_expected": 160,
+   "halves_in_state": 160,
+   "state_status": {
+    "written": 160
+   },
+   "xlsx_present": 160,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 14,
+   "flagged_halves_after_retry": 30,
+   "flagged_list": [
+    "Index B_L: text_blocks",
+    "Index C_L: text_blocks",
+    "Index D_L: text_blocks",
+    "Index E_L: text_blocks",
+    "Index F_L: text_blocks",
+    "Index G_L: text_blocks",
+    "Index G (2)_L: text_blocks",
+    "Index H_L: text_blocks",
+    "Index H (3)_L: text_blocks",
+    "Index J_L: text_blocks",
+    "Index L_L: text_blocks",
+    "Index M_L: text_blocks",
+    "Index M (2)_L: truncated, empty_cell_loop",
+    "Index M (4)_L: text_blocks",
+    "Index N_L: text_blocks",
+    "Index O_L: text_blocks",
+    "Index P_L: text_blocks",
+    "Index P (3)_L: text_blocks",
+    "Index R_L: text_blocks",
+    "Index R (3)_L: text_blocks",
+    "Index SCH_L: text_blocks",
+    "Index ST_L: text_blocks",
+    "Index ST (2)_R: text_blocks",
+    "Index T_L: text_blocks",
+    "Index U_L: text_blocks",
+    "Index V_L: text_blocks",
+    "Index V_R: text_blocks",
+    "Index W_L: text_blocks",
+    "Index Z_L: text_blocks",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 5446,
+   "stoplist_removals": 338,
+   "copydown_pages": 101,
+   "outcomes": {
+    "new_or_rare": 1445,
+    "attested": 3283,
+    "possible_misread": 718
+   }
+  },
+  {
+   "book": "8766",
+   "title": "8766 Trauungsindex 1892-1938",
+   "raw_images_in_manifest": 81,
+   "raw_missing_at_source": [],
+   "halves_expected": 160,
+   "halves_in_state": 160,
+   "state_status": {
+    "written": 160
+   },
+   "xlsx_present": 160,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 14,
+   "flagged_halves_after_retry": 33,
+   "flagged_list": [
+    "Index B_L: text_blocks",
+    "Index C_L: text_blocks",
+    "Index D_L: text_blocks",
+    "Index E_L: text_blocks",
+    "Index F_L: text_blocks",
+    "Index F (2)_R: text_blocks",
+    "Index G_L: text_blocks",
+    "Index H_L: text_blocks",
+    "Index H (4)_L: text_blocks",
+    "Index H (6)_L: truncated",
+    "Index J_L: text_blocks",
+    "Index K (4)_L: text_blocks",
+    "Index L_L: text_blocks",
+    "Index M_L: text_blocks",
+    "Index M (2)_L: truncated, empty_cell_loop",
+    "Index M (4)_L: text_blocks",
+    "Index N_L: text_blocks",
+    "Index O_L: text_blocks",
+    "Index P_L: text_blocks",
+    "Index P_R: text_blocks",
+    "Index P (3)_L: text_blocks",
+    "Index R_L: text_blocks",
+    "Index S_L: text_blocks",
+    "Index S (2)_R: text_blocks",
+    "Index SCH_L: text_blocks",
+    "Index ST_L: text_blocks",
+    "Index T_L: text_blocks",
+    "Index U_L: text_blocks",
+    "Index V_L: text_blocks",
+    "Index V_R: truncated, empty_cell_loop",
+    "Index W_L: text_blocks",
+    "Index Z_L: text_blocks",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 5405,
+   "stoplist_removals": 351,
+   "copydown_pages": 105,
+   "outcomes": {
+    "new_or_rare": 1399,
+    "attested": 3254,
+    "possible_misread": 752
+   }
+  },
+  {
+   "book": "8769",
+   "title": "8769 Sterbeindex 1892-1938",
+   "raw_images_in_manifest": 81,
+   "raw_missing_at_source": [],
+   "halves_expected": 160,
+   "halves_in_state": 160,
+   "state_status": {
+    "written": 160
+   },
+   "xlsx_present": 160,
+   "xlsx_missing": [],
+   "xlsx_unreadable": [],
+   "xlsx_header_only_or_empty": 14,
+   "flagged_halves_after_retry": 31,
+   "flagged_list": [
+    "Index B_L: text_blocks",
+    "Index C_L: text_blocks",
+    "Index D_L: text_blocks",
+    "Index E_L: text_blocks",
+    "Index F_L: text_blocks",
+    "Index G_L: text_blocks",
+    "Index H_L: text_blocks",
+    "Index H (4)_L: text_blocks",
+    "Index J_L: text_blocks",
+    "Index L_L: text_blocks",
+    "Index M_L: text_blocks",
+    "Index M (2)_L: truncated, empty_cell_loop",
+    "Index M (4)_L: text_blocks",
+    "Index N_L: text_blocks",
+    "Index O_L: text_blocks",
+    "Index P_L: text_blocks",
+    "Index P_R: text_blocks",
+    "Index R_L: text_blocks",
+    "Index S_L: text_blocks",
+    "Index S (2)_R: text_blocks",
+    "Index SCH_L: text_blocks",
+    "Index ST_L: text_blocks",
+    "Index ST (2)_L: text_blocks",
+    "Index ST (2)_R: text_blocks",
+    "Index T_L: text_blocks",
+    "Index U_L: text_blocks",
+    "Index V_L: text_blocks",
+    "Index V_R: text_blocks",
+    "Index W_L: text_blocks",
+    "Index Z_L: text_blocks",
+    "Ende_F: text_blocks"
+   ],
+   "surname_occurrences": 5351,
+   "stoplist_removals": 366,
+   "copydown_pages": 102,
+   "outcomes": {
+    "attested": 3202,
+    "possible_misread": 753,
+    "new_or_rare": 1396
+   }
+  }
+ ],
+ "copydown": [
+  {
+   "book": "8762",
+   "half": "Index A (2)_L",
+   "form": "Ablasser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index A (2)_R",
+   "form": "Ablaser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index A (3)_L",
+   "form": "Ablasser",
+   "repeat_runs": 5
+  },
+  {
+   "book": "8762",
+   "half": "Index A (3)_L",
+   "form": "Ablasse",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index A (3)_L",
+   "form": "Auer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index A (3)_L",
+   "form": "Aigner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index A_R",
+   "form": "Absenger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index A_R",
+   "form": "Ablaser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index A_R",
+   "form": "Ablasser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index B (2)_L",
+   "form": "Bogensberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (2)_L",
+   "form": "Baier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (2)_R",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_L",
+   "form": "Bruckgraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_L",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_L",
+   "form": "Buigne",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_R",
+   "form": "Berger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_R",
+   "form": "Bauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (3)_R",
+   "form": "Brugggraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (4)_L",
+   "form": "Giverka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B (4)_R",
+   "form": "Postijancic",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B_R",
+   "form": "Bauer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index B_R",
+   "form": "Bethler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index B_R",
+   "form": "Barcsa",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index C (2)_L",
+   "form": "Linibulk",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index C_R",
+   "form": "Lizey",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index C_R",
+   "form": "Cella",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index C_R",
+   "form": "Eizey",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index C_R",
+   "form": "Contesor",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index D (2)_L",
+   "form": "John",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index D (2)_R",
+   "form": "Perler",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index D (2)_R",
+   "form": "Diregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index D_R",
+   "form": "Drasel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index D_R",
+   "form": "Dietmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (2)_L",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8762",
+   "half": "Index E (2)_L",
+   "form": "Liebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (2)_L",
+   "form": "Ellinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (2)_R",
+   "form": "Zibisberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (2)_R",
+   "form": "Eggenschmitt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_L",
+   "form": "Ebner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_L",
+   "form": "Eglauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_L",
+   "form": "Enengel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_L",
+   "form": "Egger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_R",
+   "form": "Ehgartner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_R",
+   "form": "Engelmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_R",
+   "form": "Egger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E (3)_R",
+   "form": "Ellinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index E_R",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8762",
+   "half": "Index E_R",
+   "form": "Eder",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index F (2)_R",
+   "form": "Fuchsbechler",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index F (2)_R",
+   "form": "Fiala",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index F (3)_L",
+   "form": "Fuchsbiechler",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index F (4)_L",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index F (4)_R",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index F (4)_R",
+   "form": "Feistl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index F (4)_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index F_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index F_R",
+   "form": "Fröller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (2)_R",
+   "form": "Graßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (3)_L",
+   "form": "Grill",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (3)_L",
+   "form": "Graf",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (3)_L",
+   "form": "Großegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (3)_R",
+   "form": "Guster",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (4)_L",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (4)_R",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (4)_R",
+   "form": "Arsel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G (4)_R",
+   "form": "Grabberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G_R",
+   "form": "Grafsegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index G_R",
+   "form": "Grossegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (2)_R",
+   "form": "Hammerl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (2)_R",
+   "form": "Habert",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (2)_R",
+   "form": "Hirtler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (2)_R",
+   "form": "Häider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (3)_R",
+   "form": "Häuselhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (4)_L",
+   "form": "Häuselhofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index H (4)_L",
+   "form": "Hauwer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index H (4)_L",
+   "form": "Huetmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (4)_L",
+   "form": "Muterer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (5)_L",
+   "form": "Hebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (5)_L",
+   "form": "Hirschmanner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (5)_L",
+   "form": "Höller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (5)_R",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (5)_R",
+   "form": "Höfer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (6)_R",
+   "form": "Hoffmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (6)_R",
+   "form": "Harras",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (6)_R",
+   "form": "Harter",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H (6)_R",
+   "form": "Hölzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index H_R",
+   "form": "Haasmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index J (2)_L",
+   "form": "Jandell",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index J (2)_L",
+   "form": "Jabstraibitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index J (2)_R",
+   "form": "Jobstairbitzer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index J (2)_R",
+   "form": "Jörgl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (2)_L",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (2)_L",
+   "form": "Kraschitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (2)_R",
+   "form": "Kraschiker",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (2)_R",
+   "form": "Hogler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (5)_R",
+   "form": "König",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (5)_R",
+   "form": "Köck",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (5)_R",
+   "form": "Kroll",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K (6)_R",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index K_R",
+   "form": "Kern",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_L",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_L",
+   "form": "Lueger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_L",
+   "form": "Lachner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_L",
+   "form": "Lese",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_L",
+   "form": "Leitner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (2)_R",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (3)_R",
+   "form": "Lehofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (3)_R",
+   "form": "Lürsig",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (3)_R",
+   "form": "Lercher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (4)_L",
+   "form": "Lehofe",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (4)_L",
+   "form": "Lachner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (4)_R",
+   "form": "Lichtenegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L (4)_R",
+   "form": "Leitner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index L (4)_R",
+   "form": "Lammer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L_R",
+   "form": "Lengauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L_R",
+   "form": "Lassacher",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index L_R",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L_R",
+   "form": "Lindner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index L_R",
+   "form": "Luttenberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M (3)_L",
+   "form": "Macher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M (3)_L",
+   "form": "Handt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M (3)_L",
+   "form": "Mandt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M (4)_R",
+   "form": "Masha",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M (4)_R",
+   "form": "Mandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M_R",
+   "form": "Maurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M_R",
+   "form": "Mandel",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8762",
+   "half": "Index M_R",
+   "form": "Mader",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index M_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index N (2)_L",
+   "form": "Neubauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index N (2)_R",
+   "form": "Nagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index N (2)_R",
+   "form": "Nicshy",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index N (2)_R",
+   "form": "Nagy",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index N_R",
+   "form": "Niederdorfser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index O (2)_L",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index O (2)_L",
+   "form": "Obermayer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index O (2)_L",
+   "form": "Orthaber",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index O (2)_R",
+   "form": "Orthaber",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index O_R",
+   "form": "Orthaber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index O_R",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_L",
+   "form": "Preimer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_L",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_L",
+   "form": "Polack",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_L",
+   "form": "Puregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_R",
+   "form": "Gaar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_R",
+   "form": "Greiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (2)_R",
+   "form": "Pichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (3)_R",
+   "form": "Pürstl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (4)_L",
+   "form": "Saar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index P (4)_L",
+   "form": "Papst",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (4)_L",
+   "form": "Peintinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (4)_R",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (4)_R",
+   "form": "Pischely",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P (5)_L",
+   "form": "Piwerka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P_R",
+   "form": "Priell",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P_R",
+   "form": "Pichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index P_R",
+   "form": "Prechtler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_L",
+   "form": "Rammer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_L",
+   "form": "Riedl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_L",
+   "form": "Remesch",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_L",
+   "form": "Rabl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_L",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (2)_R",
+   "form": "Hinnerhofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index R (3)_R",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (3)_R",
+   "form": "Reicher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R (4)_R",
+   "form": "Riedel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index R_R",
+   "form": "Rechberger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index R_R",
+   "form": "Reibenbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S (2)_L",
+   "form": "Sommer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index S (2)_L",
+   "form": "Seribel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S (3)_L",
+   "form": "Siegel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S (3)_L",
+   "form": "Seiler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S (3)_R",
+   "form": "Sonnleitner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S (3)_R",
+   "form": "Sollgruber",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index S (3)_R",
+   "form": "Sarkletti",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (2)_L",
+   "form": "Schweiger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (2)_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (2)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (3)_L",
+   "form": "Schundler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (3)_R",
+   "form": "Schwinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (3)_R",
+   "form": "Schweizer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (3)_R",
+   "form": "Schreut",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (3)_R",
+   "form": "Scheiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (4)_L",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (4)_L",
+   "form": "Schwangler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (4)_L",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (4)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH (4)_R",
+   "form": "Schimagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index SCH_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (2)_L",
+   "form": "Stochreiter",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (2)_L",
+   "form": "Strafeyger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (3)_L",
+   "form": "Steiner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (3)_L",
+   "form": "Straßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (3)_L",
+   "form": "Steinitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (3)_R",
+   "form": "Steiner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index ST (3)_R",
+   "form": "Stengz",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST_R",
+   "form": "Strassegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST_R",
+   "form": "Hengge",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index ST_R",
+   "form": "Steiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index S_R",
+   "form": "Laurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T (3)_L",
+   "form": "Frieb",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8762",
+   "half": "Index T (3)_L",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T (3)_R",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T (3)_R",
+   "form": "Pharmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T_R",
+   "form": "Troyer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T_R",
+   "form": "Thonhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index T_R",
+   "form": "Tenner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index U_R",
+   "form": "Uhl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index U_R",
+   "form": "Unbekannt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (2)_L",
+   "form": "Weninger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index W (2)_L",
+   "form": "Wendner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (2)_R",
+   "form": "Wentner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (2)_R",
+   "form": "Weizenbichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (2)_R",
+   "form": "Wegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (3)_L",
+   "form": "Wohlscheider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index W (3)_R",
+   "form": "Wieser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index W_R",
+   "form": "Wendner",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index W_R",
+   "form": "Wohlfeith",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (2)_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_L",
+   "form": "Zink",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_L",
+   "form": "Zirbisegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_L",
+   "form": "Zöhreer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_R",
+   "form": "Linterl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z (3)_R",
+   "form": "Zottler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8762",
+   "half": "Index Z_R",
+   "form": "Link",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8762",
+   "half": "Index Z_R",
+   "form": "Lagay",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A (2)_L",
+   "form": "Ablasser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index A (2)_R",
+   "form": "Ablaser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index A (3)_L",
+   "form": "Ablasser",
+   "repeat_runs": 5
+  },
+  {
+   "book": "8766",
+   "half": "Index A (3)_L",
+   "form": "Auer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A (3)_L",
+   "form": "Arzberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A (3)_L",
+   "form": "Ablasse",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A_R",
+   "form": "Ablaser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A_R",
+   "form": "Aldrian",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index A_R",
+   "form": "Ablasser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (2)_L",
+   "form": "Bogensberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (2)_L",
+   "form": "Baier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (3)_L",
+   "form": "Bruckgraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (3)_L",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (3)_L",
+   "form": "Buigne",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (3)_R",
+   "form": "Berger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (3)_R",
+   "form": "Brugggraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (4)_L",
+   "form": "Giverka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B (4)_R",
+   "form": "Postijancic",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B_R",
+   "form": "Bauer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index B_R",
+   "form": "Bethler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index B_R",
+   "form": "Barcsa",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index C (2)_L",
+   "form": "Linnibulk",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index C_R",
+   "form": "Eizey",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index C_R",
+   "form": "Cella",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index C_R",
+   "form": "Contesor",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index D (2)_L",
+   "form": "John",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index D (2)_R",
+   "form": "Derler",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index D (2)_R",
+   "form": "Düregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index D_R",
+   "form": "Drasel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index D_R",
+   "form": "Dietmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (2)_L",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8766",
+   "half": "Index E (2)_L",
+   "form": "Liebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (2)_L",
+   "form": "Ellinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (2)_R",
+   "form": "Zibisberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (2)_R",
+   "form": "Eggenschmidt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_L",
+   "form": "Ebner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_L",
+   "form": "Eglauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_L",
+   "form": "Emangel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_L",
+   "form": "Egger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_R",
+   "form": "Ehgartner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E (3)_R",
+   "form": "Engelmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index E_R",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8766",
+   "half": "Index E_R",
+   "form": "Diedlberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (3)_L",
+   "form": "Fuchsbiechler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index F (3)_R",
+   "form": "Fuchsbechler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (4)_L",
+   "form": "Feistl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (4)_L",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (4)_R",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (4)_R",
+   "form": "Feistl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index F (4)_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index F_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index F_R",
+   "form": "Fröller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (2)_L",
+   "form": "Grafsegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (2)_L",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (2)_R",
+   "form": "Graßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (3)_L",
+   "form": "Grill",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (3)_L",
+   "form": "Graf",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (3)_L",
+   "form": "Großegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (3)_R",
+   "form": "Guster",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (3)_R",
+   "form": "Grobegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (4)_L",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (4)_R",
+   "form": "Arsel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (4)_R",
+   "form": "Graudl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G (4)_R",
+   "form": "Grabberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G_R",
+   "form": "Grafsegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index G_R",
+   "form": "Grossegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (2)_R",
+   "form": "Hammerl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (2)_R",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (2)_R",
+   "form": "Hirtler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (2)_R",
+   "form": "Häider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (3)_L",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (3)_R",
+   "form": "Häuselhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (3)_R",
+   "form": "Horn",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (5)_L",
+   "form": "Hebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (5)_L",
+   "form": "Hirschmanner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (5)_L",
+   "form": "Höller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (5)_R",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (5)_R",
+   "form": "Holzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (6)_R",
+   "form": "Harter",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H (6)_R",
+   "form": "Hölzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index H_R",
+   "form": "Haasmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index J (2)_L",
+   "form": "Jobstraibitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index J (2)_L",
+   "form": "Jandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index J (2)_R",
+   "form": "Jobstairbitzer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index J (2)_R",
+   "form": "Jörgl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (2)_L",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (2)_L",
+   "form": "Kraschitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (2)_R",
+   "form": "Kraschiker",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (5)_R",
+   "form": "König",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (5)_R",
+   "form": "Kroll",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (5)_R",
+   "form": "Köck",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K (6)_R",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K_R",
+   "form": "Kern",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index K_R",
+   "form": "Karrer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (2)_L",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (2)_L",
+   "form": "Lueger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (2)_L",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (2)_L",
+   "form": "Lese",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (2)_R",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (3)_L",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (3)_R",
+   "form": "Lehofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index L (3)_R",
+   "form": "Lürsij",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (3)_R",
+   "form": "Lercher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (4)_L",
+   "form": "Lehofe",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (4)_L",
+   "form": "Lachner",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index L (4)_R",
+   "form": "Lichtenegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L (4)_R",
+   "form": "Leitner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index L (4)_R",
+   "form": "Lammer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L_R",
+   "form": "Lengauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L_R",
+   "form": "Lassacher",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index L_R",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L_R",
+   "form": "Lindner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index L_R",
+   "form": "Luttenberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (3)_L",
+   "form": "Macher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (3)_L",
+   "form": "Mandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (3)_R",
+   "form": "Handt",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index M (3)_R",
+   "form": "Mandl",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index M (4)_R",
+   "form": "Masha",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (4)_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (4)_R",
+   "form": "Möstl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (4)_R",
+   "form": "Mandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M (4)_R",
+   "form": "Mitteregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M_R",
+   "form": "Maurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M_R",
+   "form": "Mandel",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8766",
+   "half": "Index M_R",
+   "form": "Mader",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index M_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index N (2)_L",
+   "form": "Neubauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index N (2)_R",
+   "form": "Nagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index N (2)_R",
+   "form": "Nichky",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index N (2)_R",
+   "form": "Nagy",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index N_R",
+   "form": "Niederdorfer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index O (2)_L",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index O (2)_L",
+   "form": "Obermayer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index O (2)_L",
+   "form": "Orthaber",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index O (2)_R",
+   "form": "Orthaber",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index O_R",
+   "form": "Orthaber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index O_R",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_L",
+   "form": "Preimer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_L",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_L",
+   "form": "Polack",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_L",
+   "form": "Puregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_R",
+   "form": "Gaar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_R",
+   "form": "Greiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (2)_R",
+   "form": "Pichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (4)_L",
+   "form": "Pacar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index P (4)_L",
+   "form": "Papst",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (4)_L",
+   "form": "Peintinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (4)_R",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (4)_R",
+   "form": "Pischely",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (5)_L",
+   "form": "Piwerka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index P (5)_R",
+   "form": "Prinz",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_L",
+   "form": "Rammer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_L",
+   "form": "Riedl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_L",
+   "form": "Remesch",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_L",
+   "form": "Rabl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_L",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (2)_R",
+   "form": "Hinnerhofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index R (3)_L",
+   "form": "Rappold",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (3)_L",
+   "form": "Rinnuhofen",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (3)_L",
+   "form": "Rizavec",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R (3)_R",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index R_R",
+   "form": "Rechberger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index R_R",
+   "form": "Reibenbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (2)_L",
+   "form": "Sommer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index S (2)_L",
+   "form": "Seribel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (3)_L",
+   "form": "Siegel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (3)_L",
+   "form": "Sollgruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (3)_L",
+   "form": "Seiler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (3)_R",
+   "form": "Sonnleitner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S (3)_R",
+   "form": "Follgruber",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (2)_L",
+   "form": "Schweiger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (2)_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (2)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (3)_L",
+   "form": "Schundler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (3)_R",
+   "form": "Schwinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (3)_R",
+   "form": "Schweizer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (3)_R",
+   "form": "Schreut",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (3)_R",
+   "form": "Scheiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (4)_L",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (4)_L",
+   "form": "Schwangler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (4)_L",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (4)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH (4)_R",
+   "form": "Schinagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index SCH_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_L",
+   "form": "Krafsegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_L",
+   "form": "Leinacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_L",
+   "form": "Hengy",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_R",
+   "form": "Strassegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_R",
+   "form": "Hengge",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (2)_R",
+   "form": "Steinacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (3)_L",
+   "form": "Straßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (3)_L",
+   "form": "Steinitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (3)_L",
+   "form": "Steiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (3)_R",
+   "form": "Steiner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index ST (3)_R",
+   "form": "Stengz",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST_R",
+   "form": "Strassegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index ST_R",
+   "form": "Kengg",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index ST_R",
+   "form": "Steiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index S_R",
+   "form": "Saurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T (3)_L",
+   "form": "Frieb",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8766",
+   "half": "Index T (3)_L",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T (3)_R",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T (3)_R",
+   "form": "Pharmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T_R",
+   "form": "Troyer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T_R",
+   "form": "Thonhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index T_R",
+   "form": "Tenner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index U_R",
+   "form": "Uhlf",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index U_R",
+   "form": "Überleitner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index V_R",
+   "form": "Vorauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W (2)_L",
+   "form": "Weninger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index W (2)_L",
+   "form": "Wendner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W (2)_R",
+   "form": "Wentner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W (2)_R",
+   "form": "Weizenbichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W (3)_L",
+   "form": "Wohlscheider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W (3)_R",
+   "form": "Wieser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index W_R",
+   "form": "Wendner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index W_R",
+   "form": "Wohlfecht",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (2)_L",
+   "form": "Kirbisegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (2)_L",
+   "form": "Zierer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (2)_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_L",
+   "form": "Zink",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_L",
+   "form": "Lirbisegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_L",
+   "form": "Zöhreer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_R",
+   "form": "Zinterl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z (3)_R",
+   "form": "Zottler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8766",
+   "half": "Index Z_R",
+   "form": "Link",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8766",
+   "half": "Index Z_R",
+   "form": "Lagay",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index A (2)_L",
+   "form": "Ablasser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index A (2)_R",
+   "form": "Ablaser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index A (3)_L",
+   "form": "Ablasser",
+   "repeat_runs": 5
+  },
+  {
+   "book": "8769",
+   "half": "Index A (3)_L",
+   "form": "Ablasse",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index A (3)_L",
+   "form": "Auer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index A (3)_L",
+   "form": "Aigner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index A_R",
+   "form": "Absenger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index A_R",
+   "form": "Ablaser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index A_R",
+   "form": "Ablasser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index B (2)_L",
+   "form": "Bogensberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (2)_L",
+   "form": "Baier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (2)_R",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (3)_L",
+   "form": "Bruckgraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (3)_L",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (3)_L",
+   "form": "Buigne",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (3)_R",
+   "form": "Brugggraber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (4)_L",
+   "form": "Giverka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B (4)_R",
+   "form": "Postijanci",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B_R",
+   "form": "Bauer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index B_R",
+   "form": "Braunhuber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B_R",
+   "form": "Bethler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index B_R",
+   "form": "Barcsa",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index C (2)_L",
+   "form": "Linnibulk",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index C_R",
+   "form": "Eizey",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index C_R",
+   "form": "Cella",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index C_R",
+   "form": "Contesor",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index D (2)_L",
+   "form": "John",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index D (2)_R",
+   "form": "Derler",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index D_R",
+   "form": "Drasel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index D_R",
+   "form": "Dietmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_L",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_L",
+   "form": "Gobner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_L",
+   "form": "Liebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_L",
+   "form": "Ellinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_R",
+   "form": "Zibisberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_R",
+   "form": "Ebner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (2)_R",
+   "form": "Eggenschmidt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_L",
+   "form": "Ebner",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_L",
+   "form": "Eglauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_L",
+   "form": "Enengel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_L",
+   "form": "Egger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_R",
+   "form": "Ehgartner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_R",
+   "form": "Engelmaier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_R",
+   "form": "Egger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E (3)_R",
+   "form": "Ellinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index E_R",
+   "form": "Ebner",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8769",
+   "half": "Index E_R",
+   "form": "Diedlberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (2)_R",
+   "form": "Fuchsbechler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index F (3)_L",
+   "form": "Fuchsbiechler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index F (3)_R",
+   "form": "Fuchsbechler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (4)_L",
+   "form": "Fürst",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (4)_L",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (4)_R",
+   "form": "Fuchs",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (4)_R",
+   "form": "Feistl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index F (4)_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index F_R",
+   "form": "Fuchsbiehler",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index F_R",
+   "form": "Fröller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (2)_L",
+   "form": "Grafsegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (2)_L",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (2)_R",
+   "form": "Graßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (3)_L",
+   "form": "Grill",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (3)_L",
+   "form": "Graf",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (3)_R",
+   "form": "Guster",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (4)_L",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (4)_R",
+   "form": "Gruber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (4)_R",
+   "form": "Arsel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (4)_R",
+   "form": "Brandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G (4)_R",
+   "form": "Grabberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G_R",
+   "form": "Grafsegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index G_R",
+   "form": "Grossegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (2)_R",
+   "form": "Hammerl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (2)_R",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (2)_R",
+   "form": "Hirtler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (2)_R",
+   "form": "Häider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (3)_L",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (3)_R",
+   "form": "Häuselhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (3)_R",
+   "form": "Horn",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (5)_L",
+   "form": "Hebel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (5)_L",
+   "form": "Hirschmanner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (5)_L",
+   "form": "Höller",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (5)_R",
+   "form": "Haberl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (5)_R",
+   "form": "Holzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (6)_L",
+   "form": "Höber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (6)_R",
+   "form": "Hoffmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (6)_R",
+   "form": "Harras",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (6)_R",
+   "form": "Harter",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H (6)_R",
+   "form": "Hölzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H_R",
+   "form": "Heitzler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index H_R",
+   "form": "Haasmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index J (2)_L",
+   "form": "Jandell",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index J (2)_L",
+   "form": "Janser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index J (2)_L",
+   "form": "Jobstraibitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index J (2)_R",
+   "form": "Jobstairbitzer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index J (2)_R",
+   "form": "Jörgl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index J_R",
+   "form": "Janoszek",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (2)_L",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (2)_L",
+   "form": "Kraschitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (2)_R",
+   "form": "Kraschiker",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (5)_R",
+   "form": "König",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (5)_R",
+   "form": "Kroll",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K (6)_R",
+   "form": "Kohlbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index K_R",
+   "form": "Kern",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (2)_L",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (2)_L",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (2)_L",
+   "form": "Lese",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (2)_R",
+   "form": "Lechner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (3)_R",
+   "form": "Lehofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (3)_R",
+   "form": "Lürsig",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (3)_R",
+   "form": "Lercher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (3)_R",
+   "form": "Schofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (4)_L",
+   "form": "Lehofe",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L (4)_L",
+   "form": "Lachner",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index L (4)_R",
+   "form": "Leitner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index L (4)_R",
+   "form": "Lammer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L_R",
+   "form": "Lengauer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L_R",
+   "form": "Lassacher",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index L_R",
+   "form": "Lackner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L_R",
+   "form": "Lindner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index L_R",
+   "form": "Luttenberger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (2)_R",
+   "form": "Mandel",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index M (2)_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (2)_R",
+   "form": "Mühlbanns",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (3)_L",
+   "form": "Macher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (3)_L",
+   "form": "Handt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (3)_L",
+   "form": "Mandt",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (4)_R",
+   "form": "Masha",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (4)_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M (4)_R",
+   "form": "Mandl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M_R",
+   "form": "Maurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M_R",
+   "form": "Mandel",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8769",
+   "half": "Index M_R",
+   "form": "Mader",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index M_R",
+   "form": "Moser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index N (2)_R",
+   "form": "Nagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index N (2)_R",
+   "form": "Nichky",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index N (2)_R",
+   "form": "Nagy",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index N_R",
+   "form": "Niederdorfser",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index O (2)_L",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index O (2)_L",
+   "form": "Obermayer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index O (2)_L",
+   "form": "Orthaber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index O (2)_R",
+   "form": "Orthaber",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index O_R",
+   "form": "Orthaber",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index O_R",
+   "form": "Obermeier",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_L",
+   "form": "Preimer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_L",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_L",
+   "form": "Polack",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_L",
+   "form": "Puregger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_R",
+   "form": "Gaar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_R",
+   "form": "Greiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (2)_R",
+   "form": "Pichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (3)_L",
+   "form": "Priell",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index P (3)_L",
+   "form": "Pucher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (4)_L",
+   "form": "Saar",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index P (4)_L",
+   "form": "Papst",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (4)_L",
+   "form": "Peintinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (4)_R",
+   "form": "Paar",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (4)_R",
+   "form": "Pischely",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index P (5)_L",
+   "form": "Piwerka",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_L",
+   "form": "Rammer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_L",
+   "form": "Riedl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_L",
+   "form": "Remesch",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_L",
+   "form": "Rabl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_L",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (2)_R",
+   "form": "Hinnerhofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index R (3)_L",
+   "form": "Rappold",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (3)_L",
+   "form": "Rinnuhofen",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R (3)_R",
+   "form": "Rinnerhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index R_R",
+   "form": "Reichberger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index R_R",
+   "form": "Reibenbacher",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S (2)_L",
+   "form": "Sommer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index S (2)_L",
+   "form": "Seribel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S (3)_L",
+   "form": "Siegel",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S (3)_L",
+   "form": "Seiler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S (3)_R",
+   "form": "Sonuleiter",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S (3)_R",
+   "form": "Follgruber",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index S (3)_R",
+   "form": "Sarkletti",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (2)_L",
+   "form": "Schweizer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (2)_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (2)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (3)_L",
+   "form": "Schmidhofer",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (3)_R",
+   "form": "Schwinger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (3)_R",
+   "form": "Schmiedhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (3)_R",
+   "form": "Schreut",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (3)_R",
+   "form": "Scheiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_L",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_L",
+   "form": "Schwangler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_L",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_R",
+   "form": "Schmidhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_R",
+   "form": "Schwarzbrunet",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH (4)_R",
+   "form": "Schinagl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index SCH_R",
+   "form": "Schweiger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST (3)_L",
+   "form": "Straßegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST (3)_L",
+   "form": "Steinitzer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST (3)_R",
+   "form": "Steiner",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index ST (3)_R",
+   "form": "Stengz",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST_R",
+   "form": "Strassegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST_R",
+   "form": "Hengge",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index ST_R",
+   "form": "Steiner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index S_R",
+   "form": "Saurer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T (3)_L",
+   "form": "Frieb",
+   "repeat_runs": 4
+  },
+  {
+   "book": "8769",
+   "half": "Index T (3)_L",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T (3)_R",
+   "form": "Fatzl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T (3)_R",
+   "form": "Pharmann",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T_R",
+   "form": "Troyer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T_R",
+   "form": "Thonhofer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index T_R",
+   "form": "Tenner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (2)_L",
+   "form": "Weninger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index W (2)_L",
+   "form": "Wendner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (2)_R",
+   "form": "Wentner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (2)_R",
+   "form": "Weizenbichler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (2)_R",
+   "form": "Wegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (3)_L",
+   "form": "Wohlscheider",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W (3)_R",
+   "form": "Wieser",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index W_R",
+   "form": "Wendner",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index W_R",
+   "form": "Wohlfeith",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (2)_L",
+   "form": "Kirbisegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (2)_L",
+   "form": "Zierer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_L",
+   "form": "Zink",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_L",
+   "form": "Zirbisegger",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_L",
+   "form": "Zöhreer",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 2
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_R",
+   "form": "Zinterl",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z (3)_R",
+   "form": "Zottler",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z_R",
+   "form": "Zirbisegger",
+   "repeat_runs": 3
+  },
+  {
+   "book": "8769",
+   "half": "Index Z_R",
+   "form": "Link",
+   "repeat_runs": 1
+  },
+  {
+   "book": "8769",
+   "half": "Index Z_R",
+   "form": "Lagay",
+   "repeat_runs": 1
+  }
+ ]
+}

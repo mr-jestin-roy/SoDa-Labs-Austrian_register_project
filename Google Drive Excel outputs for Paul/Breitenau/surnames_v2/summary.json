@@ -1,0 +1,260 @@
+{
+ "generated": "2026-11-30 14:28:55",
+ "parish": "breitenau",
+ "version": 2,
+ "occurrences": 13899,
+ "distinct_forms": 6823,
+ "parish_lexicon_entries": 12336,
+ "parish_lexicon_forms": 6823,
+ "outcomes_by_form": {
+  "attested": 2302,
+  "new_or_rare": 4182,
+  "possible_misread": 339
+ },
+ "outcomes_by_occurrence": {
+  "attested": 8930,
+  "new_or_rare": 4447,
+  "possible_misread": 522
+ },
+ "top20_possible_misread": [
+  {
+   "form": "Eber",
+   "constraint": "",
+   "occurrences": 24,
+   "suggestion": "Ebner",
+   "confidence": 0.576,
+   "confusions": "minim stroke n lost",
+   "ocr_conf": 0.307
+  },
+  {
+   "form": "Hirschman",
+   "constraint": "",
+   "occurrences": 11,
+   "suggestion": "Hirschmann",
+   "confidence": 0.645,
+   "confusions": "double n/single n",
+   "ocr_conf": 0.339
+  },
+  {
+   "form": "Lockner",
+   "constraint": "",
+   "occurrences": 7,
+   "suggestion": "Lackner",
+   "confidence": 0.664,
+   "confusions": "o/a",
+   "ocr_conf": 0.15
+  },
+  {
+   "form": "Picher",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Pichler",
+   "confidence": 0.531,
+   "confusions": "letter l dropped (unexplained)",
+   "ocr_conf": 0.278
+  },
+  {
+   "form": "Schneiders",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Schneider",
+   "confidence": 0.672,
+   "confusions": "extra letter s (unexplained)",
+   "ocr_conf": 0.279
+  },
+  {
+   "form": "Moyr",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Mayr",
+   "confidence": 0.901,
+   "confusions": "o/a",
+   "ocr_conf": 0.054
+  },
+  {
+   "form": "Meyr",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Mayr",
+   "confidence": 0.502,
+   "confusions": "a/e",
+   "ocr_conf": 0.038
+  },
+  {
+   "form": "Harer",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Harrer",
+   "confidence": 0.66,
+   "confusions": "double r read as single",
+   "ocr_conf": 0.247
+  },
+  {
+   "form": "Pauer",
+   "constraint": "",
+   "occurrences": 6,
+   "suggestion": "Bauer",
+   "confidence": 0.812,
+   "confusions": "b/p",
+   "ocr_conf": 0.114
+  },
+  {
+   "form": "Lackur",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Lackner",
+   "confidence": 0.771,
+   "confusions": "n/u (Kurrent minims), e dropped",
+   "ocr_conf": 0.138
+  },
+  {
+   "form": "Fischler",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Fischer",
+   "confidence": 0.547,
+   "confusions": "extra letter l (unexplained)",
+   "ocr_conf": 0.344
+  },
+  {
+   "form": "Lachner",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Lackner",
+   "confidence": 0.595,
+   "confusions": "h/k (Kurrent)",
+   "ocr_conf": 0.152
+  },
+  {
+   "form": "Tansser",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Tanser",
+   "confidence": 0.65,
+   "confusions": "single s read as double",
+   "ocr_conf": 0.248
+  },
+  {
+   "form": "Mozzy",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Mozy",
+   "confidence": 0.778,
+   "confusions": "single z read as double",
+   "ocr_conf": 0.222
+  },
+  {
+   "form": "Lackuar",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Lackner",
+   "confidence": 0.804,
+   "confusions": "n/u (Kurrent minims), a/e",
+   "ocr_conf": 0.174
+  },
+  {
+   "form": "Greuber",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Gruber",
+   "confidence": 0.776,
+   "confusions": "extra e",
+   "ocr_conf": 0.154
+  },
+  {
+   "form": "Polzl",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Pölzl",
+   "confidence": 0.624,
+   "confusions": "umlaut dots lost/added on o",
+   "ocr_conf": 0.266
+  },
+  {
+   "form": "Pechler",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Pichler",
+   "confidence": 0.623,
+   "confusions": "i read as e (unexplained)",
+   "ocr_conf": 0.227
+  },
+  {
+   "form": "Grüber",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Gruber",
+   "confidence": 0.869,
+   "confusions": "umlaut dots lost/added on u",
+   "ocr_conf": 0.09
+  },
+  {
+   "form": "Elner",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Elmer",
+   "confidence": 0.701,
+   "confusions": "n/m (minim count)",
+   "ocr_conf": 0.209
+  }
+ ],
+ "books": {
+  "12877": "12877 Taufbuch 7 1881-1905",
+  "12878": "12878 Taufbuch 8 1906-1927",
+  "8788": "8788 Trauungsbuch 5 1856-1911",
+  "12876": "12876 Trauungsbuch 6 1912-1938",
+  "8791": "8791 Sterbebuch 5 1847-1911",
+  "12880": "12880 Sterbebuch 6 1912-1938"
+ },
+ "index_initial_mismatch_rows": {},
+ "parish_lexicon_source": "non-index books only",
+ "known_cases": [],
+ "stoplist_removals": 1682,
+ "model": {
+  "lambda": 3.0,
+  "alpha_rtb": 0.1,
+  "alpha_parish": 0.1,
+  "w_styria": 0.3,
+  "w_parish": 0.1907,
+  "margin": 0.2,
+  "rtb_corpus": "\"1\""
+ },
+ "runtime_s": 33.2,
+ "timings": {
+  "load_items_s": 0.62,
+  "lexicon_build_s": 0.09,
+  "candidate_scoring_s": 25.18,
+  "forms_per_s": 271.0,
+  "dictionary_csv_and_row_lookup_s": 0.49,
+  "per_book_csvs_s": 0.18,
+  "parish_csv_workbook_qa_s": 6.67,
+  "total_s": 33.23,
+  "workers": 16
+ },
+ "qa_totals": {
+  "raw_images_in_manifest": 1216,
+  "halves_expected": 2420,
+  "halves_in_state": 2420,
+  "xlsx_present": 0,
+  "xlsx_header_only_or_empty": 0,
+  "flagged_halves_after_retry": 84,
+  "surname_occurrences": 13899,
+  "stoplist_removals": 1682,
+  "copydown_pages": 0,
+  "raw_missing_at_source": []
+ },
+ "deliverables": {
+  "non_index_book_csvs": [
+   "books/breitenau_12877_surnames.csv",
+   "books/breitenau_12878_surnames.csv",
+   "books/breitenau_8788_surnames.csv",
+   "books/breitenau_12876_surnames.csv",
+   "books/breitenau_8791_surnames.csv",
+   "books/breitenau_12880_surnames.csv"
+  ],
+  "index_book_csvs_extra": [],
+  "parish_combined_csv": "breitenau_all_books_surnames.csv",
+  "dictionary_csv": "surname_dictionary_breitenau.csv",
+  "workbook": "breitenau_surnames_consolidated.xlsx"
+ }
+}

@@ -32,12 +32,31 @@ MAR_R = ["Braut – Namen", "Braut – katholisch", "Braut – protestantisch", 
 DEATH = ["Post-Nr.", "gestorben", "begraben", "Ort", "Haus-Nr.", "Name des Gestorbenen",
          "katholisch", "Geschlecht – männlich", "Geschlecht – weiblich", "Lebensjahre", "Versehen",
          "Krankheit und Todesart", "Von wem eingesegnet"]
+# Older death form (e.g. Roethelstein 1808-1900): no Post-Nr., no officiant column.
+DEATH_OLD = ["Zeit des Sterbens", "Ort", "Hausnummer", "Name des Gestorbenen", "Religion – katholisch",
+             "Religion – protestantisch", "Geschlecht – männlich", "Geschlecht – weiblich", "Lebensjahre",
+             "Krankheit und Todesart"]
+# Older marriage form (e.g. St. Dionysen 1857-1917): no Post-Nr., no Greek-religion column, two
+# witness columns.
+MAR_OLD_L = ["Datum (Jahr, Monat u. Tag)", "Bräutigam – Ort", "Bräutigam – Haus-Nr.", "Bräutigam – Namen",
+             "Bräutigam – katholisch", "Bräutigam – protestantisch", "Bräutigam – Altersjahre",
+             "Bräutigam – unverheiratet", "Bräutigam – Witwer"]
+MAR_OLD_R = ["Braut – Namen", "Braut – katholisch", "Braut – protestantisch", "Braut – Altersjahre",
+             "Braut – unverheiratet", "Braut – Witwe", "Beistände – Namen und Stand", "Beistände 2. Spalte (oft Priester)",
+             "Priester"]
+# Intermediate death form (e.g. Breitenau 1847-1911): burial date and officiant, no Post-Nr.
+DEATH_MID = ["Zeit des Sterbens", "Zeit des Begräbnisses", "Ort", "Haus-Nr.", "Name des Gestorbenen",
+             "Religion – katholisch", "Religion – protestantisch", "Geschlecht – männlich",
+             "Geschlecht – weiblich", "Lebensjahre", "Krankheit und Todesart", "Fungierender Priester"]
 INDEX = ["Register", "Name", "Datum", "Seite"]
 
 TEMPLATES = {
     "baptism": {"L": BAP_L, "R": BAP_R},
     "marriage": {"L": MAR_L, "R": MAR_R},
     "death": {"L": DEATH, "R": DEATH},
+    "death_old": {"L": DEATH_OLD, "R": DEATH_OLD},
+    "marriage_old": {"L": MAR_OLD_L, "R": MAR_OLD_R},
+    "death_mid": {"L": DEATH_MID, "R": DEATH_MID},
     "index": {"L": INDEX, "R": INDEX},
     "other": {"L": [], "R": []},
 }
@@ -45,12 +64,19 @@ SURNAME_COLUMNS = {
     "baptism": ["Namen des Kindes", "Vater", "Mutter", "Pathen (Namen u. Stand)", "Täufer", "Hebamme"],
     "marriage": ["Bräutigam – Namen", "Braut – Namen", "Beistände", "Priester"],
     "death": ["Name des Gestorbenen"],
+    "death_old": ["Name des Gestorbenen"],
+    "marriage_old": ["Bräutigam – Namen", "Braut – Namen", "Beistände – Namen und Stand",
+                     "Beistände 2. Spalte (oft Priester)", "Priester"],
+    "death_mid": ["Name des Gestorbenen", "Fungierender Priester"],
     "index": ["Name"],
     "other": [],
 }
 DATE_COLUMNS = {"baptism": ["Geburt (Monat u. Tag)", "Taufe (Monat u. Tag)"],
                 "marriage": ["Datum (Jahr, Monat u. Tag)"],
-                "death": ["gestorben", "begraben"]}
+                "death": ["gestorben", "begraben"],
+                "death_old": ["Zeit des Sterbens"],
+                "death_mid": ["Zeit des Sterbens", "Zeit des Begräbnisses"],
+                "marriage_old": ["Datum (Jahr, Monat u. Tag)"]}
 
 PRIEST_RE = re.compile(r"Pfarr|Pfr|Pfar|Kaplan|Caplan|Cooper|Coop|Koop|Propst|Vikar|Priester|Kropf|Krops")
 CAUSE_RE = re.compile(r"entz|schw|tubercul|Lung|Herz|Schlag|krebs|Fraisen|catar|krampf|sucht", re.I)
@@ -164,7 +190,10 @@ def _map_baptism_r(header, rows, notes):
     n = len(header)
     m = [None] * n
     p = _anchor(rows, n, PRIEST_RE, 3)
-    if p == 4 and n >= 6:  # Chandra split "Namen und Stand" into two columns
+    fill = [sum(1 for r in rows if j < len(r) and r[j] not in (None, "")) for j in range(n)]
+    split = p is None and n == 6 and re.match(r"t[äa]u", segs(header[4])[-1]) is not None \
+        and fill[3] < 0.5 * fill[4]
+    if (p == 4 or split) and n >= 6:  # Chandra split "Namen und Stand" into two columns
         for j, i in zip(range(6), (0, 1, 2, 2, 3, 4)):
             if j < n:
                 m[j] = BAP_R[i]
@@ -247,6 +276,83 @@ def _map_death(header, rows, notes):
     return m
 
 
+_DEATH_OLD_WORDS = (r"zeit", r"^d ?o?r ?t|^ort", r"nummer", r"n ?a ?h? ?m ?e", r"katholisch", r"protest",
+                    r"männlich", r"weiblich", r"lebens", r"krankheit")
+
+
+def is_death_old(header: list[str]) -> bool:
+    return any("zeit des sterbens" in segs(h)[0] for h in header[:3])
+
+
+def _map_death_old(header, notes):
+    """This form's headers are stable: map by header word; sex / religion words are the last segment."""
+    m = [None] * len(header)
+    for j, h in enumerate(header):
+        last = segs(h)[-1]
+        for i, rx in enumerate(_DEATH_OLD_WORDS):
+            if DEATH_OLD[i] not in m and re.search(rx, last):
+                m[j] = DEATH_OLD[i]
+                break
+    if len(header) == 10:  # full grid: position is as reliable as the header word
+        m = [t or DEATH_OLD[j] if DEATH_OLD[j] not in m else t for j, t in enumerate(m)]
+    return m
+
+
+def is_marriage_old(header: list[str]) -> bool | None:
+    """True / False for a left-page marriage header, None when it says nothing (right pages)."""
+    s = [segs(h) for h in header]
+    if not any(x[-1].replace(" ", "") in ("ort", "drt") for x in s):
+        return None
+    flat = " ".join(" ".join(x) for x in s)
+    return s[0][0].replace(" ", "") == "jahr" and "post" not in flat and "griech" not in flat
+
+
+def _map_marriage_old(side, header, rows, notes):
+    """Anchored on the name column (left) / on the last three columns (right)."""
+    n = len(header)
+    m = [None] * n
+    tpl = MAR_OLD_L if side == "L" else MAR_OLD_R
+    if n == 9:
+        return list(tpl)
+    words = [segs(h)[-1].replace(" ", "") for h in header]
+    pats = ((r"jahr|datum", r"^(ort|drt)", r"haus|nr", r"^na[mh]", r"kath", r"protest", r"alter|jahre",
+             r"unver", r"witw|wittw") if side == "L" else
+            (r"na[mh]en?$", r"kath", r"protest", r"alter|jahre", r"unver", r"witw|wittw", r"undstand", r"^beist|undstand",
+             r"priest"))
+    for j, w in enumerate(words):
+        for i, rx in enumerate(pats):
+            if rx and tpl[i] not in m and re.search(rx, w):
+                m[j] = tpl[i]
+                break
+    notes.append(f"{n} columns instead of 9; mapped by header words only")
+    return m
+
+
+def is_death_mid(header: list[str]) -> bool:
+    flat = " ".join(" ".join(segs(h)) for h in header)
+    return "zeit des" in flat and ("begräb" in flat or "fung" in flat)
+
+
+_DEATH_MID_WORDS = (r"sterb", r"begr", r"^o ?r ?t\b|^d ?r ?t\b", r"nr|nummer", r"name|nahme", r"kathol",
+                    r"protest", r"männl", r"weibl", r"lebens", r"krankheit", r"fung|priest|pfarre")
+
+
+def _map_death_mid(header, notes):
+    n = len(header)
+    if n == len(DEATH_MID):
+        return list(DEATH_MID)
+    m = [None] * n
+    for j, h in enumerate(header):
+        s = segs(h)
+        for i, rx in enumerate(_DEATH_MID_WORDS):
+            text = s[0] if i in (2, 3, 4) else s[-1]
+            if DEATH_MID[i] not in m and re.search(rx, text):
+                m[j] = DEATH_MID[i]
+                break
+    notes.append(f"{n} columns instead of {len(DEATH_MID)}; mapped by header words only")
+    return m
+
+
 def map_half(rtype: str, side: str, header: list[str], rows: list[list]):
     """(target column or None per source column, notes). rows = list of cell lists."""
     notes: list[str] = []
@@ -258,6 +364,12 @@ def map_half(rtype: str, side: str, header: list[str], rows: list[list]):
         m = (_map_marriage_l if side == "L" else _map_marriage_r)(header, rows, notes)
     elif rtype == "death":
         m = _map_death(header, rows, notes)
+    elif rtype == "marriage_old":
+        m = _map_marriage_old(side, header, rows, notes)
+    elif rtype == "death_mid":
+        m = _map_death_mid(header, notes)
+    elif rtype == "death_old":
+        m = _map_death_old(header, notes)
     else:
         m = [None] * len(header)
     return m, notes

@@ -35,6 +35,7 @@ import csv
 import json
 import os
 import re
+import sqlite3
 import subprocess
 import sys
 import time
@@ -218,12 +219,16 @@ def pull_back_date_heads(groups, pc):
             nxt["rows"].insert(0, prev["rows"].pop())
 
 
-def seg_left(half):
+def seg_left(half, numbered: bool = True):
     pc = post_col(half["header"])
     totals = [r for r in half["rows"] if not r["empty"] and is_page_total(r, pc)]
     skip = {r["xrow"] for r in totals}
     rows = [r for r in half["rows"] if r["xrow"] not in skip]
-    nums = numbered_rows(half, pc)
+    nums = numbered_rows(half, pc) if numbered else {}
+    if not numbered:  # no entry-number column: a row with four or more filled cells starts an entry
+        g, pre = group(rows, lambda r: nsub(r) >= 4)
+        pull_back_date_heads(g, 0)
+        return g, pre, "L:cells>=4 (form has no entry numbers)", totals
     if nums:
         g, pre = group(rows, lambda r: r["xrow"] in nums, lambda r: nums[r["xrow"]])
         pull_back_date_heads(g, pc)
@@ -267,10 +272,10 @@ def assign_by_overlap(lg, rg):
 
 
 # --------------------------------------------------------------------------------- pairing
-def build_continuation(L, R):
+def build_continuation(L, R, numbered: bool = True):
     """Returns entries list, header, status dict."""
     nl, nr = len(L["header"]), len(R["header"]) if R else 0
-    lg, lpre, lrule, totals = seg_left(L)
+    lg, lpre, lrule, totals = seg_left(L, numbered)
     reasons, rule = [], lrule
     if R is None or R["text_blocks_only"]:
         rg, rrule, assign = [], "R:none", []
@@ -329,12 +334,14 @@ def build_continuation(L, R):
                      "n_entries": len(lg), "n_R_entries": len(rg)}
 
 
-def build_stacked(halves, group_rows: bool):
+def build_stacked(halves, group_rows: bool, numbered: bool = True):
     entries, reasons, k = [], [], 0
     for h in halves:
         side = h["meta"]["side"]
         totals = []
-        if group_rows and not h["text_blocks_only"]:
+        if group_rows and not numbered and not h["text_blocks_only"]:
+            g, pre = group(h["rows"], lambda r: nsub(r) >= 3)
+        elif group_rows and not h["text_blocks_only"]:
             g, pre, _, totals = seg_left(h)
             if pre:
                 reasons.append(f"{side} rows before first numbered row attached to entry 1")
@@ -353,6 +360,8 @@ def build_stacked(halves, group_rows: bool):
         gaps = sum(1 for a, b in zip(nos, nos[1:]) if b != a + 1)
         if gaps:
             reasons.append(f"entry numbers not consecutive across pages ({gaps} jumps)")
+        if not numbered:
+            reasons.append("form has no entry numbers; entry boundaries guessed from filled cells")
         conf = "medium" if reasons else "high"
     return entries, {"status": status, "confidence": conf,
                      "rule": "stacked" + ("+grouped" if group_rows else ""), "reasons": reasons,
@@ -376,7 +385,7 @@ YEAR_ANY_RE = re.compile(r"(?<!\d)(1[89]\d\d)(?!\d)")
 
 
 def layout_of(rtype):
-    return "side_by_side" if rtype in ("baptism", "marriage") else "index" if rtype == "index" else "stacked"
+    return "side_by_side" if rtype in ("baptism", "marriage", "marriage_old") else "index" if rtype == "index" else "stacked"
 
 
 def with_surname_cols(cols, surname_cols):
@@ -709,10 +718,11 @@ def build_spread(job):
             entries, st = build_stacked([F], group_rows=False)
         elif lay == "stacked":
             mode = "two_pages"
-            entries, st = build_stacked([h for h in (L, R) if h], group_rows=rtype == "death")
+            entries, st = build_stacked([h for h in (L, R) if h], group_rows=rtype.startswith("death"),
+                                        numbered=rtype not in ("death_old", "death_mid"))
         elif L:
             mode = "continuation"
-            entries, st = build_continuation(L, R)
+            entries, st = build_continuation(L, R, numbered=rtype != "marriage_old")
         else:
             mode = "continuation"
             entries = [{"label": "unaligned", "no": None, "R": [r]} for r in R["rows"] if not r["empty"]]
@@ -855,7 +865,8 @@ def write_parish_workbook(parish, books, by_book, out_dir: Path, surn_dir: Path)
     if dic:
         wo_sheet(wb, "Surname dictionary", *csv_rows(dic[0]))
     for title, name in (("QA books", "QA_book_summary.csv"), ("Mapping coverage", "mapping_coverage.csv"),
-                        ("QA spreads", "QA_spread_report.csv")):
+                        ("QA spreads", "QA_spread_report.csv"),
+                        ("QA verification", f"QA_verification_{parish}.csv")):
         if (out_dir / name).exists():
             wo_sheet(wb, title, *csv_rows(out_dir / name))
     path = out_dir / f"{parish}_parish_all_books.xlsx"
@@ -871,7 +882,7 @@ CONTENT_SKIP = {"entry", "entry_no (parsed)", "Year", "Year basis", "side", "Reg
 
 def verify_one(job):
     """Re-read the written spread file and the half files; check nothing was lost."""
-    sig, label, files, out_dir, info, _ = job
+    sig, label, files, out_dir, info, items = job
     out = Path(out_dir) / sig / f"{label}.xlsx"
     res = {"sig": sig, "label": label, "file": str(out)}
     problems = []
@@ -888,7 +899,8 @@ def verify_one(job):
     mode, rtype = md.get("mode", ""), info["type"]
     lay = layout_of(rtype)
     halves = {side: read_half(Path(files[side])) for side in "LRF" if side in files}
-    if header != fixed_header(rtype):
+    header_ok = header == fixed_header(rtype)
+    if not header_ok:
         problems.append("header differs from the book template")
     if not body and any(not r["empty"] for h in halves.values() for r in h["rows"]):
         problems.append("no entry rows although halves have rows")
@@ -946,13 +958,26 @@ def verify_one(job):
         problems.append(f"{lost} source rows not in output")
     if mism:
         problems.append(f"{mism} cells not found in their mapped column")
+    squash = lambda x: re.sub(r"[\s\-=⸗]", "", s(x)).lower()  # noqa: E731
+    n_items = matched = 0
+    for side, h in halves.items():
+        byrow = {r["xrow"]: r["cells"] for r in h["rows"]}
+        for (xrow, col), its in items.get(f"{label}_{side}", {}).items():
+            for it in its:
+                n_items += 1
+                cell = byrow.get(xrow, [])
+                matched += col < len(cell) and squash(it["OCR surname"]) in squash(cell[col])
+    if matched != n_items:
+        problems.append(f"{n_items - matched} surname items do not match their OCR cell")
+    both = "Left_Page" in sheets and "Right_Page" in sheets and {"L", "R"} <= set(halves)
     n_ent = sum(1 for r in body if isinstance(r.get("entry"), int))
     al = md.get("alignment", "")
     nL = sum(not r["empty"] for r in halves["L"]["rows"]) if "L" in halves else 0
     nR = sum(not r["empty"] for r in halves["R"]["rows"]) if "R" in halves else 0
     if mode == "continuation" and n_ent > max(nL, 1):
         problems.append(f"more entries ({n_ent}) than L rows ({nL})")
-    return {**res, "ok": not problems, "mode": mode, "status": al.split(" ")[0], "alignment": al,
+    return {**res, "both_halves": both, "header_ok": header_ok, "lost_cells": lost + mism,
+            "surname_items": n_items, "surname_matched": matched, "ok": not problems, "mode": mode, "status": al.split(" ")[0], "alignment": al,
             "reasons": md.get("reasons", ""), "flags": md.get("flags", ""), "entries": n_ent,
             "unaligned_rows": sum(r.get("entry") in ("unaligned", "page_total") for r in body),
             "L_rows": nL, "R_rows": nR, "cells_checked": cells, "problems": "; ".join(problems)}
@@ -965,19 +990,156 @@ REPO = PHASE2.parent
 VM_HOST = "RTB_Backed_VLM_Machine1"
 
 
+def sync_parish(parish: str, base: Path):
+    """Read-only pull of this parish's outputs, state db and raw manifests. Never copies images."""
+    ssh = ["-e", "ssh -o BatchMode=yes -o ConnectTimeout=20"]
+    skip = ["--exclude", "*.jpg", "--exclude", "*.jpeg", "--exclude", "*.png", "--exclude", "*.part",
+            "--exclude", "*.tmp", "--exclude", "halves/", "--exclude", "xlsx_spreads/"]
+    root = "/mnt/pernegg" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/{parish}"
+    for sub in ("out", "work"):
+        (base / sub).mkdir(parents=True, exist_ok=True)
+    subprocess.run(["rsync", "-a", "--prune-empty-dirs", *ssh, *skip, f"{VM_HOST}:{root}/out/",
+                    f"{base}/out/"], check=True)
+    subprocess.run(["rsync", "-a", *ssh, f"{VM_HOST}:{root}/work/state.sqlite*", f"{base}/work/"], check=True)
+    raw = "/mnt/pernegg/raw/" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/raw/{parish}/"
+    dest = manifest_root(parish, base)
+    dest.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["rsync", "-a", "--prune-empty-dirs", *ssh, "--include", "*/", "--include", "manifest.csv",
+                    "--exclude", "*", f"{VM_HOST}:{raw}", f"{dest}/"], check=True)
+
+
+def manifest_root(parish: str, base: Path) -> Path:
+    return base / "work" / "manifests" if parish == "pernegg" else base.parent / "raw" / parish
+
+
+def parish_base(parish: str, run: str | None) -> Path:
+    if run:
+        return Path(run)
+    return PHASE2 / "run_2026-11-30" if parish == "pernegg" else REPO / "Graz-Seckau OCR" / "vm_snapshot" / parish
+
+
+def expected_images(parish: str, base: Path, sig: str):
+    """(manifest rows, {label: set of sides listed in the pipeline state db}), either may be None."""
+    root = manifest_root(parish, base)
+    man_path = root / (f"oesterreich_graz-seckau_Pernegg_{sig}" if parish == "pernegg" else sig) / "manifest.csv"
+    man = None
+    if man_path.exists():
+        with open(man_path, encoding="utf-8-sig", newline="") as f:
+            man = list(csv.DictReader(f))
+    halves = None
+    db = base / "work" / "state.sqlite"
+    if db.exists():
+        con = sqlite3.connect(db)
+        halves = defaultdict(set)
+        for label, side in con.execute("select label, side from halves where sig=?", (sig,)):
+            halves[label].add(side)
+        con.close()
+    return man, halves
+
+
+FORM_WIDTHS = {"baptism": ((18,), (5, 6)), "marriage": ((11,), (9,)), "marriage_old": ((9,), (9,)),
+               "death": ((13,), (13,)), "death_old": ((10,), (10,)), "death_mid": ((12,), (12,))}
+
+
+def form_check(rtype, sig, found):
+    """The commonest Chandra table width per side must be one the chosen printed form has."""
+    if rtype not in FORM_WIDTHS:
+        return "not checked"
+    bad = []
+    for i, side in enumerate("LR"):
+        widths = Counter()
+        for s_, _, files in found:
+            if s_ == sig and side in files:
+                h = read_half(Path(files[side]))
+                if not h["text_blocks_only"]:
+                    widths[len(h["header"])] += 1
+        if widths and widths.most_common(1)[0][0] not in FORM_WIDTHS[rtype][i]:
+            bad.append(f"{side} tables usually have {widths.most_common(1)[0][0]} columns, form "
+                       f"'{rtype}' expects {'/'.join(map(str, FORM_WIDTHS[rtype][i]))}")
+    return "; ".join(bad) or "ok"
+
+
+def book_verdict(parish, base, out_dir, sig, info, found, qa):
+    """One verification row per book."""
+    man, listed = expected_images(parish, base, sig)
+    on_disk = {label: set(files) for s_, label, files in found if s_ == sig}
+    q = {r["label"]: r for r in qa if r["sig"] == sig}
+    row = {"parish": parish, "sig": sig, "book": info["title"], "type": info["type"]}
+    problems = []
+    if man is None:
+        problems.append("raw manifest not available")
+    if listed is None:
+        problems.append("state db not available")
+    ok_labels = [m["label"] for m in man or [] if m.get("status") == "ok"]
+    source_missing = [m["label"] for m in man or [] if m.get("status") != "ok"]
+    if parish == "pernegg":
+        source_missing += [x for x in KNOWN_MISSING.get(sig, [])
+                           if not any(x in y or y in x for y in source_missing)]
+    sides = {lb: (listed or {}).get(lb) or on_disk.get(lb, set()) for lb in ok_labels or on_disk}
+    spreads = [lb for lb, sd in sides.items() if "F" not in sd and sd]
+    singles = [lb for lb, sd in sides.items() if "F" in sd]
+    no_half = [lb for lb, sd in sides.items() if not sd]
+    present = [lb for lb in spreads if (out_dir / sig / f"{lb}.xlsx").is_file() and lb in q]
+    both = [lb for lb in present if q[lb].get("both_halves")]
+    absent = sorted(set(spreads) - set(present), key=natkey)
+    one_sided = sorted(set(present) - set(both), key=natkey)
+    singles_present = [lb for lb in singles if (out_dir / sig / f"{lb}.xlsx").is_file()]
+    header_bad = [lb for lb, r in q.items() if not r.get("header_ok")]
+    failed = [lb for lb, r in q.items() if not r["ok"]]
+    stale = sorted(p.stem for p in (out_dir / sig).glob("*.xlsx")
+                   if not p.name.startswith("_") and p.stem not in on_disk)
+    for name, items in (("images with no half listed", no_half), ("spreads missing", absent),
+                        ("spreads lacking a half", one_sided),
+                        ("single pages missing", sorted(set(singles) - set(singles_present))),
+                        ("files with a different header", header_bad), ("files failing checks", failed),
+                        ("stale files", stale)):
+        if items:
+            problems.append(f"{len(items)} {name}: {', '.join(items[:5])}")
+    aligned = sum(q[lb]["status"] == "aligned" for lb in present)
+    row.update({"images_in_manifest": len(man) if man is not None else None, "images_downloaded": len(ok_labels),
+                "missing_at_source": len(source_missing), "missing_at_source_labels": "; ".join(source_missing),
+                "spreads_expected": len(spreads), "spread_files_present": len(present),
+                "spreads_with_both_halves": len(both), "single_pages_expected": len(singles),
+                "single_pages_present": len(singles_present),
+                "files_with_canonical_header": sum(bool(r.get("header_ok")) for r in q.values()), "files": len(q),
+                "half_table_cells_checked": sum(r.get("cells_checked", 0) for r in q.values()),
+                "files_with_lost_cells": sum(bool(r.get("lost_cells")) for r in q.values()),
+                "surname_items": sum(r.get("surname_items", 0) for r in q.values()),
+                "surname_items_matching_ocr_cell": sum(r.get("surname_matched", 0) for r in q.values()),
+                "aligned": aligned, "needs_review": len(present) - aligned,
+                "form_check": form_check(info["type"], sig, found),
+                "problems": " | ".join(problems)})
+    if row["surname_items"] != row["surname_items_matching_ocr_cell"]:
+        problems.append("surname IDs do not match the OCR cells")
+        row["problems"] = " | ".join(problems)
+    src = f"; {len(source_missing)} page(s) missing at source" if source_missing else ""
+    if problems:
+        row["verdict"] = f"FAIL: {' | '.join(problems)}{src}"
+    else:
+        row["verdict"] = (f"PASS: all {len(spreads)} spreads recombined from both halves, canonical header, "
+                          f"no cell lost; {aligned} aligned, {row['needs_review']} needs_review{src}")
+    if row["form_check"] not in ("ok", "not checked"):
+        row["verdict"] += f" | CHECK COLUMNS: {row['form_check']}"
+    return row
+
+
+def catalog_title(parish: str, sig: str) -> str:
+    import config as C
+    b = C.load_parish_books(C.books_csv(), parish).get(sig)
+    return b.title if b else sig
+
+
+def is_index_book(parish: str, sig: str) -> bool:
+    import config as C
+    b = C.load_parish_books(C.books_csv(), parish).get(sig)
+    return bool(b and b.is_index)
+
+
 def parish_setup(parish: str, run: str | None, sync: bool):
     """(half xlsx dir, output dir, surname dir, {sig: info}, run-summary csv)."""
-    if parish == "pernegg":
-        base = Path(run) if run else PHASE2 / "run_2026-11-30"
-    else:
-        base = Path(run) if run else REPO / "Graz-Seckau OCR" / "vm_snapshot" / parish
-    if sync:  # read-only pull of this parish's outputs from the VM; never copies images
-        remote = "/mnt/pernegg/out/" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/{parish}/out/"
-        (base / "out").mkdir(parents=True, exist_ok=True)
-        subprocess.run(["rsync", "-a", "--prune-empty-dirs", "-e", "ssh -o BatchMode=yes -o ConnectTimeout=20",
-                        "--exclude", "*.jpg", "--exclude", "*.jpeg", "--exclude", "*.png", "--exclude", "*.part",
-                        "--exclude", "halves/", "--exclude", "xlsx_spreads/",
-                        f"{VM_HOST}:{remote}", str(base / "out") + "/"], check=True)
+    base = parish_base(parish, run)
+    if sync:
+        sync_parish(parish, base)
     xlsx_dir = base / "out" / "xlsx"
     if not xlsx_dir.is_dir():
         raise SystemExit(f"no per-half Excel yet: {xlsx_dir}")
@@ -991,11 +1153,13 @@ def parish_setup(parish: str, run: str | None, sync: bool):
         cat = C.load_parish_books(C.books_csv(), parish)
         for d in sorted(p for p in xlsx_dir.iterdir() if p.is_dir()):
             b = cat.get(d.name)
+            if b is not None and b.is_index:
+                continue  # outside Pernegg only non-index books are in scope
             if b is None:
                 print(f"warning: book {d.name} not in books_1900_1938.csv; treated as 'other'")
                 books[d.name] = {"title": d.name, "type": "other", "span": (None, None)}
                 continue
-            rtype = "index" if b.is_index else b.expected_type
+            rtype = b.expected_type
             span = (int(b.start), int(b.end)) if b.start and b.end else (None, None)
             books[d.name] = {"title": b.title, "type": rtype, "span": span}
     return xlsx_dir, base / "out" / "xlsx_spreads", base / "out" / "surnames_v2", books, base / "out" / "run_summary_per_book.csv"
@@ -1021,11 +1185,30 @@ def main():
     xlsx_dir, out_dir, surn_dir, books, summary = parish_setup(a.parish, a.run, a.sync)
     if a.books:
         books = {k: v for k, v in books.items() if k in a.books}
+    pending = sorted(p.name for p in manifest_root(a.parish, parish_base(a.parish, a.run)).glob("*")
+                     if a.parish != "pernegg" and p.is_dir() and p.name not in books and not a.books
+                     and not is_index_book(a.parish, p.name))
+    if pending:
+        print(f"warning: books with a raw manifest but no per-half Excel yet: {', '.join(pending)}")
     found, audit = discover(xlsx_dir, books)
     if summary.exists():
         for r in csv.DictReader(open(summary, encoding="utf-8")):
             if r["signature"] in audit:
                 audit[r["signature"]]["images"] = int(r["images"])
+    for sig, info in books.items():
+        if info["type"] == "death":
+            heads = [read_half(Path(p))["header"] for s_, _, files in found if s_ == sig
+                     for p in files.values()][:60]
+            if sum(map(T.is_death_mid, heads)) > 0.5 * len(heads):
+                info["type"] = "death_mid"
+            elif sum(map(T.is_death_old, heads)) > 0.5 * len(heads):
+                info["type"] = "death_old"
+        elif info["type"] == "marriage":
+            seen = [T.is_marriage_old(read_half(Path(files["L"]))["header"])
+                    for s_, _, files in found if s_ == sig and "L" in files]
+            seen = [x for x in seen if x is not None]
+            if seen and sum(seen) > 0.5 * len(seen):
+                info["type"] = "marriage_old"
     out_dir.mkdir(parents=True, exist_ok=True)
     timings, surn = {}, {}
     for sig in books:
@@ -1083,16 +1266,27 @@ def main():
     if recs:
         write_csv(out_dir / "QA_book_summary.csv", list(summary_rows[0]), summary_rows)
         write_csv(out_dir / "mapping_coverage.csv", list(coverage[0]), coverage)
-        t0 = time.time()
-        path = write_parish_workbook(a.parish, books, by, out_dir, surn_dir)
-        timings["parish_workbook_s"] = round(time.time() - t0, 1)
-        print("parish workbook:", path)
         json.dump({"audit": audit, "timings": timings, "books": summary_rows, "coverage": coverage},
                   open(out_dir / "build_log.json", "w"), ensure_ascii=False, indent=1)
     for b in summary_rows:
         print(b)
     for c in coverage:
         print(c)
+    base = parish_base(a.parish, a.run)
+    verdicts = [book_verdict(a.parish, base, out_dir, sig, books[sig], found, qa) for sig in books]
+    for sig in pending:
+        man, _ = expected_images(a.parish, base, sig)
+        verdicts.append({"parish": a.parish, "sig": sig, "book": catalog_title(a.parish, sig),
+                         "images_in_manifest": len(man or []),
+                         "verdict": "NOT RUN: no per-half Excel for this book (not OCR'd yet)"})
+    write_csv(out_dir / f"QA_verification_{a.parish}.csv", list(verdicts[0]), verdicts)
+    for v in verdicts:
+        print(f"{v['sig']}: {v['verdict']}")
+    if recs:
+        t0 = time.time()
+        path = write_parish_workbook(a.parish, books, by, out_dir, surn_dir)
+        timings["parish_workbook_s"] = round(time.time() - t0, 1)
+        print("parish workbook:", path)
     print("verify failures:", sum(not r["ok"] for r in qa), "of", len(qa), "| cells checked:",
           sum(r.get("cells_checked", 0) for r in qa))
     print(timings)

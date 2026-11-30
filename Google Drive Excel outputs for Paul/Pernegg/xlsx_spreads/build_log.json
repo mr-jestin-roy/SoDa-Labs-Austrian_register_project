@@ -1,0 +1,319 @@
+{
+ "audit": {
+  "8708": {
+   "labels": 202,
+   "spreads": 200,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 202
+  },
+  "12276": {
+   "labels": 305,
+   "spreads": 303,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 305
+  },
+  "6346-TB-09": {
+   "labels": 18,
+   "spreads": 16,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 18
+  },
+  "11197": {
+   "labels": 400,
+   "spreads": 398,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 400
+  },
+  "12287": {
+   "labels": 171,
+   "spreads": 169,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 171
+  },
+  "8758": {
+   "labels": 200,
+   "spreads": 197,
+   "single_pages": 3,
+   "incomplete_pairs": [],
+   "images": 200
+  },
+  "8762": {
+   "labels": 81,
+   "spreads": 79,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 81
+  },
+  "8766": {
+   "labels": 81,
+   "spreads": 79,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 81
+  },
+  "8769": {
+   "labels": 81,
+   "spreads": 79,
+   "single_pages": 2,
+   "incomplete_pairs": [],
+   "images": 81
+  }
+ },
+ "timings": {
+  "build_s": 13.7,
+  "book_workbooks_s": 0.7,
+  "verify_s": 8.1
+ },
+ "books": [
+  {
+   "sig": "8708",
+   "book": "Taufbuch 7 (1882–1900)",
+   "type": "baptism",
+   "images": 202,
+   "spread_files": 200,
+   "single_pages": 2,
+   "aligned": 148,
+   "needs_review": 52,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 1270,
+   "verify_failed": 0,
+   "surname_items": 3532,
+   "surname_items_placed": 3532
+  },
+  {
+   "sig": "12276",
+   "book": "Taufbuch 8 (1901–1924)",
+   "type": "baptism",
+   "images": 305,
+   "spread_files": 303,
+   "single_pages": 2,
+   "aligned": 248,
+   "needs_review": 55,
+   "missing": 1,
+   "missing_labels": "Seite 264 (K)",
+   "entries": 1456,
+   "verify_failed": 0,
+   "surname_items": 5088,
+   "surname_items_placed": 5088
+  },
+  {
+   "sig": "6346-TB-09",
+   "book": "Taufbuch 9 (1925–1938)",
+   "type": "baptism",
+   "images": 18,
+   "spread_files": 16,
+   "single_pages": 2,
+   "aligned": 14,
+   "needs_review": 2,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 79,
+   "verify_failed": 0,
+   "surname_items": 192,
+   "surname_items_placed": 192
+  },
+  {
+   "sig": "11197",
+   "book": "Trauungsbuch 6 (1886–1921)",
+   "type": "marriage",
+   "images": 400,
+   "spread_files": 398,
+   "single_pages": 2,
+   "aligned": 256,
+   "needs_review": 142,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 974,
+   "verify_failed": 0,
+   "surname_items": 2068,
+   "surname_items_placed": 2068
+  },
+  {
+   "sig": "12287",
+   "book": "Trauungsbuch 7 (1921–1938)",
+   "type": "marriage",
+   "images": 171,
+   "spread_files": 169,
+   "single_pages": 2,
+   "aligned": 107,
+   "needs_review": 62,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 385,
+   "verify_failed": 0,
+   "surname_items": 1529,
+   "surname_items_placed": 1529
+  },
+  {
+   "sig": "8758",
+   "book": "Sterbebuch 6 (1894–1938)",
+   "type": "death",
+   "images": 200,
+   "spread_files": 197,
+   "single_pages": 3,
+   "aligned": 188,
+   "needs_review": 9,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 1789,
+   "verify_failed": 0,
+   "surname_items": 1892,
+   "surname_items_placed": 1892
+  },
+  {
+   "sig": "8762",
+   "book": "Taufindex (1892–1938)",
+   "type": "index",
+   "images": 81,
+   "spread_files": 79,
+   "single_pages": 2,
+   "aligned": 51,
+   "needs_review": 28,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 6038,
+   "verify_failed": 0,
+   "surname_items": 5446,
+   "surname_items_placed": 5446
+  },
+  {
+   "sig": "8766",
+   "book": "Trauungsindex (1892–1938)",
+   "type": "index",
+   "images": 81,
+   "spread_files": 79,
+   "single_pages": 2,
+   "aligned": 49,
+   "needs_review": 30,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 6026,
+   "verify_failed": 0,
+   "surname_items": 5405,
+   "surname_items_placed": 5405
+  },
+  {
+   "sig": "8769",
+   "book": "Sterbeindex (1892–1938)",
+   "type": "index",
+   "images": 81,
+   "spread_files": 79,
+   "single_pages": 2,
+   "aligned": 52,
+   "needs_review": 27,
+   "missing": 0,
+   "missing_labels": "",
+   "entries": 5961,
+   "verify_failed": 0,
+   "surname_items": 5351,
+   "surname_items_placed": 5351
+  }
+ ],
+ "coverage": [
+  {
+   "sig": "8708",
+   "type": "baptism",
+   "table_cells": 19820,
+   "mapped": 18708,
+   "unmapped": 1112,
+   "mapped_pct": 94.39,
+   "files_with_unmapped": 80,
+   "files": 202,
+   "halves_without_table": 5
+  },
+  {
+   "sig": "12276",
+   "type": "baptism",
+   "table_cells": 24611,
+   "mapped": 23440,
+   "unmapped": 1171,
+   "mapped_pct": 95.24,
+   "files_with_unmapped": 120,
+   "files": 305,
+   "halves_without_table": 7
+  },
+  {
+   "sig": "6346-TB-09",
+   "type": "baptism",
+   "table_cells": 1164,
+   "mapped": 1137,
+   "unmapped": 27,
+   "mapped_pct": 97.68,
+   "files_with_unmapped": 7,
+   "files": 18,
+   "halves_without_table": 0
+  },
+  {
+   "sig": "11197",
+   "type": "marriage",
+   "table_cells": 14483,
+   "mapped": 14215,
+   "unmapped": 268,
+   "mapped_pct": 98.15,
+   "files_with_unmapped": 77,
+   "files": 400,
+   "halves_without_table": 1
+  },
+  {
+   "sig": "12287",
+   "type": "marriage",
+   "table_cells": 8967,
+   "mapped": 8883,
+   "unmapped": 84,
+   "mapped_pct": 99.06,
+   "files_with_unmapped": 34,
+   "files": 171,
+   "halves_without_table": 0
+  },
+  {
+   "sig": "8758",
+   "type": "death",
+   "table_cells": 21288,
+   "mapped": 21207,
+   "unmapped": 81,
+   "mapped_pct": 99.62,
+   "files_with_unmapped": 22,
+   "files": 200,
+   "halves_without_table": 1
+  },
+  {
+   "sig": "8762",
+   "type": "index",
+   "table_cells": 14778,
+   "mapped": 14602,
+   "unmapped": 176,
+   "mapped_pct": 98.81,
+   "files_with_unmapped": 12,
+   "files": 81,
+   "halves_without_table": 29
+  },
+  {
+   "sig": "8766",
+   "type": "index",
+   "table_cells": 15092,
+   "mapped": 14909,
+   "unmapped": 183,
+   "mapped_pct": 98.79,
+   "files_with_unmapped": 14,
+   "files": 81,
+   "halves_without_table": 30
+  },
+  {
+   "sig": "8769",
+   "type": "index",
+   "table_cells": 14791,
+   "mapped": 14635,
+   "unmapped": 156,
+   "mapped_pct": 98.95,
+   "files_with_unmapped": 10,
+   "files": 81,
+   "halves_without_table": 30
+  }
+ ]
+}

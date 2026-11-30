@@ -1,0 +1,256 @@
+{
+ "generated": "2026-11-30 14:27:42",
+ "parish": "st-dionysen-oberaich",
+ "version": 2,
+ "occurrences": 3543,
+ "distinct_forms": 2041,
+ "parish_lexicon_entries": 3057,
+ "parish_lexicon_forms": 2041,
+ "outcomes_by_form": {
+  "attested": 742,
+  "new_or_rare": 1223,
+  "possible_misread": 76
+ },
+ "outcomes_by_occurrence": {
+  "attested": 2096,
+  "new_or_rare": 1336,
+  "possible_misread": 111
+ },
+ "top20_possible_misread": [
+  {
+   "form": "Meier",
+   "constraint": "",
+   "occurrences": 10,
+   "suggestion": "Meyer",
+   "confidence": 0.551,
+   "confusions": "ey/ei spelling",
+   "ocr_conf": 0.29
+  },
+  {
+   "form": "Berans",
+   "constraint": "",
+   "occurrences": 5,
+   "suggestion": "Behrens",
+   "confidence": 0.637,
+   "confusions": "silent h dropped, a/e",
+   "ocr_conf": 0.262
+  },
+  {
+   "form": "Pöhl",
+   "constraint": "",
+   "occurrences": 4,
+   "suggestion": "Pohl",
+   "confidence": 0.523,
+   "confusions": "umlaut dots lost/added on o",
+   "ocr_conf": 0.311
+  },
+  {
+   "form": "Krantinger",
+   "constraint": "",
+   "occurrences": 3,
+   "suggestion": "Krautinger",
+   "confidence": 0.608,
+   "confusions": "n/u (Kurrent minims)",
+   "ocr_conf": 0.232
+  },
+  {
+   "form": "Lanner",
+   "constraint": "",
+   "occurrences": 3,
+   "suggestion": "Langer",
+   "confidence": 0.44,
+   "confusions": "nn/ng (Kurrent)",
+   "ocr_conf": 0.196
+  },
+  {
+   "form": "Gruher",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Gruber",
+   "confidence": 0.876,
+   "confusions": "h/b",
+   "ocr_conf": 0.083
+  },
+  {
+   "form": "Lengger",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Lenger",
+   "confidence": 0.534,
+   "confusions": "single g read as double",
+   "ocr_conf": 0.157
+  },
+  {
+   "form": "Weiss",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Weiß",
+   "confidence": 0.7,
+   "confusions": "ß/ss",
+   "ocr_conf": 0.212
+  },
+  {
+   "form": "Weissenbacher",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Weißenbacher",
+   "confidence": 0.609,
+   "confusions": "ß/ss",
+   "ocr_conf": 0.365
+  },
+  {
+   "form": "Mullner",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Müller",
+   "confidence": 0.823,
+   "confusions": "umlaut dots lost/added on u, extra minim stroke read as n",
+   "ocr_conf": 0.063
+  },
+  {
+   "form": "Liechtenegger",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Lichtenegger",
+   "confidence": 0.775,
+   "confusions": "ie/i spelling",
+   "ocr_conf": 0.204
+  },
+  {
+   "form": "Rittern",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Ritter",
+   "confidence": 0.817,
+   "confusions": "extra minim stroke read as n",
+   "ocr_conf": 0.144
+  },
+  {
+   "form": "Sichtenegger",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Lichtenegger",
+   "confidence": 0.8,
+   "confusions": "Kurrent capital L read as S",
+   "ocr_conf": 0.181
+  },
+  {
+   "form": "Lauzer",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Lanzer",
+   "confidence": 0.54,
+   "confusions": "n/u (Kurrent minims)",
+   "ocr_conf": 0.315
+  },
+  {
+   "form": "Höfer",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Hofer",
+   "confidence": 0.714,
+   "confusions": "umlaut dots lost/added on o",
+   "ocr_conf": 0.214
+  },
+  {
+   "form": "Lmk",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Link",
+   "confidence": 0.602,
+   "confusions": "in read as m",
+   "ocr_conf": 0.356
+  },
+  {
+   "form": "Gebhart",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Gebhardt",
+   "confidence": 0.553,
+   "confusions": "dt/t spelling",
+   "ocr_conf": 0.277
+  },
+  {
+   "form": "Furst",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Fürst",
+   "confidence": 0.852,
+   "confusions": "umlaut dots lost/added on u",
+   "ocr_conf": 0.148
+  },
+  {
+   "form": "Ermann",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Hermann",
+   "confidence": 0.529,
+   "confusions": "silent h dropped",
+   "ocr_conf": 0.128
+  },
+  {
+   "form": "Müllerin",
+   "constraint": "",
+   "occurrences": 2,
+   "suggestion": "Müller",
+   "confidence": 0.875,
+   "confusions": "extra minim stroke read as i, extra minim stroke read as n",
+   "ocr_conf": 0.121
+  }
+ ],
+ "books": {
+  "12277": "12277 Taufbuch 5 1883-1938",
+  "9407": "9407 Trauungsbuch 4 1857-1917",
+  "18659": "18659 Trauungsbuch 5 1917-1938",
+  "18657": "18657 Sterbebuch 5 1888-1938"
+ },
+ "index_initial_mismatch_rows": {},
+ "parish_lexicon_source": "non-index books only",
+ "known_cases": [],
+ "stoplist_removals": 389,
+ "model": {
+  "lambda": 3.0,
+  "alpha_rtb": 0.1,
+  "alpha_parish": 0.1,
+  "w_styria": 0.3,
+  "w_parish": 0.0663,
+  "margin": 0.2,
+  "rtb_corpus": "\"1\""
+ },
+ "runtime_s": 11.7,
+ "timings": {
+  "load_items_s": 0.38,
+  "lexicon_build_s": 0.02,
+  "candidate_scoring_s": 9.17,
+  "forms_per_s": 222.6,
+  "dictionary_csv_and_row_lookup_s": 0.11,
+  "per_book_csvs_s": 0.08,
+  "parish_csv_workbook_qa_s": 2.0,
+  "total_s": 11.75,
+  "workers": 16
+ },
+ "qa_totals": {
+  "raw_images_in_manifest": 478,
+  "halves_expected": 948,
+  "halves_in_state": 948,
+  "xlsx_present": 0,
+  "xlsx_header_only_or_empty": 0,
+  "flagged_halves_after_retry": 63,
+  "surname_occurrences": 3543,
+  "stoplist_removals": 389,
+  "copydown_pages": 0,
+  "raw_missing_at_source": []
+ },
+ "deliverables": {
+  "non_index_book_csvs": [
+   "books/st-dionysen-oberaich_12277_surnames.csv",
+   "books/st-dionysen-oberaich_9407_surnames.csv",
+   "books/st-dionysen-oberaich_18659_surnames.csv",
+   "books/st-dionysen-oberaich_18657_surnames.csv"
+  ],
+  "index_book_csvs_extra": [],
+  "parish_combined_csv": "st-dionysen-oberaich_all_books_surnames.csv",
+  "dictionary_csv": "surname_dictionary_st-dionysen-oberaich.csv",
+  "workbook": "st-dionysen-oberaich_surnames_consolidated.xlsx"
+ }
+}

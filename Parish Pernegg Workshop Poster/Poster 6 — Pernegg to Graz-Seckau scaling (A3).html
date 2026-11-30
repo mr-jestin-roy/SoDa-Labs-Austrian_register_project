@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poster 6 — From Pernegg to Graz-Seckau: four parishes, measured throughput, and what scaling costs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* A3 portrait sheet in the style of Posters 1–5: chip + title, bottom-line box, two columns of numbered panels, setup footer. */
+@page{size:297mm 420mm;margin:0}
+:root{--ink:#1c1f1d;--mut:#5b625e;--line:#d9dcd6;--paper:#fff;--tint:#fbf3ec;--rust:#a8471c;--rustd:#8a3a17;--good:#2f6f3e;--bad:#a63d3d;--warn:#9a6a10;--blue:#2f5d8a;
+--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:#eceae6}
+body{font:9.8pt/1.38 var(--body);color:var(--ink)}
+.sheet{width:297mm;min-height:420mm;margin:0 auto;background:var(--paper);padding:9mm 13mm 6mm;display:flex;flex-direction:column;gap:3.5mm}
+@media print{html,body{background:#fff}.sheet{margin:0}}
+.top{display:flex;justify-content:space-between;align-items:center}
+.chip{background:var(--rust);color:#fff;font:600 9.5pt var(--body);padding:4px 12px;border-radius:999px}
+.org{font:600 9pt var(--body);color:var(--mut)}
+h1{font:700 24pt/1.08 var(--body);margin:2mm 0 1mm;letter-spacing:-.01em}
+.sub{font-size:11pt;color:var(--ink);margin:0;max-width:250mm}
+.by{font-size:10pt;color:var(--mut);margin:1mm 0 0}.by b{color:var(--ink)}
+hr.rule{border:0;border-top:2px solid var(--rust);margin:1mm 0 0}
+.bottom{background:var(--tint);border-radius:6px;padding:3mm 4.5mm;font-size:10pt}
+.bottom b.k{color:var(--rust)}
+.g{color:var(--good);font-weight:600}.r{color:var(--bad);font-weight:600}.w{color:var(--warn);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3mm}
+.kpi{border:1px solid var(--line);border-radius:6px;padding:2mm 2.5mm}
+.kpi b{display:block;font:700 15pt var(--body);color:var(--rust);line-height:1.1}
+.kpi span{font-size:8.6pt;color:var(--mut)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7mm}
+.col{display:flex;flex-direction:column;gap:4mm;min-width:0}
+h2{font:700 12pt var(--body);margin:0 0 1.5mm}
+h2 .n{color:var(--rust);margin-right:5px}
+table{width:100%;border-collapse:collapse;font-size:8.8pt}
+th,td{text-align:left;padding:1.2mm 1.8mm;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--ink);border-bottom:1.5px solid #bfc4bd;background:#f6f6f4}
+td.m,th.m{text-align:right;font-family:var(--mono);font-size:8.4pt;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:1.5px solid #bfc4bd}
+code{font:8.6pt var(--mono);background:#f1efeb;padding:0 4px;border-radius:3px}
+.note{font-size:8.4pt;color:var(--mut);margin:1.2mm 0 0}
+.box{border:1.5px solid var(--rust);border-radius:6px;padding:3mm 3.5mm}
+.box.soft{border-color:var(--line);background:#fafaf8}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2mm;margin-top:1mm}
+.st{border:1.5px solid var(--c);border-radius:5px;padding:1.6mm;font-size:8.2pt;line-height:1.3}
+.st b{display:block;color:var(--c);font-size:9pt;margin-bottom:.5mm}
+.gpu{--c:var(--rust)}.cpu{--c:#6b716d}.net{--c:var(--blue)}
+ul{margin:0;padding-left:5mm;display:grid;gap:1.2mm}
+.bar{display:grid;grid-template-columns:40mm minmax(0,1fr) 27mm;gap:2mm;align-items:center;font-size:9pt;margin:1.4mm 0}
+.trk{height:3.4mm;background:#f1efeb;border-radius:2px;position:relative;overflow:hidden}
+.trk i{position:absolute;top:0;bottom:0;left:0;border-radius:2px}
+.bar span:last-child{font-family:var(--mono);text-align:right;font-size:8.4pt;white-space:nowrap}
+footer{margin-top:auto;border-top:1px solid var(--line);padding-top:2.5mm;font-size:8.4pt;color:var(--mut)}
+footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<div class="top"><span class="chip">Poster 6 · Two-phase GPU schedule · Text-only RTB surname layer · Diocese scaling</span><span class="org">SoDa Labs · Monash University · 1 Dec 2026</span></div>
+<div>
+ <h1>Four Parishes Done on One A100; the Diocese Needs More GPUs</h1>
+ <p class="sub">Pernegg plus three neighbouring Graz-Seckau parishes, OCR'd with Chandra OCR-2, recombined into one Excel table per scanned spread, and given RTB-based surname suggestions. Measured rates turn into a schedule for Ring 1 and a cost estimate for the whole diocese.</p>
+ <p class="by"><b>Jestin Roy</b> · SoDa Labs, Monash University</p>
+ <hr class="rule">
+</div>
+
+<div class="bottom"><b class="k">Bottom line</b> — Splitting the GPU into an <b>OCR-only phase</b> (Chandra alone, 28 requests in flight) and a separate <b>decision phase</b> raised OCR to <b>1,698 half-pages/h</b> and cut retries from ~40% to ~3%. Surname suggestions run <b>text-only on the CPU in about a minute per parish</b>, and never overwrite the OCR. A systematic error surfaced: Chandra reads the Kurrent capital <b>S as F, L, R or G</b>, which the index-page letter fixes at 0.69–0.99 confidence. Ring 1 finishes inside this Nectar reservation; <span class="r">Graz-Seckau as a whole is ~25 GPU-days of OCR</span> on one A100.</div>
+
+<div class="kpis">
+ <div class="kpi"><b>4</b><span>parishes complete: OCR, decision, surnames, spread Excel</span></div>
+ <div class="kpi"><b>23</b><span>books in scope (Pernegg 9 incl. index; neighbours non-index only)</span></div>
+ <div class="kpi"><b>6,909</b><span>half-pages OCR'd and parsed</span></div>
+ <div class="kpi"><b>49,938</b><span>surnames read</span></div>
+ <div class="kpi"><b>3,508</b><span>possible misreads, each with a suggestion + confidence</span></div>
+ <div class="kpi"><b>1,698/h</b><span>OCR half-pages per hour, Chandra alone on one A100</span></div>
+</div>
+
+<section><h2><span class="n">1</span>Results per parish (registers covering 1900–1938)</h2>
+ <table>
+  <tr><th>Parish</th><th class="m">Books</th><th class="m">Half-pages</th><th class="m">Spreads aligned / total</th><th class="m">Surnames</th><th class="m">Attested</th><th class="m">Possible misread</th><th class="m">New / rare</th></tr>
+  <tr><td>Pernegg</td><td class="m">9 (6+3 idx)</td><td class="m">3,059</td><td class="m">1,113 / 1,520</td><td class="m">30,503</td><td class="m">18,862</td><td class="m">2,814</td><td class="m">8,827</td></tr>
+  <tr><td>Breitenau</td><td class="m">6</td><td class="m">2,420</td><td class="m" id="breitenau-spreads">970 / 1,204</td><td class="m">13,899</td><td class="m">8,930</td><td class="m">522</td><td class="m">4,447</td></tr>
+  <tr><td>St. Dionysen-Oberaich</td><td class="m">4</td><td class="m">948</td><td class="m">303 / 470</td><td class="m">3,543</td><td class="m">2,096</td><td class="m">111</td><td class="m">1,336</td></tr>
+  <tr><td>Röthelstein</td><td class="m">4</td><td class="m">482</td><td class="m">187 / 237</td><td class="m">1,993</td><td class="m">1,089</td><td class="m">61</td><td class="m">843</td></tr>
+  <tr class="tot"><td>Total</td><td class="m">23</td><td class="m">6,909</td><td class="m" id="total-spreads">2,573 / 3,431</td><td class="m">49,938</td><td class="m">30,977</td><td class="m">3,508</td><td class="m">15,453</td></tr>
+ </table>
+ <p class="note"><b>Spreads</b>: each scanned double page is split at the midline for OCR, then the left and right halves are rejoined into one Excel table with a fixed column set per register type. <i>Aligned</i> = both halves have the same entry count; the rest are flagged for review. No cell is lost in either case. Page 269 of Pernegg 12276 is missing at the source.</p>
+</section>
+
+<div class="cols">
+<div class="col">
+
+
+
+<section><h2><span class="n">2</span>Two-phase GPU schedule, CPU stages in between</h2>
+ <table>
+  <tr><th>Stage</th><th>Setting</th><th class="m">Measured rate</th></tr>
+  <tr><td>OCR, before</td><td>Chandra + decider sharing the GPU, 14 in flight</td><td class="m">~540 halves/h</td></tr>
+  <tr><td>OCR, after</td><td>Chandra alone, 28 in flight, penalty on 1st pass</td><td class="m g">1,698 halves/h</td></tr>
+  <tr><td>OCR, index pages</td><td>same</td><td class="m">1,237 halves/h</td></tr>
+  <tr><td>Decision stage</td><td>4 copies, 16 in flight, 16k-token batches</td><td class="m">~3,400–3,800 halves/h</td></tr>
+  <tr><td>Surname layer</td><td>16 CPU workers, ~250 forms/s</td><td class="m">~1 min / parish</td></tr>
+  <tr><td>Spread rejoin + QA</td><td>16 CPU workers</td><td class="m">~25 s / parish</td></tr>
+ </table>
+ <p class="note">Order: download → split → <b>OCR (GPU)</b> → <b>decide (GPU)</b> → surnames + spread rejoin (CPU). Per request ~7,500 image tokens in, ~1,800 out, 25 ms per output token: decoding is the bottleneck. Retries fell from 31 of 75 halves to 81 of 2,435 with the penalty on the first pass.</p>
+</section>
+
+<section class="box"><h2><span class="n">3</span>Kurrent capital S: a systematic misreading</h2>
+ <table>
+  <tr><th>Page (index S, 8766)</th><th>Chandra read</th><th>Suggestion</th><th class="m">Confidence</th></tr>
+  <tr><td>Sollgruber Alfred 18.9.</td><td>Follgruber</td><td>Sollgruber</td><td class="m g">0.90</td></tr>
+  <tr><td>Seidinger Marie 23.9.</td><td>Leidinger</td><td>Seidinger</td><td class="m g">0.99</td></tr>
+  <tr><td>Seidl Josefine 8.1.</td><td>Riedl</td><td>Seidl</td><td class="m g">0.87</td></tr>
+  <tr><td>Sobel Valpurga 15.11.</td><td>Gobel</td><td>Sobel</td><td class="m">0.69</td></tr>
+  <tr><td>Saleiko Anna 14.11.</td><td>Laleiko</td><td>Saleiko (not in RTB)</td><td class="m g">0.97</td></tr>
+ </table>
+ <p class="note">Dates and register numbers are read correctly; only the initial is wrong, consistently. It looked like a loop (14× "Follgruber" on one page) but is a real family. A stricter repetition penalty would have suppressed true repeats. The index letter constrains the initial: 725–775 rows per index book (~14%) disagreed with their page letter.</p>
+</section>
+
+<section class="box"><h2><span class="n">4</span>What the whole diocese costs on one A100</h2>
+ <div class="bar"><span>Downloads (~515 k images)</span><div class="trk"><i style="width:44%;background:var(--blue)"></i></div><span>~11 days</span></div>
+ <div class="bar"><span>OCR (~1.03 M halves)</span><div class="trk"><i style="width:100%;background:var(--rust)"></i></div><span>~25 GPU-days</span></div>
+ <div class="bar"><span>Decision stage</span><div class="trk"><i style="width:48%;background:#c98a5e"></i></div><span>~12 GPU-days</span></div>
+ <div class="bar"><span>Surnames + spreads</span><div class="trk"><i style="width:1%;background:#6b716d"></i></div><span>&lt; 1 day CPU</span></div>
+ <table style="margin-top:2mm">
+  <tr><th>Scope</th><th class="m">Parishes</th><th class="m">Books in scope</th><th class="m">OCR on one A100</th></tr>
+  <tr><td>Graz-Seckau</td><td class="m">358</td><td class="m">2,374</td><td class="m">~25 days</td></tr>
+  <tr><td>All Austria (20 Matricula collections)</td><td class="m">2,873</td><td class="m">66,516</td><td class="m r">~2 GPU-years</td></tr>
+ </table>
+ <p class="note">Assumes ~218 images per book (Ring 1 average) and the measured 1,698 halves/h; Linz alone is 48,830 books because it catalogues one book per parish per year. The Nectar disk is ephemeral and the reservation ends 2 Dec, so scaling needs <b>several GPUs</b> (OCR parallelises per book with no cross-talk) <b>and persistent storage</b> for images between download and OCR.</p>
+</section>
+
+</div>
+<div class="col">
+
+<section><h2><span class="n">5</span>Surname layer: suggest, never replace</h2>
+ <table>
+  <tr><th>Evidence</th><th>How it is used</th></tr>
+  <tr><td>RTB 1942 corpus</td><td>1.88 M rows → 179,018 surnames, with frequency (overall, Styria) and the source record (volume, page, town)</td></tr>
+  <tr><td>Parish lexicon</td><td>Surnames recurring in the parish's own non-index books raise their prior; index books are excluded so a repeated misreading can't become a "local name"</td></tr>
+  <tr><td>Kurrent confusions</td><td>Weighted edits: rn↔m, u↔n, long s↔f, capital S↔F/L/R/G, minim strokes, ß/ss, umlauts</td></tr>
+  <tr><td>Index letter</td><td>On "Index S" pages the surname must start with S</td></tr>
+ </table>
+ <p class="note">score(c | OCR) ∝ exp(−3·confusion cost) × prior(c), normalised over the OCR form and up to 5 candidates. A suggestion is made only if it beats the OCR form by ≥ 0.20; otherwise <i>attested</i> (form is known) or <i>new / rare</i> (possible genuine name, insufficient evidence). Outputs: one CSV per book, a parish CSV, and a dictionary of OCR form → candidates + confidence + RTB citation.</p>
+ <p class="note"><span class="w">Limit</span>: text alone cannot choose between two real surnames (Follgruber vs Sollgruber in a register book, where no index letter applies) and missed Grubauer for "Girnbauer". Decider-Flash with row crops was tested and dropped: only 23 of 40 crops (58%) showed the right row.</p>
+</section>
+
+<section><h2><span class="n">6</span>Schedule for Ring 1 (measured rates)</h2>
+ <table>
+  <tr><th>Step</th><th class="m">Volume</th><th class="m">Est. time</th><th class="m">Done by (VM, UTC)</th></tr>
+  <tr><td>Breitenau decision stage + spreads</td><td class="m">1,273 halves</td><td class="m">~22 min</td><td class="m g">done 15:32</td></tr>
+  <tr><td>Deliverables, dashboard, commit, Slack</td><td class="m">4 parishes</td><td class="m">~13 min</td><td class="m">15:45</td></tr>
+  <tr><td>Frohnleiten OCR (9 books)</td><td class="m">~3,900 halves</td><td class="m">~2.3 h</td><td class="m">~18:05</td></tr>
+  <tr><td>Bruck an der Mur OCR (22 books)</td><td class="m">~9,000 halves</td><td class="m">~5.3 h</td><td class="m">~23:25</td></tr>
+  <tr><td>Decision + surnames + spreads, both</td><td class="m">~12,900 halves</td><td class="m">~1 h</td><td class="m">~00:30, 1 Dec</td></tr>
+  <tr class="tot"><td>Ring 1 complete</td><td class="m">5 parishes</td><td class="m">~9 h</td><td class="m">before the 2 Dec deadline</td></tr>
+ </table>
+ <p class="note">Bruck's downloads (~1,900 images/h) finish about 17:05 and stay ahead of OCR (~850 images/h).</p>
+</section>
+
+<section class="box soft"><h2><span class="n">7</span>Setup and files</h2><p class="note" style="margin:0"><b style="color:var(--ink)">Setup</b>: Chandra OCR-2 (datalab-to/chandra-ocr-2) on vLLM 0.34, A100 80 GB vGPU, 32 k context, max 4,096 output tokens, temperature 0.1 · Decider-Flash v1.2 (4B) on transformers, T = 1.554 · RTB 1942 corpus, 5 volumes · Matricula catalogue: 2,873 parishes, 222,373 books.</p><p class="note"><b style="color:var(--ink)">Files</b>: per-spread Excel, per-book and parish workbooks, surname CSVs and dictionary in <code>Google Drive Excel outputs for Paul/</code>; code in <code>Phase 2 Parish Pernegg/pipeline/</code> and <code>rtb_corpus/</code>; progress dashboard in <code>Parish Graph Dashboard/</code>.</p></section>
+
+
+
+</div>
+</div>
+
+
+
+</div>
+</body>
+</html>

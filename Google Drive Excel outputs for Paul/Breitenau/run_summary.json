@@ -1,0 +1,113 @@
+{
+ "generated": "2026-11-30 15:29:22",
+ "books": [
+  {
+   "signature": "12877",
+   "book": "12877 Taufbuch 7 1881-1905",
+   "images": 247,
+   "halves": 492,
+   "halves_done": 492,
+   "rows": 3920,
+   "flagged_first_pass": 251,
+   "flagged_after_retry": 14,
+   "rows_to_review": 2724,
+   "missing": 0,
+   "tokens": 1196992,
+   "ocr_wall_h": 0.347,
+   "pages_per_h": 708.3
+  },
+  {
+   "signature": "12878",
+   "book": "12878 Taufbuch 8 1906-1927",
+   "images": 286,
+   "halves": 570,
+   "halves_done": 570,
+   "rows": 4188,
+   "flagged_first_pass": 307,
+   "flagged_after_retry": 28,
+   "rows_to_review": 3043,
+   "missing": 0,
+   "tokens": 1597264,
+   "ocr_wall_h": 0.45,
+   "pages_per_h": 633.3
+  },
+  {
+   "signature": "8788",
+   "book": "8788 Trauungsbuch 5 1856-1911",
+   "images": 239,
+   "halves": 476,
+   "halves_done": 476,
+   "rows": 3619,
+   "flagged_first_pass": 80,
+   "flagged_after_retry": 27,
+   "rows_to_review": 1896,
+   "missing": 0,
+   "tokens": 886678,
+   "ocr_wall_h": 0.256,
+   "pages_per_h": 928.0
+  },
+  {
+   "signature": "12876",
+   "book": "12876 Trauungsbuch 6 1912-1938",
+   "images": 136,
+   "halves": 270,
+   "halves_done": 270,
+   "rows": 2662,
+   "flagged_first_pass": 40,
+   "flagged_after_retry": 6,
+   "rows_to_review": 1596,
+   "missing": 0,
+   "tokens": 529710,
+   "ocr_wall_h": 0.195,
+   "pages_per_h": 693.4
+  },
+  {
+   "signature": "8791",
+   "book": "8791 Sterbebuch 5 1847-1911",
+   "images": 231,
+   "halves": 460,
+   "halves_done": 460,
+   "rows": 4127,
+   "flagged_first_pass": 37,
+   "flagged_after_retry": 6,
+   "rows_to_review": 2037,
+   "missing": 0,
+   "tokens": 845234,
+   "ocr_wall_h": 0.241,
+   "pages_per_h": 955.1
+  },
+  {
+   "signature": "12880",
+   "book": "12880 Sterbebuch 6 1912-1938",
+   "images": 77,
+   "halves": 152,
+   "halves_done": 152,
+   "rows": 996,
+   "flagged_first_pass": 9,
+   "flagged_after_retry": 3,
+   "rows_to_review": 577,
+   "missing": 0,
+   "tokens": 275052,
+   "ocr_wall_h": 0.097,
+   "pages_per_h": 783.0
+  }
+ ],
+ "totals": {
+  "images": 1216,
+  "halves": 2420,
+  "halves_done": 2420,
+  "rows": 19512,
+  "flagged_first_pass": 724,
+  "flagged_after_retry": 84,
+  "rows_to_review": 11873,
+  "missing": 0
+ },
+ "review_counts": {
+  "half-page issues": 819,
+  "filler rows p>0.5": 4314,
+  "RTB name suggestions": 10282,
+  "date-range violations": 3135,
+  "missing or skipped": 0,
+  "per-book summary": 6
+ }
+}
