@@ -59,14 +59,16 @@ column template per register type, text-only surname suggestions and a Year colu
 
 ```bash
 python3 pipeline/spread_merge.py                                  # Pernegg: build + verify (~40 s)
-python3 pipeline/spread_merge.py --parish roethelstein --sync     # pull that parish's out/ from the VM, then build
+python3 pipeline/spread_merge.py --parish frohnleiten --sync      # pull that parish's out/ from the VM, then build
 ```
 
-Other parishes read `Graz-Seckau OCR/vm_snapshot/<slug>/out/xlsx/<book>/` and
-`.../out/surnames_v2/books/*_<book>_surnames.csv`, and write `.../out/xlsx_spreads/`. Book types and
-year ranges come from `books_1900_1938.csv`. A missing surname CSV only leaves those columns empty.
+Each parish lives in `Google Drive Excel outputs for Paul/<Display name>/` (change with `--root`):
+it reads `xlsx/<book>/`, `surnames_v2/books/*_<book>_surnames.csv` and `run_summary_per_book.csv`, and
+writes `xlsx_spreads/`. `state.sqlite` stays in the pipeline folders (`run_2026-11-30/work/` for
+Pernegg, `Graz-Seckau OCR/vm_snapshot/<slug>/work/` otherwise), raw manifests in `vm_snapshot/raw/`.
+Book types and year ranges come from `books_1900_1938.csv`. A missing surname CSV only leaves those
+columns empty. Needs only `openpyxl`.
 Outside Pernegg only non-index books are in scope; index books are left out of the build and the QA.
-Pernegg writes to `run_2026-11-30/out/xlsx_spreads/`. Needs only `openpyxl`.
 
 Outputs: `<sig>/<label>.xlsx` (sheets `Entries`, verbatim `Left_Page` / `Right_Page`, `Column_map`,
 `Text blocks`), `<sig>/_book_<sig>_all_spreads.xlsx`, `<parish>_parish_all_books.xlsx` (a sheet per

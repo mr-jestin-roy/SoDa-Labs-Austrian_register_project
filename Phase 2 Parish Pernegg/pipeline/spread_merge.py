@@ -19,14 +19,17 @@ Entry segmentation (per half): a row starts a new entry ("anchor") or continues 
 Column mapping onto the template: spread_template.py. Cells are moved, never edited; what cannot be
 placed goes to the "unmapped" column. Verbatim half tables are kept as Left_Page / Right_Page.
 
-Outputs (<out>/): <sig>/<label>.xlsx, <sig>/_book_<sig>_all_spreads.xlsx,
-<parish>_parish_all_books.xlsx, QA_spread_report.csv, QA_book_summary.csv, mapping_coverage.csv,
-build_log.json.
+Per parish, under <root>/<Display name>/ (default root: "Google Drive Excel outputs for Paul"):
+  reads  xlsx/<sig>/, surnames_v2/, run_summary_per_book.csv
+  writes xlsx_spreads/<sig>/<label>.xlsx, <sig>/_book_<sig>_all_spreads.xlsx,
+         <parish>_parish_all_books.xlsx, QA_spread_report.csv, QA_book_summary.csv,
+         QA_verification_<parish>.csv, mapping_coverage.csv, build_log.json
+Pipeline state (state.sqlite, raw manifests) stays in the pipeline folders.
 
 Usage:
   python spread_merge.py                          # Pernegg
-  python spread_merge.py --parish roethelstein [--sync]
-  options: --workers 16  --books SIG...  --verify-only
+  python spread_merge.py --parish frohnleiten [--sync]
+  options: --root DIR  --workers 16  --books SIG...  --verify-only
 """
 from __future__ import annotations
 
@@ -987,47 +990,67 @@ def verify_one(job):
 HERE = Path(__file__).resolve().parent
 PHASE2 = HERE.parent
 REPO = PHASE2.parent
+DEFAULT_ROOT = REPO / "Google Drive Excel outputs for Paul"
+SNAPSHOT = REPO / "Graz-Seckau OCR" / "vm_snapshot"
+DISPLAY_NAMES = {"pernegg": "Pernegg", "roethelstein": "Roethelstein",
+                 "st-dionysen-oberaich": "St. Dionysen-Oberaich", "breitenau": "Breitenau",
+                 "frohnleiten": "Frohnleiten", "bruck-an-der-mur": "Bruck an der Mur"}
 VM_HOST = "RTB_Backed_VLM_Machine1"
+
+
+def display_name(parish: str) -> str:
+    """Folder name in the deliverables root (same names as sync_outputs_to_mac.sh)."""
+    if parish in DISPLAY_NAMES:
+        return DISPLAY_NAMES[parish]
+    import config as C
+    path = C.books_csv()
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        name = next((r["parish_name"] for r in csv.DictReader(f)
+                     if r.get("parish_slug") == parish and r.get("parish_name")), None)
+    return name or parish
+
+
+def deliverables(parish: str, root: str | None) -> Path:
+    return Path(root or DEFAULT_ROOT) / display_name(parish)
+
+
+def work_dir(parish: str) -> Path:
+    """Pipeline state (state.sqlite), kept outside the deliverables."""
+    return PHASE2 / "run_2026-11-30" / "work" if parish == "pernegg" else SNAPSHOT / parish / "work"
+
+
+def manifest_root(parish: str) -> Path:
+    return work_dir(parish) / "manifests" if parish == "pernegg" else SNAPSHOT / "raw" / parish
 
 
 def sync_parish(parish: str, base: Path):
     """Read-only pull of this parish's outputs, state db and raw manifests. Never copies images."""
     ssh = ["-e", "ssh -o BatchMode=yes -o ConnectTimeout=20"]
     skip = ["--exclude", "*.jpg", "--exclude", "*.jpeg", "--exclude", "*.png", "--exclude", "*.part",
-            "--exclude", "*.tmp", "--exclude", "halves/", "--exclude", "xlsx_spreads/"]
-    root = "/mnt/pernegg" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/{parish}"
-    for sub in ("out", "work"):
-        (base / sub).mkdir(parents=True, exist_ok=True)
-    subprocess.run(["rsync", "-a", "--prune-empty-dirs", *ssh, *skip, f"{VM_HOST}:{root}/out/",
-                    f"{base}/out/"], check=True)
-    subprocess.run(["rsync", "-a", *ssh, f"{VM_HOST}:{root}/work/state.sqlite*", f"{base}/work/"], check=True)
+            "--exclude", "*.tmp", "--exclude", "*.log", "--exclude", "halves/", "--exclude", "crop_check/",
+            "--exclude", "xlsx_spreads/"]
+    remote = "/mnt/pernegg" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/{parish}"
+    work, manifests = work_dir(parish), manifest_root(parish)
+    for d in (base, work, manifests):
+        d.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["rsync", "-a", "--prune-empty-dirs", *ssh, *skip, f"{VM_HOST}:{remote}/out/", f"{base}/"],
+                   check=True)
+    subprocess.run(["rsync", "-a", *ssh, f"{VM_HOST}:{remote}/work/state.sqlite*", f"{work}/"], check=True)
     raw = "/mnt/pernegg/raw/" if parish == "pernegg" else f"/mnt/matricula/graz-seckau/raw/{parish}/"
-    dest = manifest_root(parish, base)
-    dest.mkdir(parents=True, exist_ok=True)
     subprocess.run(["rsync", "-a", "--prune-empty-dirs", *ssh, "--include", "*/", "--include", "manifest.csv",
-                    "--exclude", "*", f"{VM_HOST}:{raw}", f"{dest}/"], check=True)
+                    "--exclude", "*", f"{VM_HOST}:{raw}", f"{manifests}/"], check=True)
 
 
-def manifest_root(parish: str, base: Path) -> Path:
-    return base / "work" / "manifests" if parish == "pernegg" else base.parent / "raw" / parish
-
-
-def parish_base(parish: str, run: str | None) -> Path:
-    if run:
-        return Path(run)
-    return PHASE2 / "run_2026-11-30" if parish == "pernegg" else REPO / "Graz-Seckau OCR" / "vm_snapshot" / parish
-
-
-def expected_images(parish: str, base: Path, sig: str):
+def expected_images(parish: str, sig: str):
     """(manifest rows, {label: set of sides listed in the pipeline state db}), either may be None."""
-    root = manifest_root(parish, base)
+    root = manifest_root(parish)
     man_path = root / (f"oesterreich_graz-seckau_Pernegg_{sig}" if parish == "pernegg" else sig) / "manifest.csv"
     man = None
     if man_path.exists():
         with open(man_path, encoding="utf-8-sig", newline="") as f:
             man = list(csv.DictReader(f))
     halves = None
-    db = base / "work" / "state.sqlite"
+    db = work_dir(parish) / "state.sqlite"
     if db.exists():
         con = sqlite3.connect(db)
         halves = defaultdict(set)
@@ -1059,9 +1082,9 @@ def form_check(rtype, sig, found):
     return "; ".join(bad) or "ok"
 
 
-def book_verdict(parish, base, out_dir, sig, info, found, qa):
+def book_verdict(parish, out_dir, sig, info, found, qa):
     """One verification row per book."""
-    man, listed = expected_images(parish, base, sig)
+    man, listed = expected_images(parish, sig)
     on_disk = {label: set(files) for s_, label, files in found if s_ == sig}
     q = {r["label"]: r for r in qa if r["sig"] == sig}
     row = {"parish": parish, "sig": sig, "book": info["title"], "type": info["type"]}
@@ -1135,12 +1158,12 @@ def is_index_book(parish: str, sig: str) -> bool:
     return bool(b and b.is_index)
 
 
-def parish_setup(parish: str, run: str | None, sync: bool):
+def parish_setup(parish: str, root: str | None, sync: bool):
     """(half xlsx dir, output dir, surname dir, {sig: info}, run-summary csv)."""
-    base = parish_base(parish, run)
+    base = deliverables(parish, root)
     if sync:
         sync_parish(parish, base)
-    xlsx_dir = base / "out" / "xlsx"
+    xlsx_dir = base / "xlsx"
     if not xlsx_dir.is_dir():
         raise SystemExit(f"no per-half Excel yet: {xlsx_dir}")
     books = {}
@@ -1162,7 +1185,7 @@ def parish_setup(parish: str, run: str | None, sync: bool):
             rtype = b.expected_type
             span = (int(b.start), int(b.end)) if b.start and b.end else (None, None)
             books[d.name] = {"title": b.title, "type": rtype, "span": span}
-    return xlsx_dir, base / "out" / "xlsx_spreads", base / "out" / "surnames_v2", books, base / "out" / "run_summary_per_book.csv"
+    return xlsx_dir, base / "xlsx_spreads", base / "surnames_v2", books, base / "run_summary_per_book.csv"
 
 
 # -------------------------------------------------------------------------------------- main
@@ -1176,16 +1199,17 @@ def write_csv(path, cols, rows):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--parish", default="pernegg")
-    ap.add_argument("--run", help="parish base folder (contains out/xlsx); overrides the default")
+    ap.add_argument("--root", default=str(DEFAULT_ROOT),
+                    help="deliverables root holding <Display name>/ folders (default: %(default)s)")
     ap.add_argument("--sync", action="store_true", help="rsync the parish outputs from the VM first")
     ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--books", nargs="*")
     ap.add_argument("--verify-only", action="store_true")
     a = ap.parse_args()
-    xlsx_dir, out_dir, surn_dir, books, summary = parish_setup(a.parish, a.run, a.sync)
+    xlsx_dir, out_dir, surn_dir, books, summary = parish_setup(a.parish, a.root, a.sync)
     if a.books:
         books = {k: v for k, v in books.items() if k in a.books}
-    pending = sorted(p.name for p in manifest_root(a.parish, parish_base(a.parish, a.run)).glob("*")
+    pending = sorted(p.name for p in manifest_root(a.parish).glob("*")
                      if a.parish != "pernegg" and p.is_dir() and p.name not in books and not a.books
                      and not is_index_book(a.parish, p.name))
     if pending:
@@ -1272,10 +1296,9 @@ def main():
         print(b)
     for c in coverage:
         print(c)
-    base = parish_base(a.parish, a.run)
-    verdicts = [book_verdict(a.parish, base, out_dir, sig, books[sig], found, qa) for sig in books]
+    verdicts = [book_verdict(a.parish, out_dir, sig, books[sig], found, qa) for sig in books]
     for sig in pending:
-        man, _ = expected_images(a.parish, base, sig)
+        man, _ = expected_images(a.parish, sig)
         verdicts.append({"parish": a.parish, "sig": sig, "book": catalog_title(a.parish, sig),
                          "images_in_manifest": len(man or []),
                          "verdict": "NOT RUN: no per-half Excel for this book (not OCR'd yet)"})
