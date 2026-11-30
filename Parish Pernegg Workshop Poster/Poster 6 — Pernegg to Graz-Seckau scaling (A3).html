@@ -66,7 +66,7 @@ footer b{color:var(--ink)}
  <hr class="rule">
 </div>
 
-<div class="bottom"><b class="k">Bottom line</b> — Splitting the GPU into an <b>OCR-only phase</b> (Chandra alone, 28 requests in flight) and a separate <b>decision phase</b> raised OCR to <b>1,698 half-pages/h</b> and cut retries from ~40% to ~3%. Surname suggestions run <b>text-only on the CPU in about a minute per parish</b>, and never overwrite the OCR. A systematic error surfaced: Chandra reads the Kurrent capital <b>S as F, L, R or G</b>, which the index-page letter fixes at 0.69–0.99 confidence. Ring 1 finishes inside this Nectar reservation; <span class="r">Graz-Seckau as a whole is ~25 GPU-days of OCR</span> on one A100.</div>
+<div class="bottom"><b class="k">Bottom line</b> — Splitting the GPU into an <b>OCR-only phase</b> (Chandra alone, 28 requests in flight) and a separate <b>decision phase</b> raised OCR to <b>1,698 half-pages/h</b> and cut retries from ~40% to ~3%. Surname suggestions run <b>text-only on the CPU in about a minute per parish</b>, and never overwrite the OCR. A systematic error surfaced: Chandra reads the Kurrent capital <b>S as F, L, R or G</b>, which the index-page letter fixes at 0.69–0.99 confidence. Ring 1 (Pernegg + 5 neighbours, ~22,600 half-pages) finishes about 06:30 UTC on 1 Dec, inside this Nectar reservation; <span class="r">Graz-Seckau as a whole is ~25 GPU-days of OCR</span> on one A100.</div>
 
 <div class="kpis">
  <div class="kpi"><b>4</b><span>parishes complete: OCR, decision, surnames, spread Excel</span></div>
@@ -147,17 +147,17 @@ footer b{color:var(--ink)}
  <p class="note"><span class="w">Limit</span>: text alone cannot choose between two real surnames (Follgruber vs Sollgruber in a register book, where no index letter applies) and missed Grubauer for "Girnbauer". Decider-Flash with row crops was tested and dropped: only 23 of 40 crops (58%) showed the right row.</p>
 </section>
 
-<section><h2><span class="n">6</span>Schedule for Ring 1 (measured rates)</h2>
+<section><h2><span class="n">6</span>Ring 1 progress (status 21:52 UTC, 30 Nov)</h2>
  <table>
-  <tr><th>Step</th><th class="m">Volume</th><th class="m">Est. time</th><th class="m">Done by (VM, UTC)</th></tr>
-  <tr><td>Breitenau decision stage + spreads</td><td class="m">1,273 halves</td><td class="m">~22 min</td><td class="m g">done 15:32</td></tr>
-  <tr><td>Deliverables, dashboard, commit, Slack</td><td class="m">4 parishes</td><td class="m">~13 min</td><td class="m">15:45</td></tr>
-  <tr><td>Frohnleiten OCR (9 books)</td><td class="m">~3,900 halves</td><td class="m">~2.3 h</td><td class="m">~18:05</td></tr>
-  <tr><td>Bruck an der Mur OCR (22 books)</td><td class="m">~9,000 halves</td><td class="m">~5.3 h</td><td class="m">~23:25</td></tr>
-  <tr><td>Decision + surnames + spreads, both</td><td class="m">~12,900 halves</td><td class="m">~1 h</td><td class="m">~00:30, 1 Dec</td></tr>
-  <tr class="tot"><td>Ring 1 complete</td><td class="m">5 parishes</td><td class="m">~9 h</td><td class="m">before the 2 Dec deadline</td></tr>
+  <tr><th>Step</th><th class="m">Halves</th><th class="m">Done by (UTC)</th></tr>
+  <tr><td>4 parishes, all stages</td><td class="m">6,909</td><td class="m g">done 15:32</td></tr>
+  <tr><td>Frohnleiten OCR, 9 books</td><td class="m">3,926</td><td class="m g">done 18:08</td></tr>
+  <tr><td>Bruck an der Mur OCR, 22 books</td><td class="m">5,690 / 11,782</td><td class="m">~01:45</td></tr>
+  <tr><td>Decision, 4 replicas, both</td><td class="m">15,708</td><td class="m">~06:10</td></tr>
+  <tr><td>Surnames + spreads + QA</td><td class="m">2 parishes</td><td class="m">~06:30</td></tr>
+  <tr class="tot"><td>Ring 1 complete (~15 h)</td><td class="m">22,617</td><td class="m">~06:30, 1 Dec</td></tr>
  </table>
- <p class="note">Bruck's downloads (~1,900 images/h) finish about 17:05 and stay ahead of OCR (~850 images/h).</p>
+ <p class="note">Bruck is larger than estimated (11,782 halves, not ~9,000). OCR 1,540–1,850 halves/h; decider ~3,600/h. Deadline 2 Dec.</p>
 </section>
 
 <section class="box soft"><h2><span class="n">7</span>Setup and files</h2><p class="note" style="margin:0"><b style="color:var(--ink)">Setup</b>: Chandra OCR-2 (datalab-to/chandra-ocr-2) on vLLM 0.34, A100 80 GB vGPU, 32 k context, max 4,096 output tokens, temperature 0.1 · Decider-Flash v1.2 (4B) on transformers, T = 1.554 · RTB 1942 corpus, 5 volumes · Matricula catalogue: 2,873 parishes, 222,373 books.</p><p class="note"><b style="color:var(--ink)">Files</b>: per-spread Excel, per-book and parish workbooks, surname CSVs and dictionary in <code>Google Drive Excel outputs for Paul/</code>; code in <code>Phase 2 Parish Pernegg/pipeline/</code> and <code>rtb_corpus/</code>; progress dashboard in <code>Parish Graph Dashboard/</code>.</p></section>
