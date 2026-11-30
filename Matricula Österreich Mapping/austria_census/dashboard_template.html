@@ -1,114 +1,193 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Matricula Austria · non-index registers 1900–1938</title>
+<title>Matricula Austria · parish register pipeline dashboard</title>
 <style>
-:root{--bg:#f7f6f2;--fg:#1f2328;--mut:#6b7280;--card:#fff;--bd:#d9d6cc;--link:#cfcabd;
---done:#cdebd5;--doneS:#2e8b57;--todo:#f6d0cc;--todoS:#e2a49d;--col:#3d5a98}
-@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8e6e0;--mut:#9aa0a6;--card:#1e2125;--bd:#33373d;--link:#3e434a;
---done:#24533a;--doneS:#5fd08e;--todo:#5a2c2a;--todoS:#b5615a;--col:#8fa9e0}}
+:root{--bg:#f7f6f2;--fg:#1f2328;--mut:#6b7280;--card:#fff;--bd:#d9d6cc;--link:#cfcabd;--acc:#3d5a98;
+--l0:#f6d0cc;--l0s:#e2a49d;--l1:#f9dcc4;--l1s:#d99a6c;--l2:#f7e2b0;--l2s:#c8952e;--l3:#e6ebb5;--l3s:#9aa13a;
+--l4:#cfe0f6;--l4s:#4f7fc4;--l5:#e3d8f4;--l5s:#8466c2;--l6:#cdebd5;--l6s:#2e8b57;--na:#ecebe6;--nas:#c9c6bb;--bad:#b3261e;--warn:#9a6700}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8e6e0;--mut:#9aa0a6;--card:#1e2125;--bd:#33373d;--link:#3e434a;--acc:#8fa9e0;
+--l0:#5a2c2a;--l0s:#b5615a;--l1:#5a3b25;--l1s:#d0905e;--l2:#5a4517;--l2s:#e0b452;--l3:#46491c;--l3s:#c2c85a;
+--l4:#1f3a5e;--l4s:#7fa8e8;--l5:#3b2f5a;--l5s:#b39ce8;--l6:#24533a;--l6s:#5fd08e;--na:#2a2d31;--nas:#4a4e55;--bad:#ff8a80;--warn:#e3b341}}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,sans-serif}
-header{position:fixed;top:0;left:0;right:0;min-height:58px;display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:var(--card);border-bottom:1px solid var(--bd);z-index:3}
+a{color:var(--acc)}
+header{position:fixed;top:0;left:0;right:0;min-height:58px;display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:var(--card);border-bottom:1px solid var(--bd);z-index:3}
 header h1{font-size:15px;margin:0 6px 0 0}
-.lg{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-size:13px}.sw{width:12px;height:12px;border-radius:50%}
+.lg{display:inline-flex;align-items:center;gap:5px;color:var(--mut);font-size:12px}.sw{width:11px;height:11px;border-radius:50%;display:inline-block}
 input[type=search]{padding:6px 8px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);min-width:200px;font:inherit;font-size:13px}
 button,label.tg{padding:5px 9px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg);cursor:pointer;font:inherit;font-size:13px;display:inline-flex;gap:5px;align-items:center}
-aside{position:fixed;top:58px;left:0;bottom:0;width:380px;overflow:auto;background:var(--card);border-right:1px solid var(--bd);padding:14px}
+button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+aside{position:fixed;top:58px;left:0;bottom:0;width:360px;overflow:auto;background:var(--card);border-right:1px solid var(--bd);padding:14px}
 aside h2{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
-.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kp div{border:1px solid var(--bd);border-radius:6px;padding:8px}
-.kp b{display:block;font-size:19px;font-variant-numeric:tabular-nums}.kp span{font-size:11.5px;color:var(--mut)}
-.bar{height:10px;border-radius:5px;background:var(--todo);border:1px solid var(--todoS);overflow:hidden}.bar i{display:block;height:100%;background:var(--doneS)}
-.big{margin-top:10px}.big .bar{height:14px}.big p{margin:4px 0 0;font-size:12px;color:var(--mut)}
-table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:5px 4px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:middle}
-th{color:var(--mut);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-tr.row{cursor:pointer}tr.row:hover td{background:var(--bg)}td .bar{width:70px;height:8px}
-.sub{color:var(--mut);font-size:11px}
-main{position:fixed;top:58px;left:380px;right:0;bottom:0}svg{width:100%;height:100%;display:block}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.kp div{border:1px solid var(--bd);border-radius:6px;padding:6px 8px}
+.kp b{display:block;font-size:17px;font-variant-numeric:tabular-nums}.kp span{font-size:11px;color:var(--mut)}
+.bar{height:10px;border-radius:5px;background:var(--l0);border:1px solid var(--l0s);overflow:hidden;display:flex}.bar i{display:block;height:100%}
+.big{margin-top:8px}.big .bar{height:14px}.big p,.rt p{margin:4px 0;font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:5px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:middle}
+th{color:var(--mut);font-weight:600;position:sticky;top:0;background:var(--card);cursor:pointer;white-space:nowrap}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--bg)}
+.sub{color:var(--mut);font-size:11px}.mono{font-family:ui-monospace,Menlo,monospace;font-size:11px;word-break:break-all}
+.pill{display:inline-block;padding:1px 7px;border-radius:10px;font-size:11px;white-space:nowrap;border:1px solid}
+.pg{display:flex;align-items:center;gap:5px;justify-content:flex-end}.pg .bar{width:46px;height:7px}
+.rt table td,.rt table th{padding:3px 4px;position:static}.ok{color:var(--l6s)}.stale{color:var(--warn);font-weight:600}
+main{position:fixed;top:58px;left:360px;right:0;bottom:0;overflow:auto}
+#tables{padding:12px 16px 40px}#crumb{font-size:13px;margin-bottom:8px}#crumb a{cursor:pointer}
+#tools{display:flex;gap:8px;align-items:center;margin:4px 0 10px;flex-wrap:wrap}
+#treeview{position:absolute;inset:0;display:none}svg{width:100%;height:100%;display:block}
 text{fill:var(--fg);font-size:11px;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
 .lnk{fill:none;stroke:var(--link);stroke-width:1.2px}
-#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font-size:12px;display:none;max-width:340px;z-index:4;box-shadow:0 2px 10px rgba(0,0,0,.12)}
-#note{font-size:12px;color:var(--mut);margin-top:12px}
-@media (max-width:860px){header{height:auto;position:static}aside{position:static;width:auto}main{position:relative;left:0;top:0;height:85vh}}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font-size:12px;display:none;max-width:360px;z-index:4;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+.hint{font-size:12px;color:var(--mut);margin:0 0 8px}
+@media (max-width:900px){header{position:static}aside{position:static;width:auto}main{position:relative;left:0;top:0;height:auto}#treeview{position:relative;height:80vh}}
 </style></head><body>
-<header><h1>Matricula Österreich · non-index registers 1900–1938</h1>
-<span class="lg"><span class="sw" style="background:var(--done);border:2px solid var(--doneS)"></span>completed</span>
-<span class="lg"><span class="sw" style="background:var(--todo)"></span>not yet</span>
+<header><h1>Matricula Österreich · register pipeline</h1>
+<span id="legend"></span>
 <input id="q" type="search" placeholder="find parish or archival ID">
-<button id="collapse">Collapse</button><button id="expand">Expand dioceses</button>
-<label class="tg"><input type="checkbox" id="hide0" checked>hide parishes with no books</label>
-<label class="tg"><input type="checkbox" id="onlyDone">only parishes with completed books</label>
+<button id="vt" class="on">Tables</button><button id="vg">Tree</button>
 </header>
-<aside><div class="kp" id="kp"></div><div class="big" id="big"></div>
-<h2>Dioceses and collections</h2><table id="tbl"></table><div id="note"></div></aside>
-<main><svg></svg></main><div id="tip"></div>
+<aside>
+<div id="sync"></div>
+<h2>Catalogue (what Matricula lists, all years)</h2><div class="kp" id="kc"></div>
+<h2>Processing (1900–1938 books with images)</h2><div class="kp" id="kpp"></div><div class="big" id="big"></div>
+<h2>Pipeline runtime</h2><div class="rt" id="rt"></div>
+<div class="note" id="note"></div>
+</aside>
+<main><div id="tables"><div id="crumb"></div><div id="tools"></div><div id="tbl"></div></div>
+<div id="treeview"><svg></svg></div></main><div id="tip"></div>
 <!--D3-->
 <script>
-function fitTop(){if(innerWidth<=860)return;const h=document.querySelector("header").offsetHeight+"px";document.querySelector("aside").style.top=h;document.querySelector("main").style.top=h}
+function fitTop(){if(innerWidth<=900)return;const h=document.querySelector("header").offsetHeight+"px";document.querySelector("aside").style.top=h;document.querySelector("main").style.top=h}
 fitTop();addEventListener("resize",fitTop);
-const D=/*DATA*/null, fmt=d3.format(","), pct=d3.format(".1%");
-const K=D.k;
-const kp=[["dioceses",D.c.length],["parishes",d3.sum(D.c,c=>c.c.length)],["parishes with books",d3.sum(D.c,c=>c.c.filter(p=>p.k.non_index_books).length)],
- ["non-index books",K.non_index_books],["completed",K.non_index_completed],["remaining",K.non_index_remaining]];
-d3.select("#kp").selectAll("div").data(kp).join("div").html(d=>`<b>${fmt(d[1])}</b><span>${d[0]}</span>`);
-const share=K.non_index_books?K.non_index_completed/K.non_index_books:0;
-d3.select("#big").html(`<div class="bar"><i style="width:${Math.max(share*100,share?0.6:0)}%"></i></div><p>${pct(share)} of non-index books completed · ${fmt(K.index_books)} index books counted, not shown</p>`);
-const rows=[...D.c].sort((a,b)=>b.k.non_index_books-a.k.non_index_books);
-const tb=d3.select("#tbl");tb.append("tr").html('<th>Diocese / collection</th><th class=n>Parishes</th><th class=n>Books</th><th class=n>Done</th><th></th>');
-tb.selectAll("tr.row").data(rows).join("tr").attr("class","row").html(c=>{const s=c.k.non_index_books?c.k.non_index_completed/c.k.non_index_books:0;
- return `<td>${c.n}<div class=sub>${c.t}</div></td><td class=n>${fmt(c.c.length)}</td><td class=n>${fmt(c.k.non_index_books)}</td><td class=n>${fmt(c.k.non_index_completed)}</td><td><div class="bar"><i style="width:${s*100}%"></i></div></td>`}).on("click",(e,c)=>focusCol(c.n));
-d3.select("#note").html("Books = non-index registers whose date range overlaps 1900–1938. Completed = listed in completed_books.csv. Circle size follows the number of non-index books. Click a circle to open or close it; click a book to open it on Matricula.");
+const D=/*DATA*/null,fmt=d3.format(","),pct=d3.format(".1%"),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LAD=["discovered","inventoried","downloaded","validated","ocr","decision","qa"];
+const LBL={discovered:"Discovered",inventoried:"Inventory complete",downloaded:"Downloaded",validated:"Validated",ocr:"OCR complete",decision:"Decision complete",qa:"QA complete",complete:"Parish complete",none:"No in-scope books",out_of_scope:"Out of scope"};
+const CV={discovered:0,inventoried:1,downloaded:2,validated:3,ocr:4,decision:5,qa:6,complete:6};
+const NA=l=>l==="none"||l==="out_of_scope",fill=l=>NA(l)?"var(--na)":`var(--l${CV[l]})`,strk=l=>NA(l)?"var(--nas)":`var(--l${CV[l]}s)`;
+const pill=(l,extra)=>`<span class=pill style="background:${fill(l)};border-color:${strk(l)}${l==="qa"||l==="complete"?";border-width:2px":""}">${LBL[l]}${extra||""}</span>`;
+d3.select("#legend").html(LAD.map(l=>`<span class=lg><span class=sw style="background:${fill(l)};border:${l==="qa"?2:1}px solid ${strk(l)}"></span>${LBL[l]}</span>`).join(" "));
+const K=D.k,I=D.inv;
+// ---- sync banner
+(function(){const R=D.rt,tm=t=>t?t.replace("T"," ").slice(0,16):"–";let h;
+ if(!R)h=`<p class=hint>No pipeline snapshot yet: processing shows the catalogue only.</p>`;
+ else{const age=(Date.now()-Date.parse(R.synced_at))/36e5;
+  h=`<p class=hint><b>Last synced from the VM: ${tm(R.synced_at)}</b>${R.stale?` <span class=stale>· last sync failed</span>`:age>0.5?` <span class=stale>· ${age<48?age.toFixed(1)+" h":Math.round(age/24)+" days"} old</span>`:` <span class=ok>· live</span>`}<br>Page built ${tm(D.built)}. Everything is embedded, so this file works offline.</p>`}
+ d3.select("#sync").html(h)})();
+// ---- KPIs
+const kc=[["dioceses / collections",D.c.length],["parishes",d3.sum(D.c,c=>c.c.length)],["parishes with records",I.pr],
+ ["books, all years",I.all],["index",I.idx],["non-index",I.nidx],["before 1900",I.b19],["covering 1900–1938",I.cov],["after 1938",I.a38]];
+d3.select("#kc").selectAll("div").data(kc).join("div").html(d=>`<b>${fmt(d[1]??0)}</b><span>${d[0]}</span>`);
+const kpp=[["in-scope targets",K.books_1900_1938],["downloaded",K.reached_downloaded],["validated",K.reached_validated],["OCR complete",K.reached_ocr],
+ ["decision complete",K.reached_decision],["QA complete",K.reached_qa],["parishes in progress",D.pi],["parishes complete",D.pc],["running now",K.running],
+ ["surname occurrences",K.surname_occurrences],["possible misreads",K.surname_possible_misread],["spreads needing review",K.spreads_needs_review]];
+d3.select("#kpp").selectAll("div").data(kpp).join("div").html(d=>`<b>${fmt(d[1])}</b><span>${d[0]}</span>`);
+function stack(k){const n=k.books_1900_1938||1;let h="";for(let i=LAD.length-1;i>=1;i--){const x=k["reached_"+LAD[i]]-(i<LAD.length-1?k["reached_"+LAD[i+1]]:0);if(x>0)h+=`<i style="width:${Math.max(x/n*100,.6)}%;background:${strk(LAD[i])}"></i>`}return `<div class=bar>${h}</div>`}
+d3.select("#big").html(stack(K)+`<p>${pct(K.books_1900_1938?K.reached_qa/K.books_1900_1938:0)} of targets QA complete. Bar segments show how far each target book has got; the light-red remainder is discovered but not yet in a download plan. ${I.cat?`${fmt(I.cat)} catalogue-only books (no images on Matricula) are counted in the catalogue, never as targets.`:""}</p>`);
+// ---- runtime
+(function(){const R=D.rt,el=d3.select("#rt");if(!R){el.html("<p>Run <code>python3 sync_status.py</code> to pull live status.</p>");return}
+ const rt=R.runtime||{},f1=d3.format(",.0f");let h="";const act=rt.active||[];
+ h+=act.length?act.map(a=>`<p><b>Running:</b> ${a.kind} (run ${a.run}) · ${fmt(a.halves_left_in_db)} halves left · ${f1(a.halves_per_h_last_10min)} halves/h (last 10 min)${a.eta_min!=null?` · ETA ≈ ${a.eta_min<90?a.eta_min+" min":(a.eta_min/60).toFixed(1)+" h"}`:""}<br><span class=mono>${esc(a.db)}</span></p>`).join(""):"<p>No OCR or decider run active at the last sync.</p>";
+ const m=rt.measured||{},b=rt.baseline||{};
+ h+=`<table><tr><th>Measured rate</th><th class=n>halves/h</th><th class=n>images/h</th><th class=n>run</th></tr>`+["non-index OCR","index OCR","decider"].map(k=>{const x=m[k];return `<tr><td>${k}</td>${x?`<td class=n>${fmt(x.halves_per_h)}</td><td class=n>${fmt(x.images_per_h)}</td><td class=n>${x.run}</td>`:`<td class=n colspan=3>pending</td>`}</tr>`}).join("")+`</table>`;
+ if(b.label)h+=`<p>${b.label}: ${fmt(b.non_index_ocr_halves)} non-index halves in ${b.non_index_ocr_minutes} min = ${fmt(b.non_index_ocr_halves_per_h)} halves/h ≈ ${fmt(b.non_index_ocr_images_per_h)} images/h.</p>`;
+ const dl=Object.entries(rt.download||{});
+ if(dl.length)h+=`<table><tr><th>Downloads</th><th class=n>done</th><th class=n>active</th><th class=n>queued</th><th class=n>failed</th><th class=n>img/h</th></tr>`+dl.map(([c,x])=>`<tr><td>${c}<div class=sub>${fmt(x.images_on_disk)} images on disk</div></td><td class=n>${fmt(x.done)}/${fmt(x.books)}</td><td class=n>${fmt(x.downloading)}</td><td class=n>${fmt(x.queued)}</td><td class=n>${fmt(x.failed)}</td><td class=n>${x.images_per_h?fmt(x.images_per_h):"–"}</td></tr>`).join("")+`</table>`;
+ el.html(h)})();
+d3.select("#note").html(`<b>How to read this.</b> The catalogue counts everything Matricula lists, in every year; the before 1900 / covering 1900–1938 / after 1938 buckets don't overlap and sum to the total (plus undated). Processing covers only the in-scope targets: <b>non-index</b> books with images whose date range overlaps 1900–1938 (in Pernegg the index books too). Other index books are listed as “Out of scope”: they never block Parish complete and are not in any x / n count. Each target climbs the ladder ${LAD.map(l=>LBL[l]).join(" → ")}. A parish or diocese takes the level of its <i>least</i>-advanced target, so a parish with 5 of 20 books downloaded shows “Inventory complete”, and the x / n counts show the rest. Purged images still count as downloaded and OCR'd. <b>Decision complete</b> = every per-half xlsx written <i>and</i> the book's surname CSV exists. <b>QA complete</b> = the per-spread Excel verification ran and every expected spread and surname cell is present (pages missing at the source excepted). Spreads flagged “need review” are listed for manual checking but don't block completion. A manual entry in completed_books.csv also counts. Parish complete = every target, index books included, QA complete.`);
 
+// ---- tables view
+let view={lvl:1,c:null,p:null},sortK=null,sortD=-1,onlyPipe=false,hide0=true,Q="";
+const prog=(x,n)=>n?`<div class=pg>${fmt(x)}/${fmt(n)}<div class=bar><i style="width:${x/n*100}%;background:var(--l6s)"></i></div></div>`:"–";
+const yr=x=>x.y0?`${x.y0}–${x.y1}`:"–";
+const surK=k=>k.surname_books?`${fmt(k.surname_occurrences)}<div class=sub>${fmt(k.surname_attested)} attested · ${fmt(k.surname_possible_misread)} misread? · ${fmt(k.surname_new_or_rare)} new/rare · ${k.surname_books} bk</div>`:"–";
+const sprK=k=>k.spread_qa_books?`${fmt(k.spreads_aligned)}/${fmt(k.spreads)}<div class=sub>${fmt(k.spreads_needs_review)} need review · ${k.spread_qa_books} bk</div>`:"–";
+const SUR={k:"sur",h:"Surnames",n:1,v:x=>x.k.surname_occurrences,f:x=>surK(x.k),t:"decision-model surname occurrences (attested / possible misread / new or rare)"},
+ SPR={k:"spr",h:"Spread QA",n:1,v:x=>x.k.spreads_aligned,f:x=>sprK(x.k),t:"per-spread Excel QA: spreads aligned / spreads checked"};
+function crumb(){const p=[`<a data-l=1>Austria</a>`];if(view.c)p.push(`<a data-l=2>${esc(view.c.n)}</a>`);if(view.p)p.push(`<b>${esc(view.p.n)}</b>`);if(Q)p.push(`search “${esc(Q)}”`);
+ d3.select("#crumb").html(p.join(" › ")).selectAll("a").on("click",function(){const l=+this.dataset.l;Q="";d3.select("#q").property("value","");if(l===1)view={lvl:1,c:null,p:null};else view={lvl:2,c:view.c,p:null};render()})}
+function table(cols,rows,onClick){sortK&&cols.find(c=>c.k===sortK)&&rows.sort((a,b)=>{const c=cols.find(c=>c.k===sortK),x=c.v(a),y=c.v(b);return (x<y?-1:x>y?1:0)*sortD});
+ const t=d3.select("#tbl").html("").append("table");
+ t.append("tr").selectAll("th").data(cols).join("th").attr("class",c=>c.n?"n":null).html(c=>c.h+(sortK===c.k?(sortD>0?" ▲":" ▼"):"")).attr("title",c=>c.t||null)
+  .on("click",(e,c)=>{if(!c.v)return;sortD=sortK===c.k?-sortD:-1;sortK=c.k;render()});
+ t.selectAll("tr.row").data(rows).join("tr").attr("class",onClick?"row":null).html(r=>cols.map(c=>`<td class="${c.n?"n":""}">${c.f(r)}</td>`).join("")).on("click",onClick?(e,r)=>{if(e.target.tagName!=="A")onClick(r)}:null)}
+const L1=[{k:"n",h:"Diocese / collection",v:c=>c.n,f:c=>`${esc(c.n)}<div class=sub>${c.t} · <a href="${c.u}" target=_blank rel=noopener>Matricula</a></div>`},
+ {k:"p",h:"Parishes",n:1,v:c=>c.c.length,f:c=>fmt(c.c.length)},{k:"pr",h:"With records",n:1,v:c=>c.inv.pr,f:c=>fmt(c.inv.pr??0),t:"parishes with at least one book listed (any year)"},
+ {k:"all",h:"Books (all yrs)",n:1,v:c=>c.inv.all,f:c=>fmt(c.inv.all)},{k:"idx",h:"Index",n:1,v:c=>c.inv.idx,f:c=>fmt(c.inv.idx)},{k:"nidx",h:"Non-index",n:1,v:c=>c.inv.nidx,f:c=>fmt(c.inv.nidx)},
+ {k:"b19",h:"Before 1900",n:1,v:c=>c.inv.b19,f:c=>fmt(c.inv.b19)},{k:"cov",h:"1900–1938",n:1,v:c=>c.inv.cov,f:c=>fmt(c.inv.cov)},{k:"a38",h:"After 1938",n:1,v:c=>c.inv.a38,f:c=>fmt(c.inv.a38)},
+ {k:"tg",h:"In scope",n:1,v:c=>c.k.books_1900_1938,f:c=>fmt(c.k.books_1900_1938)+(c.k.out_of_scope?`<div class=sub>${fmt(c.k.out_of_scope)} index out of scope</div>`:""),t:"targets: non-index 1900–1938 books with images (index books too in Pernegg)"},
+ {k:"dl",h:"Downloaded",n:1,v:c=>c.k.reached_downloaded,f:c=>prog(c.k.reached_downloaded,c.k.books_1900_1938)},
+ {k:"ocr",h:"OCR",n:1,v:c=>c.k.reached_ocr,f:c=>prog(c.k.reached_ocr,c.k.books_1900_1938)},
+ {k:"dec",h:"Decision",n:1,v:c=>c.k.reached_decision,f:c=>prog(c.k.reached_decision,c.k.books_1900_1938)},
+ {k:"qa",h:"QA",n:1,v:c=>c.k.reached_qa,f:c=>prog(c.k.reached_qa,c.k.books_1900_1938)},SUR,SPR,
+ {k:"lv",h:"Level",v:c=>CV[c.lv]??-1,f:c=>pill(c.lv)}];
+const L2=[{k:"n",h:"Parish",v:p=>p.n,f:p=>`${esc(p.n)}<div class=sub>${esc(p.cn)} · <a href="${p.u}" target=_blank rel=noopener>Matricula</a></div>`},
+ {k:"idx",h:"Index",n:1,v:p=>p.inv.idx,f:p=>fmt(p.inv.idx)},{k:"nidx",h:"Non-index",n:1,v:p=>p.inv.nidx,f:p=>fmt(p.inv.nidx)},
+ {k:"yr",h:"Date range",v:p=>p.inv.y0||9999,f:p=>yr(p.inv)},
+ {k:"b19",h:"Before 1900",n:1,v:p=>p.inv.b19,f:p=>fmt(p.inv.b19)},{k:"cov",h:"1900–1938",n:1,v:p=>p.inv.cov,f:p=>fmt(p.inv.cov)},{k:"a38",h:"After 1938",n:1,v:p=>p.inv.a38,f:p=>fmt(p.inv.a38)},
+ {k:"tg",h:"In scope",n:1,v:p=>p.k.books_1900_1938,f:p=>fmt(p.k.books_1900_1938)+(p.k.out_of_scope?`<div class=sub>${fmt(p.k.out_of_scope)} index out of scope</div>`:"")},
+ {k:"dl",h:"Download",n:1,v:p=>p.k.reached_downloaded,f:p=>prog(p.k.reached_downloaded,p.k.books_1900_1938)},
+ {k:"ocr",h:"OCR",n:1,v:p=>p.k.reached_ocr,f:p=>prog(p.k.reached_ocr,p.k.books_1900_1938)},
+ {k:"dec",h:"Decision",n:1,v:p=>p.k.reached_decision,f:p=>prog(p.k.reached_decision,p.k.books_1900_1938)},
+ {k:"qa",h:"QA",n:1,v:p=>p.k.reached_qa,f:p=>prog(p.k.reached_qa,p.k.books_1900_1938)},
+ {...SUR,f:p=>surK(p.k)+(p.ss?`<div class=sub>${fmt(p.ss.distinct_forms)} distinct forms</div>`:"")},SPR,
+ {k:"lv",h:"Level",v:p=>CV[p.lv]??-1,f:p=>pill(p.lv,p.k.running?" · running":"")}];
+const loc=(a,b)=>[a?`<span class=mono>VM ${esc(a)}</span>`:"",b?`<span class=mono>Mac ${esc(b)}</span>`:""].filter(Boolean).join("<br>")||"–";
+const L3=[{k:"id",h:"Archival ID",v:b=>b[0],f:b=>`<a href="${b[4]}" target=_blank rel=noopener>${esc(b[0])}</a><div class=sub>${esc(b[1])}</div>`},
+ {k:"cat",h:"Category",v:b=>b[7],f:b=>b[7]},{k:"ix",h:"Index",v:b=>b[5],f:b=>(b[5]?"index":"non-index")+(b[9]?"":"<div class=sub>out of scope</div>")},{k:"yr",h:"Years",v:b=>b[2],f:b=>b[2]},
+ {k:"img",h:"Images",n:1,v:b=>b[6]?.dl[2]??b[6]?.dl[1]??-1,f:b=>{const d=b[6]?.dl;return d?`${d[1]!=null?fmt(d[1]):"–"}${d[2]?" / "+fmt(d[2]):""}${d[3]?`<div class=sub>${d[3]} failed</div>`:""}${d[4]?"<div class=sub>purged</div>":""}`:"–"}},
+ {k:"hv",h:"Halves",n:1,v:b=>b[6]?.o[2]??-1,f:b=>{const o=b[6]?.o;return o&&o[2]?`${fmt(o[1])}/${fmt(o[2])}${o[3]?`<div class=sub>${o[3]} flagged</div>`:""}${o[4]?`<div class=sub>${o[4]} missing</div>`:""}`:"–"}},
+ {k:"dlo",h:"Download location",f:b=>loc(b[6]?.loc[0])},{k:"ocl",h:"OCR output",f:b=>loc(b[6]?.loc[1])},
+ {k:"xl",h:"xlsx output",f:b=>{const l=b[6]?.loc;return l?loc(l[2]&&(l[3]?l[2]+` (${l[3]} files)`:l[2]+" (none yet)"),l[5]):"–"}},
+ {k:"dc",h:"Decision-model CSV",f:b=>{const l=b[6]?.loc,ds=b[6]?.ds;return (l&&(l[4].length||l[6].length)?loc(l[4].join(", "),l[6].join(", ")):"–")+(ds?`<div class=sub>decision: ${esc(ds)}</div>`:"")}},
+ {k:"sur",h:"Surnames",n:1,v:b=>b[6]?.s?.[0]??-1,f:b=>{const s=b[6]?.s;return s?`${fmt(s[0])}<div class=sub>${fmt(s[1])} attested · ${fmt(s[2])} misread? · ${fmt(s[3])} new/rare</div>`:"–"},t:"surname occurrences from the decision model"},
+ {k:"spr",h:"Spread QA",n:1,v:b=>b[6]?.sp?.[1]??-1,f:b=>{const s=b[6]?.sp;return s?`${fmt(s[1])}/${fmt(s[0])} aligned<div class=sub>${fmt(s[2])} need review${s[3]?` · ${s[3]} missing`:""}${s[4]?` · ${s[4]} verify failed`:""}</div>`:"–"},t:"per-spread Excel QA (QA_book_summary.csv)"},
+ {k:"v",h:"Validation",v:b=>b[6]?.v||"",f:b=>esc(b[6]?.v||"–")},
+ {k:"rt",h:"Runtime",n:1,v:b=>b[6]?.rt[0]??-1,f:b=>{const r=b[6]?.rt;return r&&(r[0]||r[1])?`${r[0]!=null?"OCR "+r[0]+" min":""}${r[2]?` <span class=sub>(${fmt(r[2])} halves/h)</span>`:""}${r[1]>=0.1?"<br>decision "+r[1]+" min":""}`:"–"},t:"OCR = wall-clock span from first to last half OCR'd (includes pauses between runs)"},
+ {k:"lv",h:"Level",v:b=>CV[b[3]]??-1,f:b=>pill(b[3],b[6]?.run?` · ${b[6].run} running`:"")+(b[6]?.m?"<div class=sub>manual override</div>":"")}];
+function hitP(p){return p.n.toLowerCase().includes(Q)||p.b.some(b=>b[0].toLowerCase()===Q)}
+function render(){if(gv){tree();return}crumb();const tools=d3.select("#tools").html("");
+ if(Q){const rows=[];D.c.forEach(c=>c.c.forEach(p=>{if(hitP(p))rows.push({...p,cn:c.n,col:c})}));
+  tools.html(`<span class=hint>${rows.length} parishes match. Click one to see its books.</span>`);table(L2,rows,p=>{view={lvl:3,c:p.col,p};Q="";d3.select("#q").property("value","");render()});return}
+ if(view.lvl===1){tools.html(`<span class=hint>Level 1: dioceses and collections. Click a row to see its parishes.</span>`);table(L1,[...D.c],c=>{view={lvl:2,c,p:null};sortK=null;render()});return}
+ if(view.lvl===2){tools.html(`<label class=tg><input type=checkbox id=h0 ${hide0?"checked":""}>hide parishes without records</label> <label class=tg><input type=checkbox id=op ${onlyPipe?"checked":""}>only parishes in the pipeline</label> <span class=hint>Level 2: parishes of ${esc(view.c.n)}.</span>`);
+  tools.select("#h0").on("change",function(){hide0=this.checked;render()});tools.select("#op").on("change",function(){onlyPipe=this.checked;render()});
+  const rows=view.c.c.filter(p=>(!hide0||p.inv.all||p.k.books_1900_1938)&&(!onlyPipe||p.k.in_pipeline)).map(p=>({...p,cn:view.c.n}));
+  table(L2,rows,p=>{view={lvl:3,c:view.c,p};sortK=null;render()});return}
+ const p=view.p;tools.html(`<span class=hint>Level 3: the ${fmt(p.b.length)} books of ${esc(p.n)} covering 1900–1938 with images: ${fmt(p.k.books_1900_1938)} in scope${p.k.out_of_scope?`, ${fmt(p.k.out_of_scope)} index books out of scope (catalogue info only)`:""}. Catalogue: ${fmt(p.inv.all)} books ${yr(p.inv)}, ${fmt(p.inv.b19)} before 1900, ${fmt(p.inv.cov)} covering 1900–1938, ${fmt(p.inv.a38)} after 1938${p.inv.cat?`, ${fmt(p.inv.cat)} catalogue-only`:""}. The full list is in books_all.csv. Parish level: ${pill(p.lv)}</span>`);
+ table(L3,[...p.b],null)}
+d3.select("#q").on("input",function(){const q=this.value.trim().toLowerCase();if(q.length&&q.length<3)return;Q=q;sortK=null;render()});
+
+// ---- tree view
+let gv=false;
 const tip=d3.select("#tip"),svg=d3.select("svg"),g=svg.append("g");
 const zoom=d3.zoom().scaleExtent([.03,3]).on("zoom",e=>g.attr("transform",e.transform));svg.call(zoom);
-const r=d3.scaleSqrt().domain([0,600]).range([4,22]).clamp(true);
-const arc=d3.arc();
-let root,uid=0;
-let Q="";
-function hit(p){if(!Q)return true;return p.n.toLowerCase().includes(Q)||p.b.some(b=>b[0].toLowerCase()===Q)}
-function build(){const h0=d3.select("#hide0").property("checked"),od=d3.select("#onlyDone").property("checked");
- return {name:D.n,kind:"country",k:D.k,children:D.c.map(c=>({name:c.n,kind:"diocese",t:c.t,k:c.k,url:c.u,
-  children:c.c.filter(p=>(!h0||p.k.non_index_books)&&(!od||p.k.non_index_completed)&&hit(p)).map(p=>({name:p.n,kind:"parish",k:p.k,url:p.u,
-   children:p.b.map(b=>({name:b[0],kind:"book",type:b[1],dates:b[2],done:b[3],url:b[4]}))}))}))}}
-function init(){g.selectAll("*").remove();const data=build();
- if(Q)data.children=data.children.filter(c=>c.children.length);
- root=d3.hierarchy(data,d=>d.children&&d.children.length?d.children:null);root.x0=0;root.y0=0;
- const nHits=d3.sum(root.children||[],c=>(c.children||[]).length);
- root.descendants().forEach(d=>{d.id=++uid;const keepOpen=Q&&(d.depth===1||(d.depth===2&&nHits<=12));if(d.depth>=1&&d.children&&!keepOpen){d._children=d.children;d.children=null}});
- update(root);home()}
-function frac(d){const k=d.data.k;return k&&k.non_index_books?k.non_index_completed/k.non_index_books:0}
-function rad(d){return d.data.kind==="book"?5:d.data.kind==="country"?10:r(d.data.k.non_index_books)}
-function label(d){const x=d.data;if(x.kind==="book")return `${x.name} · ${x.type} · ${x.dates}`;
- if(x.kind==="country")return `${x.name} · ${fmt(x.k.non_index_books)} books`;
- return `${x.name} · ${fmt(x.k.non_index_completed)}/${fmt(x.k.non_index_books)}`}
-function update(src){d3.tree().nodeSize([18,280]).separation((a,b)=>a.parent===b.parent?1:1.3)(root);
- const nodes=root.descendants(),links=root.links();
+const r=d3.scaleSqrt().domain([0,600]).range([4,22]).clamp(true),arc=d3.arc();let root,uid=0;
+function build(){return {name:D.n,kind:"country",k:D.k,lv:D.lv,children:D.c.map(c=>({name:c.n,kind:"diocese",t:c.t,k:c.k,lv:c.lv,
+ children:c.c.filter(p=>p.k.books_1900_1938&&(!Q||hitP(p))).map(p=>({name:p.n,kind:"parish",k:p.k,lv:p.lv,
+  children:p.b.filter(b=>!b[5]||p.k.in_pipeline).map(b=>({name:b[0],kind:"book",type:b[1],dates:b[2],lv:b[3],url:b[4],idx:b[5],det:b[6],done:b[8]}))}))})).filter(c=>!Q||c.children.length)}}
+function tree(){g.selectAll("*").remove();root=d3.hierarchy(build(),d=>d.children&&d.children.length?d.children:null);root.x0=0;root.y0=0;
+ const nh=d3.sum(root.children||[],c=>(c.children||[]).length);
+ root.descendants().forEach(d=>{d.id=++uid;const keep=Q&&(d.depth===1||(d.depth===2&&nh<=12));if(d.depth>=1&&d.children&&!keep){d._children=d.children;d.children=null}});
+ upd(root);svg.call(zoom.transform,d3.zoomIdentity.translate(50,svg.node().clientHeight/2).scale(.85))}
+const frac=d=>{const k=d.data.k;return k&&k.books_1900_1938?k.reached_qa/k.books_1900_1938:0};
+const rad=d=>d.data.kind==="book"?(d.data.idx?4:5):d.data.kind==="country"?10:r(d.data.k.books_1900_1938);
+const lab=d=>{const x=d.data;return x.kind==="book"?`${x.name} · ${x.type} · ${x.dates} · ${LBL[x.lv]}`:`${x.name} · ${LBL[x.lv]} · QA ${fmt(x.k.reached_qa)}/${fmt(x.k.books_1900_1938)}`};
+function upd(src){d3.tree().nodeSize([18,300]).separation((a,b)=>a.parent===b.parent?1:1.3)(root);const nodes=root.descendants();
  const node=g.selectAll("g.nd").data(nodes,d=>d.id);
  const ne=node.enter().append("g").attr("class","nd").attr("transform",`translate(${src.y0||0},${src.x0||0})`).style("cursor","pointer")
-  .on("click",(e,d)=>{if(d.data.kind==="book"){window.open(d.data.url,"_blank","noopener");return}tog(d);update(d)})
-  .on("mousemove",(e,d)=>tip.style("display","block").style("left",(e.clientX+14)+"px").style("top",(e.clientY+10)+"px").html(tipHtml(d)))
-  .on("mouseleave",()=>tip.style("display","none"));
- ne.append("circle").attr("class","bg");ne.append("path").attr("class","pr");ne.append("text").attr("dy","0.32em");
- const nu=ne.merge(node);
- nu.transition().duration(250).attr("transform",d=>`translate(${d.y},${d.x})`);
- nu.select("circle.bg").attr("r",rad).attr("fill",d=>d.data.kind==="book"?(d.data.done?"var(--done)":"var(--todo)"):(frac(d)===1?"var(--done)":"var(--todo)"))
-  .attr("stroke",d=>d.data.kind==="book"?(d.data.done?"var(--doneS)":"none"):(frac(d)===1?"var(--doneS)":"var(--todoS)"))
-  .attr("stroke-width",d=>d.data.kind==="book"?(d.data.done?2:0):1.2)
-  .attr("stroke-dasharray",d=>(d._children&&d._children.length)?null:(d.data.kind==="book"?null:"2 2"));
- nu.select("path.pr").attr("d",d=>{const f=frac(d);if(d.data.kind==="book"||f===0||f===1)return null;const R=rad(d);return arc({innerRadius:R-2.5,outerRadius:R+1,startAngle:0,endAngle:2*Math.PI*f})}).attr("fill","var(--doneS)");
- nu.select("text").attr("x",d=>rad(d)+5).text(label);
- node.exit().remove();
- const lk=g.selectAll("path.lnk").data(links,d=>d.target.id);
- lk.enter().insert("path","g").attr("class","lnk").merge(lk).transition().duration(250).attr("d",d3.linkHorizontal().x(d=>d.y).y(d=>d.x));
- lk.exit().remove();nodes.forEach(d=>{d.x0=d.x;d.y0=d.y})}
-function tipHtml(d){const x=d.data;
- if(x.kind==="book")return `<b>${x.name}</b> · archival ID<br>${x.type} · ${x.dates}<br>${x.done?"<b>completed</b>":"not yet"} · ${d.parent.data.name}`;
- const k=x.k;return `<b>${x.name}</b>${x.t?"<br>"+x.t:""}<br>${fmt(k.non_index_books)} non-index books · ${fmt(k.non_index_completed)} completed · ${fmt(k.non_index_remaining)} remaining<br><span style="color:var(--mut)">${fmt(k.index_books)} index books (not shown)</span>`}
-function tog(d){if(d.children){d._children=d.children;d.children=null}else{d.children=d._children;d._children=null}}
-function home(){svg.call(zoom.transform,d3.zoomIdentity.translate(50,svg.node().clientHeight/2).scale(.85))}
-function collapse(){root.children&&root.children.forEach(c=>{if(c.children){c._children=c.children;c.children=null}});update(root);home()}
-function focusCol(n){collapse();const c=root.children.find(x=>x.data.name===n);if(!c||!c._children)return;tog(c);update(c);
- svg.transition().call(zoom.transform,d3.zoomIdentity.translate(50,svg.node().clientHeight/2-c.x*.8).scale(.8))}
-d3.select("#collapse").on("click",collapse);
-d3.select("#expand").on("click",()=>{root.children.forEach(c=>{if(!c.children&&c._children){c.children=c._children;c._children=null}});update(root);svg.call(zoom.transform,d3.zoomIdentity.translate(50,40).scale(.3))});
-d3.selectAll("#hide0,#onlyDone").on("change",init);
-d3.select("#q").on("input",function(){const q=this.value.trim().toLowerCase();if(q.length&&q.length<3)return;Q=q;init()});
-init();
+  .on("click",(e,d)=>{if(d.data.kind==="book"){window.open(d.data.url,"_blank","noopener");return}if(d.children){d._children=d.children;d.children=null}else{d.children=d._children;d._children=null}upd(d)})
+  .on("mousemove",(e,d)=>tip.style("display","block").style("left",(e.clientX+14)+"px").style("top",(e.clientY+10)+"px").html(tipH(d))).on("mouseleave",()=>tip.style("display","none"));
+ ne.append("circle");ne.append("path");ne.append("text").attr("dy","0.32em");
+ const nu=ne.merge(node);nu.transition().duration(250).attr("transform",d=>`translate(${d.y},${d.x})`);
+ nu.select("circle").attr("r",rad).attr("fill",d=>fill(d.data.lv)).attr("stroke",d=>strk(d.data.lv))
+  .attr("stroke-width",d=>d.data.lv==="qa"||d.data.lv==="complete"?2:1.2).attr("stroke-dasharray",d=>d.data.kind==="book"&&d.data.det?.run?"2 1.5":null);
+ nu.select("path").attr("d",d=>{const f=frac(d);if(d.data.kind==="book"||!f||f===1)return null;const R=rad(d);return arc({innerRadius:R-2.5,outerRadius:R+1,startAngle:0,endAngle:2*Math.PI*f})}).attr("fill","var(--l6s)");
+ nu.select("text").attr("x",d=>rad(d)+5).text(lab);node.exit().remove();
+ const lk=g.selectAll("path.lnk").data(root.links(),d=>d.target.id);
+ lk.enter().insert("path","g").attr("class","lnk").merge(lk).transition().duration(250).attr("d",d3.linkHorizontal().x(d=>d.y).y(d=>d.x));lk.exit().remove();
+ nodes.forEach(d=>{d.x0=d.x;d.y0=d.y})}
+function tipH(d){const x=d.data;if(x.kind==="book"){const t=x.det;let h=`<b>${esc(x.name)}</b>${x.idx?" · index":""}<br>${esc(x.type)} · ${x.dates}<br>${pill(x.lv)}`;
+  if(t)h+=`<br>Download: ${t.dl[0]||"–"} · ${t.dl[1]??"–"}${t.dl[2]?"/"+t.dl[2]:""} images${t.dl[4]?" (purged)":""}<br>OCR: ${t.o[0]||"pending"}${t.o[2]?` · ${t.o[1]}/${t.o[2]} halves`:""}<br>Decision: ${t.ds||t.q[0]||"pending"}${t.q[1]?` · ${t.q[1]} halves written`:""}${t.s?`<br>Surnames: ${fmt(t.s[0])} (${fmt(t.s[1])} attested, ${fmt(t.s[2])} misread?, ${fmt(t.s[3])} new/rare)`:""}${t.sp?`<br>Spread QA: ${t.sp[1]}/${t.sp[0]} aligned, ${t.sp[2]} need review`:""}<br>Validation: ${esc(t.v||"–")}`;return h}
+ const k=x.k;return `<b>${esc(x.name)}</b><br>${pill(x.lv)}<br>${fmt(k.books_1900_1938)} targets · `+["downloaded","validated","ocr","decision","qa"].map(l=>`${LBL[l].replace(" complete","")} ${fmt(k["reached_"+l])}`).join(" · ")}
+d3.select("#vt").on("click",()=>{gv=false;d3.select("#vt").classed("on",1);d3.select("#vg").classed("on",0);d3.select("#tables").style("display",null);d3.select("#treeview").style("display","none");render()});
+d3.select("#vg").on("click",()=>{gv=true;d3.select("#vg").classed("on",1);d3.select("#vt").classed("on",0);d3.select("#tables").style("display","none");d3.select("#treeview").style("display","block");tree()});
+render();
 </script></body></html>

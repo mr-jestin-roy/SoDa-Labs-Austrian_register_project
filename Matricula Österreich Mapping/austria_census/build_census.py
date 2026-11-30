@@ -17,6 +17,12 @@ Dedup rules (applied in this order, every case counted in the summary):
      of the book path (its canonical parent); otherwise the first parish seen.
      Signatures (archival IDs) are not globally unique, so they are attributes,
      not ids; signatures repeated inside one parish are reported.
+
+Open-ended ranges: Matricula's server-side year filter misses some books whose range has no end
+date (e.g. "1938 -"). When the full inventory (work/inventory.jsonl[.gz], crawl_inventory.py) is
+present, every book with images that passes the same local overlap rule (crawl_census.in_scope, with
+the date-label fallback) but is missing from the filtered crawl is added to its parish and listed in
+added_open_ended_books.csv.
 """
 import csv
 import json
@@ -62,6 +68,39 @@ def norm(path):
     return p if p.endswith("/") else p + "/"
 
 
+def read_inventory():
+    import gzip
+    for f, op in ((WORK / "inventory.jsonl", open), (WORK / "inventory.jsonl.gz", gzip.open)):
+        if f.exists():
+            with op(f, "rt", encoding="utf-8") as fh:
+                return {norm(json.loads(l)["parish_url"].replace(BASE, "")): json.loads(l) for l in fh}
+    return {}
+
+
+def add_from_inventory(recs):
+    """Add in-range books (with images) that the server-filtered crawl missed. Returns [(pid, book)]."""
+    from crawl_census import in_scope
+    added = []
+    for pid, inv in read_inventory().items():
+        r = recs.get(pid)
+        if r is None:
+            continue
+        have = {norm(b["book_path"]) for b in r["books"]}
+        for b in inv["books"]:
+            if b.get("has_images") and b.get("book_path") and norm(b["book_path"]) not in have and in_scope(b):
+                b = dict(b, added_from_inventory=True)
+                r["books"].append(b)
+                have.add(norm(b["book_path"]))
+                added.append((pid, b))
+    return added
+
+
+def added_rows(added, cols):
+    where = {norm(p["url"].replace(BASE, "")): (c["slug"], c["name"], p["name"], p["slug"])
+             for c in cols for p in c["parishes"]}
+    return [(*where[pid], b) for pid, b in added]
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     cols = json.loads((WORK / "collections.json").read_text(encoding="utf-8"))
@@ -81,6 +120,8 @@ def main():
 
     stats = Counter()
     stats["census_lines"] = n_lines
+    added = add_from_inventory(recs)
+    stats["books_added_from_inventory"] = len(added)
     nodes, edges = [], []
     root = "at"
     nodes.append({"id": root, "kind": "country", "label": "Österreich (Matricula)"})
@@ -172,6 +213,11 @@ def main():
     stats["nodes"] = len(nodes)
     stats["edges"] = len(edges)
 
+    wcsv_rows = [[c, cn, pn, ps, b["signature"], b["name"], b["register_type"],
+                  "index" if is_index(b["register_type"]) else "non-index", b["date_label"], b["date_start"],
+                  b["date_end"] or "(open)", BASE + norm(b["book_path"])]
+                 for c, cn, pn, ps, b in added_rows(added, cols)]
+
     def wcsv(name, header, rows):
         with (OUT / name).open("w", newline="", encoding="utf-8") as fh:
             w = csv.writer(fh)
@@ -187,6 +233,9 @@ def main():
     wcsv("books_1900_1938.csv", ["collection_slug", "collection_name", "parish_name", "parish_slug", "archival_id",
                                  "book_name", "register_type", "index_flag", "category", "date_start", "date_end", "date_label",
                                  "book_url"], book_rows)
+    wcsv("added_open_ended_books.csv", ["collection_slug", "collection_name", "parish_name", "parish_slug", "archival_id",
+                                        "book_name", "register_type", "index_flag", "date_label", "date_start",
+                                        "date_end", "book_url"], wcsv_rows)
     wcsv("register_types_1900_1938.csv", ["register_type", "index_flag", "category", "books"],
          [[t, "index" if is_index(t) else "non-index", category(t), n] for t, n in type_counts.most_common()])
     same_name = sorted((n, ";".join(sorted(s))) for n, s in name_to_cols.items() if len(s) > 1)

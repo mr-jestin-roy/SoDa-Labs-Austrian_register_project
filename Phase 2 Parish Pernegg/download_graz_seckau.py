@@ -153,7 +153,7 @@ def alive(worker):
 
 
 def claimable(st, me):
-    if st is None or st["status"] in DONE:
+    if st is None or st["status"] in DONE + ("out_of_scope",):
         return False
     return not (st["status"] == "downloading" and st["worker"] != me and alive(st["worker"]))
 
@@ -295,6 +295,9 @@ def main():
     ap.add_argument("--cap-gb", type=float, default=100,
                     help="max GB (1e9) of raw + halves images; purge OCR-complete books above it, else pause")
     ap.add_argument("--only-index", action="store_true", help="only index books")
+    ap.add_argument("--non-index-only", action="store_true",
+                    help="index books are out of scope: never downloaded; the main worker marks their rows "
+                         "'out_of_scope' (files already on disk are left as they are)")
     ap.add_argument("--aux", action="store_true",
                     help="secondary worker: never rebuilds the status file or purges; pauses while over the cap")
     ap.add_argument("--worker-name", default=None, help="label in the status 'worker' column (default main/aux)")
@@ -317,6 +320,10 @@ def main():
         books = [b for b in books if b["parish_slug"] in set(a.parishes)]
     if a.only_index:
         books = [b for b in books if b["index_flag"] != "non-index"]
+    out_of_scope = []
+    if a.non_index_only:
+        out_of_scope = [b for b in books if b["index_flag"] != "non-index"]
+        books = [b for b in books if b["index_flag"] == "non-index"]
     me = f"{a.worker_name or ('aux' if a.aux else 'main')}:{os.getpid()}"
 
     store = StatusStore(out / "download_status.csv")
@@ -342,6 +349,19 @@ def main():
                     status[key].update({k: b[k] for k in ("parish_slug", "parish_name", "archival_id", "book_name",
                                                            "register_type", "index_flag", "date_label", "book_url")})
                     status[key]["status"] = "queued"
+            for b in out_of_scope:  # keep a row for every index book, marked out_of_scope
+                key = (b["parish_slug"], b["archival_id"])
+                if key not in status:
+                    status[key] = {f: "" for f in STATUS_FIELDS}
+                    status[key].update({k: b[k] for k in ("parish_slug", "parish_name", "archival_id", "book_name",
+                                                           "register_type", "index_flag", "date_label", "book_url")})
+            if a.non_index_only:
+                for key, st in status.items():
+                    if st["index_flag"] != "non-index" and st["status"] != "out_of_scope":
+                        folder = out / "raw" / safe(key[0]) / safe(key[1])
+                        if not st["images_on_disk"] and folder.exists():  # partial download left as is
+                            st["images_on_disk"] = str(sum(1 for _ in folder.glob("*.jpg")))
+                        st.update(status="out_of_scope", worker="")
             wanted = {(b["parish_slug"], b["archival_id"]) for b in books}
             for key in [k for k, s in status.items() if k not in wanted and s["status"] in ("queued", "")]:
                 del status[key]  # no longer targeted (e.g. outside the period); never started
@@ -466,7 +486,7 @@ def main():
               flush=True)
 
         parish_rows = [s for (p, _), s in store.read().items() if p == b["parish_slug"]]
-        if b["parish_slug"] not in done_parishes and all(s["status"] in DONE + ("failed",) for s in parish_rows):
+        if b["parish_slug"] not in done_parishes and all(s["status"] in DONE + ("failed", "out_of_scope") for s in parish_rows):
             done_parishes.add(b["parish_slug"])
             n_ok = sum(s["status"] in DONE for s in parish_rows)
             print(f"{now()} PARISH COMPLETE {b['parish_slug']}: {n_ok}/{len(parish_rows)} books done", flush=True)

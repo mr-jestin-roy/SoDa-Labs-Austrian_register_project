@@ -1,0 +1,225 @@
+14:25:35 INFO pipeline: [16295] 16295 Taufbuch 3 1876-1938: 77 images in manifest, 152 halves listed, 0 missing
+14:25:35 INFO pipeline: [16298] 16298 Trauungsbuch 3 C 1877-1938: 59 images in manifest, 116 halves listed, 0 missing
+14:25:35 INFO pipeline: [16302] 16302 Sterbebuch 2 B 1808-1900: 86 images in manifest, 170 halves listed, 0 missing
+14:25:36 INFO pipeline: [16300] 16300 Sterbebuch 3 C 1901-1938: 23 images in manifest, 44 halves listed, 0 missing
+14:25:36 INFO pipeline: books ['16295', '16298', '16302', '16300'] | halves by status {'parsed': 482} | to process now: 482
+14:25:36 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+14:25:36 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:26:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 424 | total OCR 0, written 58, avg 0.0 halves/min, 0 tok/s
+14:27:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 363 | total OCR 0, written 119, avg 0.0 halves/min, 0 tok/s
+14:28:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 279 | total OCR 0, written 203, avg 0.0 halves/min, 0 tok/s
+14:29:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 186 | total OCR 0, written 296, avg 0.0 halves/min, 0 tok/s
+14:30:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 117 | total OCR 0, written 365, avg 0.0 halves/min, 0 tok/s
+14:31:36 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 26 | total OCR 0, written 456, avg 0.0 halves/min, 0 tok/s
+14:31:52 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 482, avg 0.0 halves/min, 0 tok/s
+14:31:53 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/roethelstein/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/roethelstein/out/run_summary.json
+14:31:53 INFO pipeline:   16295 Taufbuch 3 1876-1938         halves  152 done  152 rows  1043 flagged  89 ->  14 review rows  744 pages/h 496.7
+14:31:53 INFO pipeline:   16298 Trauungsbuch 3 C 1877-1938   halves  116 done  116 rows   949 flagged  21 ->   9 review rows  736 pages/h 548.4
+14:31:53 INFO pipeline:   16302 Sterbebuch 2 B 1808-1900     halves  170 done  170 rows  1068 flagged  18 ->   6 review rows  570 pages/h 1182.5
+14:31:53 INFO pipeline:   16300 Sterbebuch 3 C 1901-1938     halves   44 done   44 rows   296 flagged   4 ->   3 review rows  143 pages/h 528.5
+14:31:53 INFO pipeline: [16295] 16295 Taufbuch 3 1876-1938: 77 images in manifest, 152 halves listed, 0 missing
+14:31:54 INFO pipeline: [16298] 16298 Trauungsbuch 3 C 1877-1938: 59 images in manifest, 116 halves listed, 0 missing
+14:31:54 INFO pipeline: [16302] 16302 Sterbebuch 2 B 1808-1900: 86 images in manifest, 170 halves listed, 0 missing
+14:31:54 INFO pipeline: [16300] 16300 Sterbebuch 3 C 1901-1938: 23 images in manifest, 44 halves listed, 0 missing
+14:31:54 INFO pipeline: [16303] 16303 Sterbeindex 1901-1938: 0 images in manifest, 0 halves listed, 0 missing
+14:31:55 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/roethelstein/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/roethelstein/out/run_summary.json
+14:31:55 INFO pipeline:   16295 Taufbuch 3 1876-1938         halves  152 done  152 rows  1043 flagged  89 ->  14 review rows  744 pages/h 496.7
+14:31:55 INFO pipeline:   16298 Trauungsbuch 3 C 1877-1938   halves  116 done  116 rows   949 flagged  21 ->   9 review rows  736 pages/h 548.4
+14:31:55 INFO pipeline:   16302 Sterbebuch 2 B 1808-1900     halves  170 done  170 rows  1068 flagged  18 ->   6 review rows  570 pages/h 1182.5
+14:31:55 INFO pipeline:   16300 Sterbebuch 3 C 1901-1938     halves   44 done   44 rows   296 flagged   4 ->   3 review rows  143 pages/h 528.5
+14:31:56 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:31:57 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:31:57 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:31:58 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:31:58 INFO pipeline: books ['12277', '9407', '18659', '18657'] | halves by status {'parsed': 948} | to process now: 948
+14:31:58 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+14:31:58 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:32:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 878 | total OCR 0, written 70, avg 0.0 halves/min, 0 tok/s
+14:33:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 819 | total OCR 0, written 129, avg 0.0 halves/min, 0 tok/s
+14:34:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 767 | total OCR 0, written 181, avg 0.0 halves/min, 0 tok/s
+14:35:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 717 | total OCR 0, written 231, avg 0.0 halves/min, 0 tok/s
+14:36:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 665 | total OCR 0, written 283, avg 0.0 halves/min, 0 tok/s
+14:37:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 614 | total OCR 0, written 334, avg 0.0 halves/min, 0 tok/s
+14:38:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 520 | total OCR 0, written 428, avg 0.0 halves/min, 0 tok/s
+14:39:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 372 | total OCR 0, written 576, avg 0.0 halves/min, 0 tok/s
+14:40:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 236 | total OCR 0, written 712, avg 0.0 halves/min, 0 tok/s
+14:41:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 163 | total OCR 0, written 785, avg 0.0 halves/min, 0 tok/s
+14:42:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 96 | total OCR 0, written 852, avg 0.0 halves/min, 0 tok/s
+14:43:58 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 29 | total OCR 0, written 919, avg 0.0 halves/min, 0 tok/s
+14:44:16 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 948, avg 0.0 halves/min, 0 tok/s
+14:44:17 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:44:17 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:44:17 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:44:17 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:44:17 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:44:19 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:44:19 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:44:20 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:44:20 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:44:22 INFO pipeline: [13668] split 12 images -> 12 spreads + 0 single pages in 2s
+14:44:22 INFO pipeline: [13668] 13668 Taufindex 1883-1938: 12 images in manifest, 24 halves listed, 0 missing
+14:44:23 INFO pipeline: [9410] split 8 images -> 6 spreads + 2 single pages in 1s
+14:44:23 INFO pipeline: [9410] 9410 Trauungsindex 1857-1917: 8 images in manifest, 14 halves listed, 0 missing
+14:44:23 INFO pipeline: [18660] split 3 images -> 2 spreads + 1 single pages in 1s
+14:44:23 INFO pipeline: [18660] 18660 Trauungsindex 1917-1938: 3 images in manifest, 5 halves listed, 0 missing
+14:44:24 INFO pipeline: [18658] split 14 images -> 6 spreads + 8 single pages in 1s
+14:44:24 INFO pipeline: [18658] 18658 Sterbeindex 1888-1938: 14 images in manifest, 20 halves listed, 0 missing
+14:44:26 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:44:26 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:44:26 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:44:26 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:44:26 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:44:26 INFO pipeline:   13668 Taufindex 1883-1938          halves   24 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:44:26 INFO pipeline:   9410 Trauungsindex 1857-1917       halves   14 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:44:26 INFO pipeline:   18660 Trauungsindex 1917-1938      halves    5 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:44:26 INFO pipeline:   18658 Sterbeindex 1888-1938        halves   20 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:44:28 INFO pipeline: [12877] 12877 Taufbuch 7 1881-1905: 247 images in manifest, 492 halves listed, 0 missing
+14:44:29 INFO pipeline: [12878] 12878 Taufbuch 8 1906-1927: 286 images in manifest, 570 halves listed, 0 missing
+14:44:30 INFO pipeline: [8788] 8788 Trauungsbuch 5 1856-1911: 239 images in manifest, 476 halves listed, 0 missing
+14:44:31 INFO pipeline: [12876] 12876 Trauungsbuch 6 1912-1938: 136 images in manifest, 270 halves listed, 0 missing
+14:44:32 INFO pipeline: [8791] 8791 Sterbebuch 5 1847-1911: 231 images in manifest, 460 halves listed, 0 missing
+14:44:32 INFO pipeline: [12880] 12880 Sterbebuch 6 1912-1938: 77 images in manifest, 152 halves listed, 0 missing
+14:44:32 INFO pipeline: books ['12877', '12878', '8788', '12876', '8791', '12880'] | halves by status {'parsed': 2420} | to process now: 2420
+14:44:32 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+14:44:32 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:46:20 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:46:21 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:46:21 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:46:21 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:46:21 INFO pipeline: books ['12277', '9407', '18659', '18657'] | halves by status {'written': 948} | to process now: 0
+14:46:21 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023,http://127.0.0.1:8024,http://127.0.0.1:8025
+14:46:21 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:46:21 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 0, avg 0.0 halves/min, 0 tok/s
+14:46:23 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:46:23 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:46:23 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:46:23 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:46:23 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:46:24 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:46:25 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:46:25 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:46:26 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:46:26 INFO pipeline: [13668] 13668 Taufindex 1883-1938: 12 images in manifest, 24 halves listed, 0 missing
+14:46:26 INFO pipeline: [9410] 9410 Trauungsindex 1857-1917: 8 images in manifest, 14 halves listed, 0 missing
+14:46:26 INFO pipeline: [18660] 18660 Trauungsindex 1917-1938: 3 images in manifest, 5 halves listed, 0 missing
+14:46:26 INFO pipeline: [18658] 18658 Sterbeindex 1888-1938: 14 images in manifest, 20 halves listed, 0 missing
+14:46:27 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:46:27 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:46:27 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:46:27 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:46:27 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:46:27 INFO pipeline:   13668 Taufindex 1883-1938          halves   24 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:46:27 INFO pipeline:   9410 Trauungsindex 1857-1917       halves   14 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:46:27 INFO pipeline:   18660 Trauungsindex 1917-1938      halves    5 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:46:27 INFO pipeline:   18658 Sterbeindex 1888-1938        halves   20 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:46:29 INFO pipeline: [12877] 12877 Taufbuch 7 1881-1905: 247 images in manifest, 492 halves listed, 0 missing
+14:47:17 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:47:17 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:47:18 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:47:18 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:47:18 INFO pipeline: books ['12277', '9407', '18659', '18657'] | halves by status {'written': 948} | to process now: 0
+14:47:18 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+14:47:18 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:47:18 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 0, avg 0.0 halves/min, 0 tok/s
+14:47:20 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:47:20 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:47:20 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:47:20 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:47:20 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:47:21 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+14:47:22 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+14:47:22 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+14:47:22 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+14:47:22 INFO pipeline: [13668] 13668 Taufindex 1883-1938: 12 images in manifest, 24 halves listed, 0 missing
+14:47:22 INFO pipeline: [9410] 9410 Trauungsindex 1857-1917: 8 images in manifest, 14 halves listed, 0 missing
+14:47:22 INFO pipeline: [18660] 18660 Trauungsindex 1917-1938: 3 images in manifest, 5 halves listed, 0 missing
+14:47:22 INFO pipeline: [18658] 18658 Sterbeindex 1888-1938: 14 images in manifest, 20 halves listed, 0 missing
+14:47:24 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+14:47:24 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done  360 rows  2711 flagged 210 ->  32 review rows 1953 pages/h 642.8
+14:47:24 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done  326 rows  2700 flagged  40 ->  14 review rows 1456 pages/h 1124.0
+14:47:24 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done  108 rows   913 flagged  20 ->   6 review rows  647 pages/h 554.8
+14:47:24 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done  154 rows  1254 flagged  20 ->  11 review rows  959 pages/h 729.7
+14:47:24 INFO pipeline:   13668 Taufindex 1883-1938          halves   24 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:47:24 INFO pipeline:   9410 Trauungsindex 1857-1917       halves   14 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:47:24 INFO pipeline:   18660 Trauungsindex 1917-1938      halves    5 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:47:24 INFO pipeline:   18658 Sterbeindex 1888-1938        halves   20 done    0 rows     0 flagged   0 ->   0 review rows    0 pages/h None
+14:47:26 INFO pipeline: [12877] 12877 Taufbuch 7 1881-1905: 247 images in manifest, 492 halves listed, 0 missing
+14:47:27 INFO pipeline: [12878] 12878 Taufbuch 8 1906-1927: 286 images in manifest, 570 halves listed, 0 missing
+14:47:28 INFO pipeline: [8788] 8788 Trauungsbuch 5 1856-1911: 239 images in manifest, 476 halves listed, 0 missing
+14:47:29 INFO pipeline: [12876] 12876 Trauungsbuch 6 1912-1938: 136 images in manifest, 270 halves listed, 0 missing
+14:47:30 INFO pipeline: [8791] 8791 Sterbebuch 5 1847-1911: 231 images in manifest, 460 halves listed, 0 missing
+14:47:30 INFO pipeline: [12880] 12880 Sterbebuch 6 1912-1938: 77 images in manifest, 152 halves listed, 0 missing
+14:47:30 INFO pipeline: books ['12877', '12878', '8788', '12876', '8791', '12880'] | halves by status {'written': 26, 'parsed': 2394} | to process now: 2394
+14:47:30 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+14:47:30 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+14:48:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2342 | total OCR 0, written 52, avg 0.0 halves/min, 0 tok/s
+14:49:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2286 | total OCR 0, written 108, avg 0.0 halves/min, 0 tok/s
+14:50:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2236 | total OCR 0, written 158, avg 0.0 halves/min, 0 tok/s
+14:51:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2189 | total OCR 0, written 205, avg 0.0 halves/min, 0 tok/s
+14:52:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2137 | total OCR 0, written 257, avg 0.0 halves/min, 0 tok/s
+14:53:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2092 | total OCR 0, written 302, avg 0.0 halves/min, 0 tok/s
+14:54:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2047 | total OCR 0, written 347, avg 0.0 halves/min, 0 tok/s
+14:55:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1997 | total OCR 0, written 397, avg 0.0 halves/min, 0 tok/s
+14:56:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1953 | total OCR 0, written 441, avg 0.0 halves/min, 0 tok/s
+14:57:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1903 | total OCR 0, written 491, avg 0.0 halves/min, 0 tok/s
+14:58:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1854 | total OCR 0, written 540, avg 0.0 halves/min, 0 tok/s
+14:59:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1802 | total OCR 0, written 592, avg 0.0 halves/min, 0 tok/s
+15:00:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1756 | total OCR 0, written 638, avg 0.0 halves/min, 0 tok/s
+15:01:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1708 | total OCR 0, written 686, avg 0.0 halves/min, 0 tok/s
+15:02:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1658 | total OCR 0, written 736, avg 0.0 halves/min, 0 tok/s
+15:03:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1609 | total OCR 0, written 785, avg 0.0 halves/min, 0 tok/s
+15:04:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1563 | total OCR 0, written 831, avg 0.0 halves/min, 0 tok/s
+15:05:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1515 | total OCR 0, written 879, avg 0.0 halves/min, 0 tok/s
+15:06:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1462 | total OCR 0, written 932, avg 0.0 halves/min, 0 tok/s
+15:07:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1413 | total OCR 0, written 981, avg 0.0 halves/min, 0 tok/s
+15:08:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1364 | total OCR 0, written 1030, avg 0.0 halves/min, 0 tok/s
+15:09:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1261 | total OCR 0, written 1133, avg 0.0 halves/min, 0 tok/s
+15:10:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1123 | total OCR 0, written 1271, avg 0.0 halves/min, 0 tok/s
+15:11:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1024 | total OCR 0, written 1370, avg 0.0 halves/min, 0 tok/s
+15:12:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 927 | total OCR 0, written 1467, avg 0.0 halves/min, 0 tok/s
+15:13:03 WARNING decider: decider call failed (attempt 1): 
+15:13:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 855 | total OCR 0, written 1539, avg 0.0 halves/min, 0 tok/s
+15:14:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 796 | total OCR 0, written 1598, avg 0.0 halves/min, 0 tok/s
+15:15:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 739 | total OCR 0, written 1655, avg 0.0 halves/min, 0 tok/s
+15:16:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 683 | total OCR 0, written 1711, avg 0.0 halves/min, 0 tok/s
+15:17:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 612 | total OCR 0, written 1782, avg 0.0 halves/min, 0 tok/s
+15:18:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 560 | total OCR 0, written 1834, avg 0.0 halves/min, 0 tok/s
+15:19:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 513 | total OCR 0, written 1881, avg 0.0 halves/min, 0 tok/s
+15:20:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 454 | total OCR 0, written 1940, avg 0.0 halves/min, 0 tok/s
+15:21:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 392 | total OCR 0, written 2002, avg 0.0 halves/min, 0 tok/s
+15:22:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 337 | total OCR 0, written 2057, avg 0.0 halves/min, 0 tok/s
+15:23:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 286 | total OCR 0, written 2108, avg 0.0 halves/min, 0 tok/s
+15:24:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 235 | total OCR 0, written 2159, avg 0.0 halves/min, 0 tok/s
+15:25:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 190 | total OCR 0, written 2204, avg 0.0 halves/min, 0 tok/s
+15:26:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 141 | total OCR 0, written 2253, avg 0.0 halves/min, 0 tok/s
+15:27:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 90 | total OCR 0, written 2304, avg 0.0 halves/min, 0 tok/s
+15:28:31 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 36 | total OCR 0, written 2358, avg 0.0 halves/min, 0 tok/s
+15:29:09 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 2394, avg 0.0 halves/min, 0 tok/s
+15:29:13 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/breitenau/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/breitenau/out/run_summary.json
+15:29:13 INFO pipeline:   12877 Taufbuch 7 1881-1905         halves  492 done  492 rows  3920 flagged 251 ->  14 review rows 2724 pages/h 708.3
+15:29:13 INFO pipeline:   12878 Taufbuch 8 1906-1927         halves  570 done  570 rows  4188 flagged 307 ->  28 review rows 3043 pages/h 633.3
+15:29:13 INFO pipeline:   8788 Trauungsbuch 5 1856-1911      halves  476 done  476 rows  3619 flagged  80 ->  27 review rows 1896 pages/h 928.0
+15:29:13 INFO pipeline:   12876 Trauungsbuch 6 1912-1938     halves  270 done  270 rows  2662 flagged  40 ->   6 review rows 1596 pages/h 693.4
+15:29:13 INFO pipeline:   8791 Sterbebuch 5 1847-1911        halves  460 done  460 rows  4127 flagged  37 ->   6 review rows 2037 pages/h 955.1
+15:29:13 INFO pipeline:   12880 Sterbebuch 6 1912-1938       halves  152 done  152 rows   996 flagged   9 ->   3 review rows  577 pages/h 783.0
+15:29:14 INFO pipeline: [12877] 12877 Taufbuch 7 1881-1905: 247 images in manifest, 492 halves listed, 0 missing
+15:29:16 INFO pipeline: [12878] 12878 Taufbuch 8 1906-1927: 286 images in manifest, 570 halves listed, 0 missing
+15:29:17 INFO pipeline: [8788] 8788 Trauungsbuch 5 1856-1911: 239 images in manifest, 476 halves listed, 0 missing
+15:29:17 INFO pipeline: [12876] 12876 Trauungsbuch 6 1912-1938: 136 images in manifest, 270 halves listed, 0 missing
+15:29:18 INFO pipeline: [8791] 8791 Sterbebuch 5 1847-1911: 231 images in manifest, 460 halves listed, 0 missing
+15:29:19 INFO pipeline: [12880] 12880 Sterbebuch 6 1912-1938: 77 images in manifest, 152 halves listed, 0 missing
+15:29:19 INFO pipeline: [8793] 8793 Taufindex 1707-1911: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [12882] 12882 Taufindex 1906-1927: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [12883] 12883 Taufindex 1927-1938: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [8792] raw images on disk but not split yet (a real run splits them first)
+15:29:19 INFO pipeline: [8792] 8792 Trauungsindex 1707-1911: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [12881] 12881 Trauungsindex 1912-1938: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [8794] 8794 Sterbeindex 1707-1911: 0 images in manifest, 0 halves listed, 0 missing
+15:29:19 INFO pipeline: [12884] 12884 Sterbeindex 1912-1938: 0 images in manifest, 0 halves listed, 0 missing
+15:29:22 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/breitenau/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/breitenau/out/run_summary.json
+15:29:22 INFO pipeline:   12877 Taufbuch 7 1881-1905         halves  492 done  492 rows  3920 flagged 251 ->  14 review rows 2724 pages/h 708.3
+15:29:22 INFO pipeline:   12878 Taufbuch 8 1906-1927         halves  570 done  570 rows  4188 flagged 307 ->  28 review rows 3043 pages/h 633.3
+15:29:22 INFO pipeline:   8788 Trauungsbuch 5 1856-1911      halves  476 done  476 rows  3619 flagged  80 ->  27 review rows 1896 pages/h 928.0
+15:29:22 INFO pipeline:   12876 Trauungsbuch 6 1912-1938     halves  270 done  270 rows  2662 flagged  40 ->   6 review rows 1596 pages/h 693.4
+15:29:22 INFO pipeline:   8791 Sterbebuch 5 1847-1911        halves  460 done  460 rows  4127 flagged  37 ->   6 review rows 2037 pages/h 955.1
+15:29:22 INFO pipeline:   12880 Sterbebuch 6 1912-1938       halves  152 done  152 rows   996 flagged   9 ->   3 review rows  577 pages/h 783.0

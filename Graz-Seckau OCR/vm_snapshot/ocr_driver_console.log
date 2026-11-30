@@ -1,0 +1,361 @@
+2026-11-30 11:58:55 INFO driver: parishes ['roethelstein', 'st-dionysen-oberaich', 'breitenau', 'frohnleiten', 'bruck-an-der-mur'] | non-index-only True | concurrency 28 | penalties 1.05 / 1.08
+2026-11-30 11:58:56 INFO driver: books: 45 total, 0 OCR'd, 1 downloaded and to do, 44 still downloading/queued, 0 failed or not scheduled
+2026-11-30 11:58:56 INFO driver: run roethelstein books ['16302']
+11:58:59 INFO pipeline: [16302] split 86 images -> 84 spreads + 2 single pages in 2s
+11:58:59 INFO pipeline: [16302] 16302 Sterbebuch 2 B 1808-1900: 86 images in manifest, 170 halves listed, 0 missing
+11:58:59 INFO pipeline: books ['16302'] | halves by status {'split': 170} | to process now: 170
+11:58:59 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+11:58:59 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+11:59:59 INFO pipeline: throughput: 28 halves/min (840 pages/h), 558 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 28, written 28, avg 27.9 halves/min, 557 tok/s
+12:00:59 INFO pipeline: throughput: 45 halves/min (1350 pages/h), 898 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 73, written 73, avg 36.5 halves/min, 727 tok/s
+12:01:59 INFO pipeline: throughput: 43 halves/min (1290 pages/h), 787 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 116, written 116, avg 38.6 halves/min, 747 tok/s
+12:02:21 INFO pipeline: 16302 Seite 64-65_L: flags ['truncated', 'token_loop'] -> ['repeated_rows'] (retried)
+12:02:36 INFO pipeline: 16302 Seite 16-17_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:02:59 INFO pipeline: throughput: 48 halves/min (1440 pages/h), 1423 tok/s | OCR in flight 6, decider in flight 0, post queue 0 | total OCR 164, written 164, avg 41.0 halves/min, 916 tok/s
+12:03:04 INFO pipeline: 16302 Seite 72-73_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:03:05 INFO pipeline: 16302 Seite 74-75_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:03:12 INFO pipeline: 16302 Seite 88-89_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:03:18 INFO pipeline: 16302 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:03:18 INFO pipeline: FINAL 40 halves/min (1200 pages/h), 1782 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 170, written 170, avg 39.4 halves/min, 1000 tok/s
+12:03:18 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/roethelstein/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/roethelstein/out/run_summary.json
+12:03:18 INFO pipeline:   16302 Sterbebuch 2 B 1808-1900     halves  170 done    0 rows     0 flagged  18 ->   6 review rows    0 pages/h 0.0
+2026-11-30 12:03:18 INFO driver: finished roethelstein books ['16302'] in 4.4 min (exit 0)
+2026-11-30 12:03:20 INFO driver: books: 45 total, 1 OCR'd, 3 downloaded and to do, 41 still downloading/queued, 0 failed or not scheduled
+2026-11-30 12:03:20 INFO driver: run roethelstein books ['16295', '16298', '16300']
+12:03:22 INFO pipeline: [16295] split 77 images -> 75 spreads + 2 single pages in 2s
+12:03:23 INFO pipeline: [16295] 16295 Taufbuch 3 1876-1938: 77 images in manifest, 152 halves listed, 0 missing
+12:03:24 INFO pipeline: [16298] split 59 images -> 57 spreads + 2 single pages in 1s
+12:03:24 INFO pipeline: [16298] 16298 Trauungsbuch 3 C 1877-1938: 59 images in manifest, 116 halves listed, 0 missing
+12:03:25 INFO pipeline: [16300] split 23 images -> 21 spreads + 2 single pages in 1s
+12:03:26 INFO pipeline: [16300] 16300 Sterbebuch 3 C 1901-1938: 23 images in manifest, 44 halves listed, 0 missing
+12:03:26 INFO pipeline: books ['16295', '16298', '16300'] | halves by status {'split': 312} | to process now: 312
+12:03:26 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+12:03:26 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+12:04:26 INFO pipeline: throughput: 11 halves/min (330 pages/h), 211 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 11, written 11, avg 11.0 halves/min, 210 tok/s
+12:05:26 INFO pipeline: throughput: 26 halves/min (780 pages/h), 856 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 37, written 37, avg 18.5 halves/min, 533 tok/s
+12:06:10 INFO pipeline: 16295 Seite 14_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:06:12 INFO pipeline: 16295 Seite 10_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:06:26 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1085 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 64, written 64, avg 21.3 halves/min, 717 tok/s
+12:07:26 INFO pipeline: throughput: 25 halves/min (750 pages/h), 969 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 89, written 89, avg 22.2 halves/min, 780 tok/s
+12:08:26 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1029 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 114, written 114, avg 22.8 halves/min, 829 tok/s
+12:09:00 INFO pipeline: 16295 Seite 44_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:09:10 INFO pipeline: 16295 Seite 53_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:09:26 INFO pipeline: throughput: 20 halves/min (600 pages/h), 774 tok/s | OCR in flight 28, decider in flight 0, post queue 1 | total OCR 134, written 133, avg 22.3 halves/min, 820 tok/s
+12:09:33 INFO pipeline: 16295 Seite 58_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:09:36 INFO pipeline: 16295 Seite 55_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:09:40 INFO pipeline: 16295 Seite 56_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:10:17 INFO pipeline: 16295 Seite 64_R: flags ['text_blocks'] -> ['truncated'] (retried)
+12:10:26 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1103 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 161, written 161, avg 23.0 halves/min, 861 tok/s
+12:11:02 INFO pipeline: 16295 Seite 69_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:11:20 INFO pipeline: 16295 Seite 70_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:11:25 INFO pipeline: 16295 Seite 61_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:11:26 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1012 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 188, written 188, avg 23.5 halves/min, 879 tok/s
+12:11:29 INFO pipeline: 16295 Seite 62_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:12:09 INFO pipeline: 16295 Seite 69_L: flags ['truncated', 'token_loop'] -> ['truncated'] (retried)
+12:12:26 INFO pipeline: throughput: 33 halves/min (990 pages/h), 822 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 221, written 221, avg 24.5 halves/min, 873 tok/s
+12:12:37 INFO pipeline: 16295 Seite 73_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:13:21 INFO pipeline: 16298 Seite 1_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:13:26 INFO pipeline: throughput: 27 halves/min (810 pages/h), 877 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 248, written 248, avg 24.8 halves/min, 873 tok/s
+12:13:33 INFO pipeline: 16298 Seite 4_L: flags ['truncated'] -> ['truncated'] (retried)
+12:14:26 INFO pipeline: throughput: 25 halves/min (750 pages/h), 760 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 273, written 273, avg 24.8 halves/min, 863 tok/s
+12:14:29 INFO pipeline: 16298 Seite 18_L: flags ['truncated'] -> ['truncated'] (retried)
+12:14:53 INFO pipeline: 16298 Seite 24_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:14:56 INFO pipeline: 16298 Seite 26_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:14:58 INFO pipeline: 16298 Seite 26_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:14:59 INFO pipeline: 16300 Deckel_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:15:00 INFO pipeline: 16298 Seite 27_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:15:15 INFO pipeline: 16298 Seite 41_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:15:21 INFO pipeline: 16298 Seite 47_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:15:26 INFO pipeline: throughput: 37 halves/min (1110 pages/h), 1922 tok/s | OCR in flight 2, decider in flight 0, post queue 0 | total OCR 310, written 310, avg 25.8 halves/min, 951 tok/s
+12:15:28 INFO pipeline: 16300 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:15:41 INFO pipeline: 16300 Seite 15-16_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:15:41 INFO pipeline: FINAL 30 halves/min (900 pages/h), 1810 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 312, written 312, avg 25.5 halves/min, 948 tok/s
+12:15:41 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/roethelstein/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/roethelstein/out/run_summary.json
+12:15:41 INFO pipeline:   16295 Taufbuch 3 1876-1938         halves  152 done    0 rows     0 flagged  89 ->  14 review rows    0 pages/h 0.0
+12:15:41 INFO pipeline:   16298 Trauungsbuch 3 C 1877-1938   halves  116 done    0 rows     0 flagged  21 ->   9 review rows    0 pages/h 0.0
+12:15:41 INFO pipeline:   16300 Sterbebuch 3 C 1901-1938     halves   44 done    0 rows     0 flagged   4 ->   3 review rows    0 pages/h 0.0
+2026-11-30 12:15:41 INFO driver: finished roethelstein books ['16295', '16298', '16300'] in 12.4 min (exit 0)
+2026-11-30 12:15:43 INFO driver: books: 45 total, 4 OCR'd, 2 downloaded and to do, 39 still downloading/queued, 0 failed or not scheduled
+2026-11-30 12:15:43 INFO driver: run st-dionysen-oberaich books ['12277', '9407']
+12:15:47 INFO pipeline: [12277] split 181 images -> 179 spreads + 2 single pages in 4s
+12:15:48 INFO pipeline: [12277] 12277 Taufbuch 5 1883-1938: 181 images in manifest, 360 halves listed, 0 missing
+12:15:51 INFO pipeline: [9407] split 164 images -> 162 spreads + 2 single pages in 3s
+12:15:52 INFO pipeline: [9407] 9407 Trauungsbuch 4 1857-1917: 164 images in manifest, 326 halves listed, 0 missing
+12:15:52 INFO pipeline: books ['12277', '9407'] | halves by status {'split': 686} | to process now: 686
+12:15:52 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+12:15:52 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+12:16:52 INFO pipeline: throughput: 14 halves/min (420 pages/h), 231 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 14, written 14, avg 14.0 halves/min, 230 tok/s
+12:17:52 INFO pipeline: throughput: 30 halves/min (900 pages/h), 985 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 44, written 44, avg 22.0 halves/min, 607 tok/s
+12:18:12 INFO pipeline: 12277 Seite 8_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:18:52 INFO pipeline: throughput: 25 halves/min (750 pages/h), 881 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 69, written 69, avg 23.0 halves/min, 699 tok/s
+12:19:10 INFO pipeline: 12277 Seite 19_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:19:32 INFO pipeline: 12277 Seite 5_L: flags ['truncated'] -> ['truncated'] (retried)
+12:19:52 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1027 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 94, written 94, avg 23.5 halves/min, 781 tok/s
+12:19:58 INFO pipeline: 12277 Seite 36_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:20:01 INFO pipeline: 12277 Seite 16_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:20:18 INFO pipeline: 12277 Seite 50_R: flags ['text_blocks'] -> ['token_loop'] (retried)
+12:20:28 INFO pipeline: 12277 Seite 38_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:20:43 INFO pipeline: 12277 Seite 28_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:20:52 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1371 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 121, written 121, avg 24.2 halves/min, 899 tok/s
+12:21:40 INFO pipeline: 12277 Seite 41_L: flags ['truncated'] -> ['truncated'] (retried)
+12:21:52 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1071 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 147, written 147, avg 24.5 halves/min, 927 tok/s
+12:22:37 INFO pipeline: 12277 Seite 53_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:22:52 INFO pipeline: throughput: 23 halves/min (690 pages/h), 1014 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 170, written 170, avg 24.3 halves/min, 940 tok/s
+12:23:12 INFO pipeline: 12277 Seite 62_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:23:13 INFO pipeline: 12277 Seite 74_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:23:24 INFO pipeline: 12277 Seite 75_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+12:23:26 INFO pipeline: 12277 Seite 66_L: flags ['truncated'] -> ['truncated'] (retried)
+12:23:52 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1430 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 196, written 196, avg 24.5 halves/min, 1001 tok/s
+12:24:52 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1118 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 221, written 221, avg 24.5 halves/min, 1014 tok/s
+12:25:17 INFO pipeline: 12277 Seite 91_L: flags ['truncated'] -> ['truncated'] (retried)
+12:25:26 INFO pipeline: 12277 Seite 92_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:25:34 INFO pipeline: 12277 Seite 101_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:25:52 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1189 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 243, written 243, avg 24.3 halves/min, 1031 tok/s
+12:25:56 INFO pipeline: 12277 Seite 111_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:26:52 INFO pipeline: throughput: 23 halves/min (690 pages/h), 1084 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 266, written 266, avg 24.2 halves/min, 1036 tok/s
+12:27:21 INFO pipeline: 12277 Seite 117_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:27:34 INFO pipeline: 12277 Seite 125_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:27:43 INFO pipeline: 12277 Seite 121_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:27:52 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1294 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 287, written 287, avg 23.9 halves/min, 1058 tok/s
+12:27:55 INFO pipeline: 12277 Seite 129_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:28:01 INFO pipeline: 12277 Seite 132_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:28:24 INFO pipeline: 12277 Seite 137_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:28:28 INFO pipeline: 12277 Seite 129_L: flags ['truncated'] -> ['truncated'] (retried)
+12:28:52 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1271 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 309, written 309, avg 23.8 halves/min, 1074 tok/s
+12:29:09 INFO pipeline: 12277 Seite 148_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:29:30 INFO pipeline: 12277 Seite 141_L: flags ['truncated', 'token_loop'] -> ['truncated'] (retried)
+12:29:52 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1224 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 335, written 335, avg 23.9 halves/min, 1085 tok/s
+12:29:55 INFO pipeline: 12277 Seite 146_L: flags ['truncated', 'token_loop'] -> ['truncated'] (retried)
+12:29:58 INFO pipeline: 12277 Seite 146_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:30:52 INFO pipeline: throughput: 37 halves/min (1110 pages/h), 1286 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 372, written 372, avg 24.8 halves/min, 1098 tok/s
+12:31:13 INFO pipeline: 12277 Seite 156_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:31:26 INFO pipeline: 12277 Seite 164_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:31:52 INFO pipeline: throughput: 49 halves/min (1470 pages/h), 1238 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 421, written 421, avg 26.3 halves/min, 1107 tok/s
+12:32:40 INFO pipeline: 12277 Seite 175_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:32:52 INFO pipeline: throughput: 42 halves/min (1260 pages/h), 734 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 463, written 463, avg 27.2 halves/min, 1085 tok/s
+12:33:52 INFO pipeline: throughput: 34 halves/min (1020 pages/h), 605 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 497, written 497, avg 27.6 halves/min, 1058 tok/s
+12:34:52 INFO pipeline: throughput: 26 halves/min (780 pages/h), 673 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 523, written 523, avg 27.5 halves/min, 1038 tok/s
+12:34:57 INFO pipeline: 9407 Seite 37_R: flags ['truncated'] -> ['truncated'] (retried)
+12:35:10 INFO pipeline: 9407 Seite 43_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:35:11 INFO pipeline: 9407 Seite 45_R: flags ['truncated', 'repeated_rows', 'token_loop'] -> ['truncated', 'repeated_rows', 'token_loop'] (retried)
+12:35:19 INFO pipeline: 9407 Seite 70_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+12:35:22 INFO pipeline: 9407 Seite 49_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:35:26 INFO pipeline: 9407 Seite 51_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:35:30 INFO pipeline: 9407 Seite 52_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:35:50 INFO pipeline: 9407 Seite 59_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:35:52 INFO pipeline: throughput: 41 halves/min (1230 pages/h), 1661 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 564, written 564, avg 28.2 halves/min, 1069 tok/s
+12:36:02 INFO pipeline: 9407 Seite 62_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:36:08 INFO pipeline: 9407 Seite 63_R: flags ['truncated', 'repeated_rows', 'token_loop'] -> ['truncated', 'repeated_rows', 'token_loop'] (retried)
+12:36:24 INFO pipeline: 9407 Seite 69_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:36:35 INFO pipeline: 9407 Seite 72_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:36:52 INFO pipeline: throughput: 46 halves/min (1380 pages/h), 1311 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 610, written 610, avg 29.0 halves/min, 1081 tok/s
+12:36:59 INFO pipeline: 9407 Seite 77_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:37:24 INFO pipeline: 9407 Seite 81_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:37:52 INFO pipeline: throughput: 47 halves/min (1410 pages/h), 991 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 657, written 657, avg 29.9 halves/min, 1077 tok/s
+12:38:32 INFO pipeline: FINAL 46 halves/min (1380 pages/h), 1287 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 686, written 686, avg 30.3 halves/min, 1089 tok/s
+12:38:32 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+12:38:32 INFO pipeline:   12277 Taufbuch 5 1883-1938         halves  360 done    0 rows     0 flagged 210 ->  32 review rows    0 pages/h 0.0
+12:38:32 INFO pipeline:   9407 Trauungsbuch 4 1857-1917      halves  326 done    0 rows     0 flagged  40 ->  14 review rows    0 pages/h 0.0
+2026-11-30 12:38:32 INFO driver: finished st-dionysen-oberaich books ['12277', '9407'] in 22.8 min (exit 0)
+2026-11-30 12:38:33 INFO driver: books: 45 total, 6 OCR'd, 4 downloaded and to do, 35 still downloading/queued, 0 failed or not scheduled
+2026-11-30 12:38:33 INFO driver: run st-dionysen-oberaich books ['18659', '18657']
+12:38:35 INFO pipeline: [18659] split 55 images -> 53 spreads + 2 single pages in 1s
+12:38:35 INFO pipeline: [18659] 18659 Trauungsbuch 5 1917-1938: 55 images in manifest, 108 halves listed, 0 missing
+12:38:38 INFO pipeline: [18657] split 78 images -> 76 spreads + 2 single pages in 2s
+12:38:38 INFO pipeline: [18657] 18657 Sterbebuch 5 1888-1938: 78 images in manifest, 154 halves listed, 0 missing
+12:38:38 INFO pipeline: books ['18659', '18657'] | halves by status {'split': 262} | to process now: 262
+12:38:38 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+12:38:38 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+12:39:38 INFO pipeline: throughput: 17 halves/min (510 pages/h), 300 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 17, written 17, avg 17.0 halves/min, 299 tok/s
+12:40:38 INFO pipeline: throughput: 33 halves/min (990 pages/h), 680 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 50, written 50, avg 25.0 halves/min, 489 tok/s
+12:41:38 INFO pipeline: throughput: 32 halves/min (960 pages/h), 834 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 82, written 82, avg 27.3 halves/min, 604 tok/s
+12:42:38 INFO pipeline: throughput: 23 halves/min (690 pages/h), 719 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 105, written 105, avg 26.2 halves/min, 633 tok/s
+12:42:45 INFO pipeline: 18659 Seite 4_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:43:18 INFO pipeline: 18659 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:43:38 INFO pipeline: throughput: 30 halves/min (900 pages/h), 1211 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 135, written 135, avg 27.0 halves/min, 748 tok/s
+12:43:49 INFO pipeline: 18659 Seite 33_L: flags ['truncated'] -> ['truncated'] (retried)
+12:44:11 INFO pipeline: 18659 Seite 38_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:44:27 INFO pipeline: 18659 Seite 44_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:44:29 INFO pipeline: 18659 Seite 45_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:44:38 INFO pipeline: throughput: 33 halves/min (990 pages/h), 1300 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 168, written 168, avg 28.0 halves/min, 840 tok/s
+12:45:10 INFO pipeline: 18657 Deckel (2)_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:45:34 INFO pipeline: 18657 Seite 6-7_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:45:38 INFO pipeline: throughput: 31 halves/min (930 pages/h), 947 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 199, written 199, avg 28.4 halves/min, 855 tok/s
+12:46:07 INFO pipeline: 18657 Seite 16-17_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:46:18 INFO pipeline: 18657 Seite 20-21_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:46:38 INFO pipeline: throughput: 35 halves/min (1050 pages/h), 999 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 234, written 234, avg 29.2 halves/min, 873 tok/s
+12:46:48 INFO pipeline: 18657 Seite 38-39_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:47:11 INFO pipeline: 18657 Seite 64-65_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:47:19 INFO pipeline: 18657 Seite 76-77_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+12:47:25 INFO pipeline: 18657 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:47:38 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1416 tok/s | OCR in flight 3, decider in flight 0, post queue 0 | total OCR 259, written 259, avg 28.8 halves/min, 934 tok/s
+12:47:45 INFO pipeline: 18657 Seite 120-121_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:47:49 INFO pipeline: 18657 Seite 124-125_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:47:57 INFO pipeline: 18657 Seite 146-147_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:47:57 INFO pipeline: FINAL 13 halves/min (390 pages/h), 1274 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 262, written 262, avg 28.1 halves/min, 946 tok/s
+12:47:57 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/st-dionysen-oberaich/out/run_summary.json
+12:47:57 INFO pipeline:   18659 Trauungsbuch 5 1917-1938     halves  108 done    0 rows     0 flagged  20 ->   6 review rows    0 pages/h 0.0
+12:47:57 INFO pipeline:   18657 Sterbebuch 5 1888-1938       halves  154 done    0 rows     0 flagged  20 ->  11 review rows    0 pages/h 0.0
+2026-11-30 12:47:57 INFO driver: finished st-dionysen-oberaich books ['18659', '18657'] in 9.4 min (exit 0)
+2026-11-30 12:47:59 INFO driver: books: 45 total, 8 OCR'd, 4 downloaded and to do, 33 still downloading/queued, 0 failed or not scheduled
+2026-11-30 12:47:59 INFO driver: run breitenau books ['12877', '12878', '8788', '8791']
+12:48:04 INFO pipeline: [12877] split 247 images -> 245 spreads + 2 single pages in 5s
+12:48:05 INFO pipeline: [12877] 12877 Taufbuch 7 1881-1905: 247 images in manifest, 492 halves listed, 0 missing
+12:48:11 INFO pipeline: [12878] split 286 images -> 284 spreads + 2 single pages in 6s
+12:48:12 INFO pipeline: [12878] 12878 Taufbuch 8 1906-1927: 286 images in manifest, 570 halves listed, 0 missing
+12:48:15 INFO pipeline: [8788] split 239 images -> 237 spreads + 2 single pages in 3s
+12:48:16 INFO pipeline: [8788] 8788 Trauungsbuch 5 1856-1911: 239 images in manifest, 476 halves listed, 0 missing
+12:48:20 INFO pipeline: [8791] split 231 images -> 229 spreads + 2 single pages in 4s
+12:48:21 INFO pipeline: [8791] 8791 Sterbebuch 5 1847-1911: 231 images in manifest, 460 halves listed, 0 missing
+12:48:22 INFO pipeline: books ['12877', '12878', '8788', '8791'] | halves by status {'split': 1998} | to process now: 1998
+12:48:22 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+12:48:22 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+12:49:22 INFO pipeline: throughput: 12 halves/min (360 pages/h), 243 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 12, written 12, avg 12.0 halves/min, 242 tok/s
+12:50:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 887 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 37, written 37, avg 18.5 halves/min, 564 tok/s
+12:50:41 INFO pipeline: 12877 Seite 17_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+12:51:01 INFO pipeline: 12877 Seite 27_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+12:51:22 INFO pipeline: throughput: 31 halves/min (930 pages/h), 1178 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 68, written 68, avg 22.6 halves/min, 769 tok/s
+12:52:14 INFO pipeline: 12877 Seite 9_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+12:52:22 INFO pipeline: throughput: 31 halves/min (930 pages/h), 1135 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 99, written 99, avg 24.7 halves/min, 860 tok/s
+12:53:22 INFO pipeline: throughput: 29 halves/min (870 pages/h), 968 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 128, written 128, avg 25.6 halves/min, 882 tok/s
+12:53:26 INFO pipeline: 12877 Seite 42_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:54:22 INFO pipeline: throughput: 30 halves/min (900 pages/h), 1060 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 158, written 158, avg 26.3 halves/min, 911 tok/s
+12:55:22 INFO pipeline: throughput: 28 halves/min (840 pages/h), 1030 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 186, written 186, avg 26.6 halves/min, 928 tok/s
+12:56:22 INFO pipeline: throughput: 26 halves/min (780 pages/h), 977 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 212, written 212, avg 26.5 halves/min, 934 tok/s
+12:56:31 INFO pipeline: 12877 Seite 84_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:56:36 INFO pipeline: 12877 Seite 88_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:57:22 INFO pipeline: throughput: 29 halves/min (870 pages/h), 1176 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 241, written 241, avg 26.8 halves/min, 961 tok/s
+12:58:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1062 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 266, written 266, avg 26.6 halves/min, 971 tok/s
+12:59:07 INFO pipeline: 12877 Seite 125_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+12:59:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1147 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 293, written 293, avg 26.6 halves/min, 987 tok/s
+13:00:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1114 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 320, written 320, avg 26.7 halves/min, 998 tok/s
+13:00:22 INFO pipeline: 12877 Seite 138_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:01:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1135 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 347, written 347, avg 26.7 halves/min, 1008 tok/s
+13:02:22 INFO pipeline: throughput: 28 halves/min (840 pages/h), 1097 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 375, written 375, avg 26.8 halves/min, 1015 tok/s
+13:03:18 INFO pipeline: 12877 Seite 179_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:03:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1185 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 400, written 400, avg 26.7 halves/min, 1026 tok/s
+13:04:21 INFO pipeline: 12877 Seite 190_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:04:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1202 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 425, written 425, avg 26.6 halves/min, 1037 tok/s
+13:05:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1124 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 450, written 450, avg 26.5 halves/min, 1042 tok/s
+13:06:22 INFO pipeline: throughput: 24 halves/min (720 pages/h), 861 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 474, written 474, avg 26.3 halves/min, 1032 tok/s
+13:06:22 INFO pipeline: 12877 Seite 217_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:07:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1185 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 501, written 501, avg 26.4 halves/min, 1040 tok/s
+13:07:28 INFO pipeline: 12877 Seite 231_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:08:22 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1065 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 527, written 527, avg 26.3 halves/min, 1041 tok/s
+13:08:42 INFO pipeline: 12877 Seite 244_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:09:12 INFO pipeline: 12877 Seite 243_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:09:22 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1174 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 553, written 553, avg 26.3 halves/min, 1048 tok/s
+13:10:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 889 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 578, written 578, avg 26.3 halves/min, 1041 tok/s
+13:11:05 INFO pipeline: 12878 Seite 21_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:11:17 INFO pipeline: 12878 Seite 35_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:11:22 INFO pipeline: throughput: 23 halves/min (690 pages/h), 1213 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 601, written 601, avg 26.1 halves/min, 1048 tok/s
+13:12:20 INFO pipeline: 12878 Seite 48_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:12:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1098 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 628, written 628, avg 26.2 halves/min, 1050 tok/s
+13:13:22 INFO pipeline: throughput: 22 halves/min (660 pages/h), 877 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 650, written 650, avg 26.0 halves/min, 1043 tok/s
+13:14:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1253 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 675, written 675, avg 26.0 halves/min, 1051 tok/s
+13:14:52 INFO pipeline: 12878 Seite 81_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:15:22 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1035 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 696, written 696, avg 25.8 halves/min, 1051 tok/s
+13:16:22 INFO pipeline: throughput: 19 halves/min (570 pages/h), 929 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 715, written 715, avg 25.5 halves/min, 1046 tok/s
+13:16:30 INFO pipeline: 12878 Seite 92_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:16:51 INFO pipeline: 12878 Seite 96_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:17:22 INFO pipeline: 12878 Seite 101_R: flags ['truncated', 'repeated_rows', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:17:22 INFO pipeline: throughput: 24 halves/min (720 pages/h), 1363 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 739, written 739, avg 25.5 halves/min, 1057 tok/s
+13:18:22 INFO pipeline: throughput: 23 halves/min (690 pages/h), 1084 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 762, written 762, avg 25.4 halves/min, 1058 tok/s
+13:18:36 INFO pipeline: 12878 Seite 114_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:19:00 INFO pipeline: 12878 Seite 118_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:19:06 INFO pipeline: 12878 Seite 127_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:19:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1330 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 787, written 787, avg 25.4 halves/min, 1067 tok/s
+13:20:13 INFO pipeline: 12878 Seite 130_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:20:22 INFO pipeline: throughput: 22 halves/min (660 pages/h), 965 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 809, written 809, avg 25.3 halves/min, 1064 tok/s
+13:21:22 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1088 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 831, written 831, avg 25.2 halves/min, 1064 tok/s
+13:22:22 INFO pipeline: throughput: 21 halves/min (630 pages/h), 972 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 852, written 852, avg 25.1 halves/min, 1062 tok/s
+13:22:23 INFO pipeline: 12878 Seite 164_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:22:37 INFO pipeline: 12878 Seite 165_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:23:10 INFO pipeline: 12878 Seite 172_R: flags ['text_blocks'] -> ['truncated'] (retried)
+13:23:22 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1405 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 877, written 877, avg 25.1 halves/min, 1072 tok/s
+13:23:52 INFO pipeline: 12878 Seite 173_L: flags ['truncated'] -> ['truncated'] (retried)
+13:24:22 INFO pipeline: throughput: 28 halves/min (840 pages/h), 1255 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 905, written 905, avg 25.1 halves/min, 1077 tok/s
+13:25:22 INFO pipeline: throughput: 20 halves/min (600 pages/h), 794 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 925, written 925, avg 25.0 halves/min, 1069 tok/s
+13:25:44 INFO pipeline: 12878 Seite 205_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:25:54 INFO pipeline: 12878 Seite 201_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:26:22 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1059 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 946, written 946, avg 24.9 halves/min, 1069 tok/s
+13:26:31 INFO pipeline: 12878 Seite 214_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:27:04 INFO pipeline: 12878 Seite 210_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:27:21 INFO pipeline: 12878 Seite 214_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:27:22 INFO pipeline: throughput: 26 halves/min (780 pages/h), 1418 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 972, written 972, avg 24.9 halves/min, 1078 tok/s
+13:28:04 INFO pipeline: 12878 Seite 221_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:28:13 INFO pipeline: 12878 Seite 230_R: flags ['text_blocks'] -> ['truncated'] (retried)
+13:28:22 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1134 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 994, written 994, avg 24.8 halves/min, 1079 tok/s
+13:28:54 INFO pipeline: 12878 Seite 242 (K)_L: flags ['text_blocks'] -> ['truncated'] (retried)
+13:29:22 INFO pipeline: throughput: 24 halves/min (720 pages/h), 931 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1018, written 1018, avg 24.8 halves/min, 1076 tok/s
+13:29:26 INFO pipeline: 12878 Seite 242_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:29:42 INFO pipeline: 12878 Seite 248_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:29:56 INFO pipeline: 12878 Seite 240_R: flags ['text_blocks', 'truncated'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:30:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 1386 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1045, written 1045, avg 24.9 halves/min, 1083 tok/s
+13:31:22 INFO pipeline: throughput: 36 halves/min (1080 pages/h), 1015 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1081, written 1081, avg 25.1 halves/min, 1081 tok/s
+13:31:34 INFO pipeline: 8788 Deckel_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:32:22 INFO pipeline: throughput: 27 halves/min (810 pages/h), 833 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1108, written 1108, avg 25.2 halves/min, 1076 tok/s
+13:32:47 INFO pipeline: 12878 Seite 277_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:32:56 INFO pipeline: 12878 Seite 280_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated'] (retried)
+13:33:04 INFO pipeline: 8788 Seite 2_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:33:22 INFO pipeline: throughput: 34 halves/min (1020 pages/h), 1452 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1142, written 1142, avg 25.4 halves/min, 1084 tok/s
+13:33:23 INFO pipeline: 8788 Seite 6_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:33:34 INFO pipeline: 8788 Seite 11_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:33:42 INFO pipeline: 8788 Seite 12_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:34:07 INFO pipeline: 8788 Seite 21_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:34:10 INFO pipeline: 8788 Seite 22_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:34:17 INFO pipeline: 8788 Seite 23_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:34:22 INFO pipeline: throughput: 32 halves/min (960 pages/h), 1509 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1174, written 1174, avg 25.5 halves/min, 1093 tok/s
+13:34:50 INFO pipeline: 8788 Seite 44_L: flags ['token_loop'] -> ['token_loop'] (retried)
+13:35:08 INFO pipeline: 8788 Seite 33_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:35:22 INFO pipeline: throughput: 40 halves/min (1200 pages/h), 1233 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1214, written 1214, avg 25.8 halves/min, 1096 tok/s
+13:35:23 INFO pipeline: 8788 Seite 55_L: flags ['truncated', 'empty_cell_loop'] -> ['token_loop'] (retried)
+13:36:10 INFO pipeline: 8788 Seite 47_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:36:22 INFO pipeline: throughput: 43 halves/min (1290 pages/h), 1011 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1257, written 1257, avg 26.2 halves/min, 1094 tok/s
+13:36:39 INFO pipeline: 8788 Seite 54_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:37:02 INFO pipeline: 8788 Seite 60_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:37:10 INFO pipeline: 8788 Seite 61_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:37:22 INFO pipeline: throughput: 47 halves/min (1410 pages/h), 1359 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1304, written 1304, avg 26.6 halves/min, 1100 tok/s
+13:38:02 INFO pipeline: 8788 Seite 71_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:38:22 INFO pipeline: throughput: 40 halves/min (1200 pages/h), 840 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1344, written 1344, avg 26.9 halves/min, 1095 tok/s
+13:38:26 INFO pipeline: 8788 Seite 81_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:39:22 INFO pipeline: throughput: 44 halves/min (1320 pages/h), 1031 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1388, written 1388, avg 27.2 halves/min, 1093 tok/s
+13:39:28 INFO pipeline: 8788 Seite 131_L: flags ['token_loop'] -> ['token_loop'] (retried)
+13:39:38 INFO pipeline: 8788 Seite 109_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:39:45 INFO pipeline: 8788 Seite 111_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:40:22 INFO pipeline: throughput: 40 halves/min (1200 pages/h), 1195 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1428, written 1428, avg 27.5 halves/min, 1095 tok/s
+13:40:30 INFO pipeline: 8788 Seite 127_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:41:16 INFO pipeline: 8788 Seite 147_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:41:22 INFO pipeline: throughput: 36 halves/min (1080 pages/h), 1221 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1464, written 1464, avg 27.6 halves/min, 1098 tok/s
+13:41:59 INFO pipeline: 8788 Seite 166_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:42:22 INFO pipeline: throughput: 33 halves/min (990 pages/h), 944 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1497, written 1497, avg 27.7 halves/min, 1095 tok/s
+13:42:53 INFO pipeline: 8788 Seite 184_R: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:42:54 INFO pipeline: 8788 Seite 185_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:43:18 INFO pipeline: 8788 Seite 192_R: flags ['truncated', 'repeated_rows', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:43:22 INFO pipeline: throughput: 35 halves/min (1050 pages/h), 1672 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1532, written 1532, avg 27.9 halves/min, 1105 tok/s
+13:44:22 INFO pipeline: throughput: 31 halves/min (930 pages/h), 1013 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1563, written 1563, avg 27.9 halves/min, 1104 tok/s
+13:44:34 INFO pipeline: 8791 Deckel_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:45:22 INFO pipeline: throughput: 30 halves/min (900 pages/h), 988 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1593, written 1593, avg 27.9 halves/min, 1102 tok/s
+13:45:24 INFO pipeline: 8788 Seite 227_L: flags ['truncated', 'token_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+13:46:22 INFO pipeline: throughput: 31 halves/min (930 pages/h), 1231 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1624, written 1624, avg 28.0 halves/min, 1104 tok/s
+13:47:22 INFO pipeline: throughput: 36 halves/min (1080 pages/h), 1175 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1660, written 1660, avg 28.1 halves/min, 1105 tok/s
+13:48:22 INFO pipeline: throughput: 34 halves/min (1020 pages/h), 833 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1694, written 1694, avg 28.2 halves/min, 1101 tok/s
+13:49:22 INFO pipeline: throughput: 36 halves/min (1080 pages/h), 1001 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1730, written 1730, avg 28.4 halves/min, 1099 tok/s
+13:50:22 INFO pipeline: throughput: 31 halves/min (930 pages/h), 988 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1761, written 1761, avg 28.4 halves/min, 1097 tok/s
+13:51:02 INFO pipeline: 8791 Seite 148-149_L: flags ['truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+13:51:22 INFO pipeline: throughput: 34 halves/min (1020 pages/h), 1213 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1795, written 1795, avg 28.5 halves/min, 1099 tok/s
+13:52:22 INFO pipeline: throughput: 33 halves/min (990 pages/h), 925 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1828, written 1828, avg 28.6 halves/min, 1096 tok/s
+13:52:32 INFO pipeline: 8791 Seite 276-277_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+13:52:48 INFO pipeline: 8791 Seite 280-281_L: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+13:53:22 INFO pipeline: throughput: 37 halves/min (1110 pages/h), 1121 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1865, written 1865, avg 28.7 halves/min, 1097 tok/s
+13:54:22 INFO pipeline: throughput: 35 halves/min (1050 pages/h), 986 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1900, written 1900, avg 28.8 halves/min, 1095 tok/s
+13:55:22 INFO pipeline: throughput: 35 halves/min (1050 pages/h), 1011 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1935, written 1935, avg 28.9 halves/min, 1094 tok/s
+13:56:22 INFO pipeline: throughput: 32 halves/min (960 pages/h), 935 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 1967, written 1967, avg 28.9 halves/min, 1091 tok/s
+13:57:07 INFO pipeline: 8791 Seite 452-453_R: flags ['repeated_rows'] -> ['repeated_rows'] (retried)
+13:57:08 INFO pipeline: 8791 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+13:57:10 INFO pipeline: FINAL 37 halves/min (1110 pages/h), 1387 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 1998, written 1998, avg 29.0 halves/min, 1096 tok/s
+13:57:10 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/breitenau/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/breitenau/out/run_summary.json
+13:57:10 INFO pipeline:   12877 Taufbuch 7 1881-1905         halves  492 done    0 rows     0 flagged 251 ->  14 review rows    0 pages/h 0.0
+13:57:10 INFO pipeline:   12878 Taufbuch 8 1906-1927         halves  570 done    0 rows     0 flagged 307 ->  28 review rows    0 pages/h 0.0
+13:57:10 INFO pipeline:   8788 Trauungsbuch 5 1856-1911      halves  476 done    0 rows     0 flagged  80 ->  27 review rows    0 pages/h 0.0
+13:57:10 INFO pipeline:   8791 Sterbebuch 5 1847-1911        halves  460 done    0 rows     0 flagged  37 ->   6 review rows    0 pages/h 0.0

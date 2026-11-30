@@ -1,0 +1,128 @@
+10:27:27 INFO pipeline: [8762] 8762 Taufindex (1892–1938): 81 images in manifest, 160 halves listed, 0 missing
+10:27:28 INFO pipeline: [8766] 8766 Trauungsindex (1892–1938): 81 images in manifest, 160 halves listed, 0 missing
+10:27:28 INFO pipeline: [8769] 8769 Sterbeindex (1892–1938): 81 images in manifest, 160 halves listed, 0 missing
+10:27:28 INFO pipeline: books ['8762', '8766', '8769'] | halves by status {'split': 480} | to process now: 480
+10:27:28 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 28; decider http://127.0.0.1:8020
+10:27:28 INFO pipeline: mode OCR+parse only (phase 1) | max_tokens 4096 | first-pass repetition_penalty 1.05 | retry repetition_penalty 1.08
+10:28:28 INFO pipeline: throughput: 6 halves/min (180 pages/h), 51 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 6, written 6, avg 6.0 halves/min, 51 tok/s
+10:29:10 INFO pipeline: 8762 Index E_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:29:10 INFO pipeline: 8762 Index B_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:29:10 INFO pipeline: 8762 Index C_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:29:10 INFO pipeline: 8762 Index D_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:29:18 INFO pipeline: 8762 Index F_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:29:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1217 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 28, written 28, avg 14.0 halves/min, 633 tok/s
+10:30:12 INFO pipeline: 8762 Index G_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:30:28 INFO pipeline: throughput: 20 halves/min (600 pages/h), 1338 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 48, written 48, avg 16.0 halves/min, 868 tok/s
+10:30:40 INFO pipeline: 8762 Index H_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:30:59 INFO pipeline: 8762 Index G (2)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:31:09 INFO pipeline: 8762 Index J_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:31:12 INFO pipeline: 8762 Index H (3)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:31:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1333 tok/s | OCR in flight 28, decider in flight 0, post queue 1 | total OCR 70, written 69, avg 17.5 halves/min, 984 tok/s
+10:31:52 INFO pipeline: 8762 Index L_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:32:12 INFO pipeline: 8762 Index M_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:32:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1438 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 92, written 92, avg 18.4 halves/min, 1075 tok/s
+10:32:43 INFO pipeline: 8762 Index N_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:32:49 INFO pipeline: 8762 Index O_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:32:59 INFO pipeline: 8762 Index P_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:33:15 INFO pipeline: 8762 Index M (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:33:28 INFO pipeline: throughput: 16 halves/min (480 pages/h), 1014 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 108, written 108, avg 18.0 halves/min, 1065 tok/s
+10:33:32 INFO pipeline: 8762 Index R_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:33:47 INFO pipeline: 8762 Index M (2)_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+10:33:50 INFO pipeline: 8762 Index P (3)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:34:13 INFO pipeline: 8762 Index SCH_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:34:20 INFO pipeline: 8762 Index R (3)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:34:28 INFO pipeline: throughput: 18 halves/min (540 pages/h), 1392 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 126, written 126, avg 18.0 halves/min, 1111 tok/s
+10:34:40 INFO pipeline: 8762 Index ST_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:34:54 INFO pipeline: 8762 Index T_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:05 INFO pipeline: 8762 Index ST (2)_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:10 INFO pipeline: 8762 Index U_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:17 INFO pipeline: 8762 Index V_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:21 INFO pipeline: 8762 Index W_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:28 INFO pipeline: throughput: 31 halves/min (930 pages/h), 1829 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 157, written 157, avg 19.6 halves/min, 1201 tok/s
+10:35:33 INFO pipeline: 8762 Index Z_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:45 INFO pipeline: 8762 Index V_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:35:54 INFO pipeline: 8762 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:36:10 INFO pipeline: 8766 Index B_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:36:28 INFO pipeline: 8766 Index C_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:36:28 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1486 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 178, written 178, avg 19.8 halves/min, 1233 tok/s
+10:36:35 INFO pipeline: 8766 Index D_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:36:43 INFO pipeline: 8766 Index E_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:37:00 INFO pipeline: 8766 Index F_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:37:28 INFO pipeline: throughput: 25 halves/min (750 pages/h), 1690 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 203, written 203, avg 20.3 halves/min, 1278 tok/s
+10:37:36 INFO pipeline: 8766 Index G_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:37:51 INFO pipeline: 8766 Index H_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:38:01 INFO pipeline: 8766 Index F (2)_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:38:26 INFO pipeline: 8766 Index J_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:38:28 INFO pipeline: throughput: 18 halves/min (540 pages/h), 1160 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 221, written 221, avg 20.1 halves/min, 1268 tok/s
+10:38:55 INFO pipeline: 8766 Index H (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:39:07 INFO pipeline: 8766 Index L_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:39:26 INFO pipeline: 8766 Index M_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:39:28 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1427 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 242, written 242, avg 20.2 halves/min, 1281 tok/s
+10:39:41 INFO pipeline: 8766 Index H (6)_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated'] (retried)
+10:39:54 INFO pipeline: 8766 Index N_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:39:59 INFO pipeline: 8766 Index K (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:40:08 INFO pipeline: 8766 Index O_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:40:15 INFO pipeline: 8766 Index P_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:40:28 INFO pipeline: throughput: 19 halves/min (570 pages/h), 1440 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 261, written 261, avg 20.1 halves/min, 1293 tok/s
+10:40:35 INFO pipeline: 8766 Index M (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:40:46 INFO pipeline: 8766 Index R_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:40:55 INFO pipeline: 8766 Index M (2)_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+10:41:06 INFO pipeline: 8766 Index P (3)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:41:09 INFO pipeline: 8766 Index P_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:41:13 INFO pipeline: 8766 Index S_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:41:28 INFO pipeline: throughput: 19 halves/min (570 pages/h), 1476 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 280, written 280, avg 20.0 halves/min, 1306 tok/s
+10:41:41 INFO pipeline: 8766 Index SCH_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:41:58 INFO pipeline: 8766 Index ST_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:41:58 INFO pipeline: 8766 Index S (2)_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:42:24 INFO pipeline: 8766 Index T_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:42:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1362 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 302, written 302, avg 20.1 halves/min, 1310 tok/s
+10:42:39 INFO pipeline: 8766 Index U_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:42:47 INFO pipeline: 8766 Index V_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:43:00 INFO pipeline: 8766 Index W_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:43:20 INFO pipeline: 8766 Index Z_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:43:28 INFO pipeline: throughput: 21 halves/min (630 pages/h), 1326 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 323, written 323, avg 20.2 halves/min, 1311 tok/s
+10:43:43 INFO pipeline: 8766 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:43:55 INFO pipeline: 8769 Index B_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:44:18 INFO pipeline: 8769 Index C_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:44:23 INFO pipeline: 8766 Index V_R: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+10:44:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1448 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 345, written 345, avg 20.3 halves/min, 1319 tok/s
+10:44:32 INFO pipeline: 8769 Index D_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:44:35 INFO pipeline: 8769 Index E_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:44:54 INFO pipeline: 8769 Index F_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:45:28 INFO pipeline: throughput: 19 halves/min (570 pages/h), 1189 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 364, written 364, avg 20.2 halves/min, 1312 tok/s
+10:45:28 INFO pipeline: 8769 Index G_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:45:38 INFO pipeline: 8769 Index H_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:46:18 INFO pipeline: 8769 Index J_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:46:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1287 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 386, written 386, avg 20.3 halves/min, 1310 tok/s
+10:46:38 INFO pipeline: 8769 Index H (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:47:05 INFO pipeline: 8769 Index L_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:47:21 INFO pipeline: 8769 Index M_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:47:28 INFO pipeline: throughput: 22 halves/min (660 pages/h), 1538 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 408, written 408, avg 20.4 halves/min, 1322 tok/s
+10:47:49 INFO pipeline: 8769 Index N_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:47:59 INFO pipeline: 8769 Index O_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:48:05 INFO pipeline: 8769 Index P_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:48:25 INFO pipeline: 8769 Index M (4)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:48:28 INFO pipeline: throughput: 19 halves/min (570 pages/h), 1241 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 427, written 427, avg 20.3 halves/min, 1318 tok/s
+10:48:36 INFO pipeline: 8769 Index R_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:48:47 INFO pipeline: 8769 Index M (2)_L: flags ['truncated', 'empty_cell_loop'] -> ['truncated', 'empty_cell_loop'] (retried)
+10:48:59 INFO pipeline: 8769 Index P_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:48:59 INFO pipeline: 8769 Index S_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:49:21 INFO pipeline: 8769 Index SCH_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:49:28 INFO pipeline: throughput: 19 halves/min (570 pages/h), 1331 tok/s | OCR in flight 28, decider in flight 0, post queue 0 | total OCR 446, written 446, avg 20.3 halves/min, 1319 tok/s
+10:49:30 INFO pipeline: 8769 Index ST_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:49:44 INFO pipeline: 8769 Index S (2)_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:49:56 INFO pipeline: 8769 Index T_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:00 INFO pipeline: 8769 Index U_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:02 INFO pipeline: 8769 Index ST (2)_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:08 INFO pipeline: 8769 Index V_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:14 INFO pipeline: 8769 Index W_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:23 INFO pipeline: 8769 Index ST (2)_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:25 INFO pipeline: 8769 Index Z_L: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:27 INFO pipeline: 8769 Index V_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:28 INFO pipeline: throughput: 28 halves/min (840 pages/h), 2067 tok/s | OCR in flight 6, decider in flight 0, post queue 0 | total OCR 474, written 474, avg 20.6 halves/min, 1351 tok/s
+10:50:33 INFO pipeline: 8769 Ende_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+10:50:45 INFO pipeline: FINAL 25 halves/min (750 pages/h), 2043 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 480, written 480, avg 20.6 halves/min, 1361 tok/s
+10:50:45 INFO pipeline: review workbook: /mnt/pernegg/out/review/review_list_consolidated.xlsx | summary: /mnt/pernegg/out/run_summary.json
+10:50:45 INFO pipeline:   8762 Taufindex (1892–1938)         halves  160 done    0 rows     0 flagged 110 ->  30 review rows    0 pages/h 0.0
+10:50:45 INFO pipeline:   8766 Trauungsindex (1892–1938)     halves  160 done    0 rows     0 flagged 115 ->  33 review rows    0 pages/h 0.0
+10:50:45 INFO pipeline:   8769 Sterbeindex (1892–1938)       halves  160 done    0 rows     0 flagged 105 ->  31 review rows    0 pages/h 0.0

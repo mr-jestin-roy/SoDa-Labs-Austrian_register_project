@@ -1,0 +1,52 @@
+08:44:05 INFO pipeline: [8708] 8708 Taufbuch 7 (1882–1900): 202 images in manifest, 402 halves listed, 0 missing
+08:44:07 WARNING pipeline: [12276] Seite 264 (K): no half on disk (raw status failed: <HTTPError 404: 'Not Found'>) - skipped
+08:44:07 INFO pipeline: [12276] 12276 Taufbuch 8 (1901–1924): 306 images in manifest, 608 halves listed, 1 missing
+08:44:07 INFO pipeline: [6346-TB-09] 6346-TB-09 Taufbuch 9 (1925–1938): 18 images in manifest, 34 halves listed, 0 missing
+08:44:10 INFO pipeline: [11197] 11197 Trauungsbuch 6 (1886–1921): 400 images in manifest, 798 halves listed, 0 missing
+08:44:10 INFO pipeline: [12287] 12287 Trauungsbuch 7 (1921–1938): 171 images in manifest, 340 halves listed, 0 missing
+08:44:12 INFO pipeline: [8758] 8758 Sterbebuch 6 (1894–1938): 200 images in manifest, 397 halves listed, 0 missing
+08:44:12 INFO pipeline: books ['8708', '12276', '6346-TB-09', '11197', '12287', '8758'] | halves by status {'split': 2569, 'missing': 1, 'written': 10} | to process now: 2569
+08:44:12 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020
+08:44:27 INFO pipeline: 8708 Deckel_F: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:45:10 INFO pipeline: 8708 Seite 1_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:45:12 INFO pipeline: throughput: 7 halves/min (210 pages/h), 245 tok/s | OCR in flight 12, decider in flight 0, post queue 0 | total OCR 7, written 7, avg 7.0 halves/min, 244 tok/s
+08:45:18 INFO pipeline: 8708 Seite 5_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:45:29 INFO pipeline: 8708 Seite 3_R: flags ['text_blocks', 'token_loop'] -> ['text_blocks'] (retried)
+08:45:36 INFO pipeline: 8708 Seite 4_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:45:40 INFO pipeline: 8708 Seite 6_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:46:11 INFO pipeline: [8708] 8708 Taufbuch 7 (1882–1900): 202 images in manifest, 402 halves listed, 0 missing
+08:46:13 WARNING pipeline: [12276] Seite 264 (K): no half on disk (raw status failed: <HTTPError 404: 'Not Found'>) - skipped
+08:46:13 INFO pipeline: [12276] 12276 Taufbuch 8 (1901–1924): 306 images in manifest, 608 halves listed, 1 missing
+08:46:13 INFO pipeline: [6346-TB-09] 6346-TB-09 Taufbuch 9 (1925–1938): 18 images in manifest, 34 halves listed, 0 missing
+08:46:15 INFO pipeline: [11197] 11197 Trauungsbuch 6 (1886–1921): 400 images in manifest, 798 halves listed, 0 missing
+08:46:16 INFO pipeline: [12287] 12287 Trauungsbuch 7 (1921–1938): 171 images in manifest, 340 halves listed, 0 missing
+08:46:17 INFO pipeline: [8758] 8758 Sterbebuch 6 (1894–1938): 200 images in manifest, 397 halves listed, 0 missing
+08:46:17 INFO pipeline: books ['8708', '12276', '6346-TB-09', '11197', '12287', '8758'] | halves by status {'ocr_done': 7, 'written': 16, 'split': 2556, 'missing': 1} | to process now: 2563
+08:46:17 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020
+08:47:17 INFO pipeline: throughput: 4 halves/min (120 pages/h), 157 tok/s | OCR in flight 12, decider in flight 0, post queue 0 | total OCR 4, written 11, avg 4.0 halves/min, 156 tok/s
+08:48:17 INFO pipeline: throughput: 11 halves/min (330 pages/h), 629 tok/s | OCR in flight 12, decider in flight 1, post queue 1 | total OCR 15, written 21, avg 7.5 halves/min, 392 tok/s
+08:48:35 INFO pipeline: 8708 Seite 10_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:49:17 INFO pipeline: throughput: 13 halves/min (390 pages/h), 809 tok/s | OCR in flight 12, decider in flight 1, post queue 1 | total OCR 28, written 34, avg 9.3 halves/min, 531 tok/s
+08:50:05 INFO pipeline: 8708 Seite 18_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['token_loop'] (retried)
+08:50:17 INFO pipeline: throughput: 7 halves/min (210 pages/h), 466 tok/s | OCR in flight 12, decider in flight 1, post queue 1 | total OCR 35, written 41, avg 8.7 halves/min, 515 tok/s
+08:51:17 INFO pipeline: throughput: 10 halves/min (300 pages/h), 717 tok/s | OCR in flight 12, decider in flight 1, post queue 1 | total OCR 45, written 51, avg 9.0 halves/min, 555 tok/s
+08:51:29 INFO pipeline: 8708 Seite 25_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+08:53:06 INFO pipeline: [8708] 8708 Taufbuch 7 (1882–1900): 202 images in manifest, 402 halves listed, 0 missing
+08:53:08 WARNING pipeline: [12276] Seite 264 (K): no half on disk (raw status failed: <HTTPError 404: 'Not Found'>) - skipped
+08:53:08 INFO pipeline: [12276] 12276 Taufbuch 8 (1901–1924): 306 images in manifest, 608 halves listed, 1 missing
+08:53:08 INFO pipeline: [6346-TB-09] 6346-TB-09 Taufbuch 9 (1925–1938): 18 images in manifest, 34 halves listed, 0 missing
+08:53:10 INFO pipeline: [11197] 11197 Trauungsbuch 6 (1886–1921): 400 images in manifest, 798 halves listed, 0 missing
+08:53:11 INFO pipeline: [12287] 12287 Trauungsbuch 7 (1921–1938): 171 images in manifest, 340 halves listed, 0 missing
+08:53:12 INFO pipeline: [8758] 8758 Sterbebuch 6 (1894–1938): 200 images in manifest, 397 halves listed, 0 missing
+08:53:12 INFO pipeline: books ['8708', '12276', '6346-TB-09', '11197', '12287', '8758'] | halves by status {'written': 75, 'split': 2504, 'missing': 1} | to process now: 2504
+08:53:12 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 14; decider http://127.0.0.1:8020
+08:54:13 INFO pipeline: throughput: 6 halves/min (180 pages/h), 280 tok/s | OCR in flight 14, decider in flight 0, post queue 0 | total OCR 6, written 6, avg 6.0 halves/min, 280 tok/s
+08:55:13 INFO pipeline: throughput: 11 halves/min (330 pages/h), 678 tok/s | OCR in flight 14, decider in flight 0, post queue 0 | total OCR 17, written 17, avg 8.5 halves/min, 479 tok/s
+08:55:24 INFO pipeline: 8708 Seite 33_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:56:13 INFO pipeline: throughput: 13 halves/min (390 pages/h), 764 tok/s | OCR in flight 14, decider in flight 2, post queue 2 | total OCR 30, written 28, avg 10.0 halves/min, 574 tok/s
+08:56:40 INFO pipeline: 8708 Seite 39_R: flags ['text_blocks', 'truncated', 'token_loop'] -> ['truncated', 'token_loop'] (retried)
+08:57:13 INFO pipeline: throughput: 10 halves/min (300 pages/h), 528 tok/s | OCR in flight 14, decider in flight 1, post queue 1 | total OCR 40, written 39, avg 10.0 halves/min, 562 tok/s
+08:57:26 INFO pipeline: 8708 Seite 43_R: flags ['truncated', 'token_loop'] -> ['truncated'] (retried)
+08:58:05 INFO pipeline: 8708 Seite 50_R: flags ['text_blocks'] -> ['text_blocks'] (retried)
+08:58:13 INFO pipeline: throughput: 10 halves/min (300 pages/h), 844 tok/s | OCR in flight 14, decider in flight 1, post queue 1 | total OCR 50, written 49, avg 10.0 halves/min, 619 tok/s
+08:59:13 INFO pipeline: throughput: 11 halves/min (330 pages/h), 565 tok/s | OCR in flight 14, decider in flight 1, post queue 1 | total OCR 61, written 60, avg 10.2 halves/min, 610 tok/s

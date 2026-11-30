@@ -1,0 +1,22 @@
+== roethelstein 14:26:56
+14:27:06 INFO surnames_v2: prepared 1993 surname readings from 482 halves in 8s
+lexicon: 1783 entries, 1393 forms in 0.01s
+scored 1393 distinct forms with 16 workers in 7.06s (197.3 forms/s)
+per-book CSVs: [('roethelstein_16295_surnames.csv', 898), ('roethelstein_16298_surnames.csv', 279), ('roethelstein_16302_surnames.csv', 668), ('roethelstein_16300_surnames.csv', 148)] in 0.05s
+{
+roethelstein prepare 10s dictionary 9s
+== st-dionysen-oberaich 14:27:15
+14:27:30 INFO surnames_v2: prepared 3543 surname readings from 948 halves in 12s
+lexicon: 3057 entries, 2041 forms in 0.02s
+scored 2041 distinct forms with 16 workers in 9.17s (222.6 forms/s)
+per-book CSVs: [('st-dionysen-oberaich_12277_surnames.csv', 2279), ('st-dionysen-oberaich_9407_surnames.csv', 157), ('st-dionysen-oberaich_18659_surnames.csv', 448), ('st-dionysen-oberaich_18657_surnames.csv', 659)] in 0.08s
+{
+st-dionysen-oberaich prepare 15s dictionary 12s
+== breitenau 14:27:42
+14:28:21 INFO surnames_v2: prepared 13899 surname readings from 2420 halves in 37s
+lexicon: 12336 entries, 6823 forms in 0.09s
+scored 6823 distinct forms with 16 workers in 25.18s (271.0 forms/s)
+per-book CSVs: [('breitenau_12877_surnames.csv', 4177), ('breitenau_12878_surnames.csv', 4186), ('breitenau_8788_surnames.csv', 553), ('breitenau_12876_surnames.csv', 1500), ('breitenau_8791_surnames.csv', 2687), ('breitenau_12880_surnames.csv', 796)] in 0.18s
+{
+breitenau prepare 39s dictionary 34s
+RING1 DONE 14:28:55

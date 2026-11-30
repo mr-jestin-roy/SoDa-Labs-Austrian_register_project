@@ -1,0 +1,55 @@
+{
+ "host": "RTB_Backed_VLM_Machine1",
+ "download_status_globs": [
+  "/mnt/matricula/*/download_status.csv"
+ ],
+ "ocr_db_globs": [
+  "/mnt/matricula/*/work/state.sqlite",
+  "/mnt/matricula/*/*/work/state.sqlite"
+ ],
+ "legacy": [
+  {
+   "collection": "graz-seckau",
+   "parish": "pernegg",
+   "state_db": "/mnt/pernegg/work/state.sqlite",
+   "run_summary": "/mnt/pernegg/out/run_summary.json",
+   "download_log": "/mnt/pernegg/download.log",
+   "raw_dir": "/mnt/pernegg/raw",
+   "raw_prefix": "oesterreich_graz-seckau_Pernegg_"
+  }
+ ],
+ "baseline": {
+  "label": "Pernegg baseline: Chandra OCR 2 alone on one A100, 28 requests in flight",
+  "non_index_ocr_halves": 2435,
+  "non_index_ocr_minutes": 86,
+  "non_index_ocr_halves_per_h": 1698,
+  "non_index_ocr_images_per_h": 849
+ },
+ "decision_dirs": [
+  "{root}/out/surnames_v2"
+ ],
+ "mac_copies": [],
+ "spread_qa": [
+  "{root}/out/xlsx_spreads/QA_book_summary.csv"
+ ],
+ "scope": {
+  "rule": "In scope = non-index books with images overlapping 1900-1938; index books too only in the parishes listed here.",
+  "index_in_scope_parishes": [
+   "/de/oesterreich/graz-seckau/pernegg/"
+  ]
+ },
+ "mac_output_roots": [
+  {
+   "root": "Google Drive Excel outputs for Paul",
+   "collection": "graz-seckau",
+   "decision_dirs": [
+    "surnames_v2"
+   ],
+   "spread_qa": [
+    "xlsx_spreads/QA_book_summary.csv"
+   ],
+   "xlsx_dir": "xlsx",
+   "note": "one folder per parish (display name or slug), holding what used to be the run's out/"
+  }
+ ]
+}

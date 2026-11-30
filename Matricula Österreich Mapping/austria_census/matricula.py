@@ -147,8 +147,9 @@ def parse_de_date(t):
     return m.group(1) if m else ""
 
 
-def parse_books(html, parish_path):
-    """Rows of the parish register table. parish_path like /de/oesterreich/graz-seckau/pernegg/."""
+def parse_books(html, parish_path, include_no_images=False):
+    """Rows of the parish register table. parish_path like /de/oesterreich/graz-seckau/pernegg/.
+    Books without images on Matricula have no viewer link; they are skipped unless include_no_images."""
     s = BeautifulSoup(html, "html.parser")
     table = s.find("table")
     if table is None:
@@ -160,18 +161,20 @@ def parse_books(html, parish_path):
         if len(tds) < 4:
             continue
         link = tds[0].find("a", href=re.compile(r"^/de/oesterreich/"))
-        if not link:
+        tog = tds[0].find("a", attrs={"data-toggle": "collapse"})
+        if not link and not (include_no_images and tog):
             continue
-        href = link["href"]
+        href = link["href"] if link else ""
         b = {
             "book_path": href,
-            "book_url": BASE + href,
+            "book_url": BASE + href if href else "",
+            "has_images": bool(link),
+            "detail_id": (tog.get("href") or "").lstrip("#") if tog else "",
             "signature": tds[1].get_text(" ", strip=True),
             "name": re.sub(r"\s+", " ", tds[2].get_text(" ", strip=True)),
             "date_label": tds[3].get_text(" ", strip=True),
             "register_type": "", "date_start": "", "date_end": "", "description": "",
         }
-        tog = tds[0].find("a", attrs={"data-toggle": "collapse"})
         det = details.get(tog["href"].lstrip("#")) if tog and tog.get("href") else None
         if det is not None:
             for dt in det.find_all("dt"):
