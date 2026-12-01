@@ -1445,7 +1445,7 @@
     "state": "done",
     "halves_total": 464,
     "halves_done": 464,
-    "halves_missing": 0,
+    "halves_missing": 233,
     "flagged_after_retry": 1,
     "retried": 29,
     "errors": 0,
@@ -1461,41 +1461,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12207",
     "ocr_files": 464,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12207",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 464,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12207_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 1845,
+    "attested": 907,
+    "possible_misread": 75,
+    "new_or_rare": 863,
+    "stoplist_removals": 192,
+    "flagged_halves": 1,
+    "halves_expected": 0,
+    "xlsx_present": 464,
+    "missing_at_source": 233
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 231,
+    "single_pages": 2,
+    "aligned": 215,
+    "needs_review": 16,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 681,
+    "images": 233,
+    "missing_labels": "",
+    "surname_items": 1845,
+    "surname_items_placed": 1845,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 17.3,
-    "decision_min": null,
+    "decision_min": 7.6,
     "ocr_halves_per_h": 1612
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 464,
+    "halves_written": 464,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 1350
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12207",
+    "xlsx_files": 464,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12207_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12228/": {
    "is_index": false,
@@ -1514,7 +1547,7 @@
     "state": "done",
     "halves_total": 398,
     "halves_done": 398,
-    "halves_missing": 0,
+    "halves_missing": 200,
     "flagged_after_retry": 5,
     "retried": 27,
     "errors": 0,
@@ -1530,41 +1563,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12228",
     "ocr_files": 398,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12228",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 398,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12228_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 2673,
+    "attested": 1456,
+    "possible_misread": 109,
+    "new_or_rare": 1108,
+    "stoplist_removals": 321,
+    "flagged_halves": 5,
+    "halves_expected": 0,
+    "xlsx_present": 398,
+    "missing_at_source": 200
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 198,
+    "single_pages": 2,
+    "aligned": 193,
+    "needs_review": 5,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 2470,
+    "images": 200,
+    "missing_labels": "",
+    "surname_items": 2673,
+    "surname_items_placed": 2673,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 15.8,
-    "decision_min": null,
+    "decision_min": 15.1,
     "ocr_halves_per_h": 1511
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 398,
+    "halves_written": 398,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2305
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12228",
+    "xlsx_files": 398,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12228_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12105/": {
    "is_index": false,
@@ -1583,7 +1649,7 @@
     "state": "done",
     "halves_total": 564,
     "halves_done": 564,
-    "halves_missing": 0,
+    "halves_missing": 283,
     "flagged_after_retry": 13,
     "retried": 293,
     "errors": 0,
@@ -1599,41 +1665,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12105",
     "ocr_files": 564,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12105",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 564,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12105_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 4082,
+    "attested": 2599,
+    "possible_misread": 165,
+    "new_or_rare": 1318,
+    "stoplist_removals": 562,
+    "flagged_halves": 13,
+    "halves_expected": 0,
+    "xlsx_present": 564,
+    "missing_at_source": 283
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 281,
+    "single_pages": 2,
+    "aligned": 250,
+    "needs_review": 31,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1371,
+    "images": 283,
+    "missing_labels": "",
+    "surname_items": 4082,
+    "surname_items_placed": 4082,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 23.9,
-    "decision_min": null,
+    "decision_min": 12.3,
     "ocr_halves_per_h": 1416
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 564,
+    "halves_written": 564,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2741
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12105",
+    "xlsx_files": 564,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12105_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12210/": {
    "is_index": false,
@@ -1652,7 +1751,7 @@
     "state": "done",
     "halves_total": 440,
     "halves_done": 440,
-    "halves_missing": 0,
+    "halves_missing": 221,
     "flagged_after_retry": 33,
     "retried": 95,
     "errors": 0,
@@ -1668,41 +1767,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12210",
     "ocr_files": 440,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12210",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 440,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12210_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 2908,
+    "attested": 1562,
+    "possible_misread": 85,
+    "new_or_rare": 1261,
+    "stoplist_removals": 639,
+    "flagged_halves": 33,
+    "halves_expected": 0,
+    "xlsx_present": 440,
+    "missing_at_source": 221
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 219,
+    "single_pages": 2,
+    "aligned": 107,
+    "needs_review": 112,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 746,
+    "images": 221,
+    "missing_labels": "",
+    "surname_items": 2908,
+    "surname_items_placed": 2908,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 21.0,
-    "decision_min": null,
+    "decision_min": 9.3,
     "ocr_halves_per_h": 1257
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 440,
+    "halves_written": 440,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 4110
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12210",
+    "xlsx_files": 440,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12210_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12119/": {
    "is_index": false,
@@ -1721,7 +1853,7 @@
     "state": "done",
     "halves_total": 804,
     "halves_done": 804,
-    "halves_missing": 0,
+    "halves_missing": 403,
     "flagged_after_retry": 14,
     "retried": 411,
     "errors": 0,
@@ -1737,41 +1869,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12119",
     "ocr_files": 804,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12119",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 804,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12119_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 6248,
+    "attested": 3992,
+    "possible_misread": 235,
+    "new_or_rare": 2021,
+    "stoplist_removals": 913,
+    "flagged_halves": 14,
+    "halves_expected": 0,
+    "xlsx_present": 804,
+    "missing_at_source": 403
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 401,
+    "single_pages": 2,
+    "aligned": 371,
+    "needs_review": 30,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1953,
+    "images": 403,
+    "missing_labels": "",
+    "surname_items": 6248,
+    "surname_items_placed": 6248,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 36.7,
-    "decision_min": null,
+    "decision_min": 18.5,
     "ocr_halves_per_h": 1316
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 804,
+    "halves_written": 804,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 4320
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12119",
+    "xlsx_files": 804,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12119_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12213/": {
    "is_index": false,
@@ -1790,7 +1955,7 @@
     "state": "done",
     "halves_total": 362,
     "halves_done": 362,
-    "halves_missing": 0,
+    "halves_missing": 182,
     "flagged_after_retry": 16,
     "retried": 41,
     "errors": 0,
@@ -1806,41 +1971,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12213",
     "ocr_files": 362,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12213",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 362,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12213_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 1732,
+    "attested": 994,
+    "possible_misread": 71,
+    "new_or_rare": 667,
+    "stoplist_removals": 590,
+    "flagged_halves": 16,
+    "halves_expected": 0,
+    "xlsx_present": 362,
+    "missing_at_source": 182
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 180,
+    "single_pages": 2,
+    "aligned": 110,
+    "needs_review": 70,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 512,
+    "images": 182,
+    "missing_labels": "",
+    "surname_items": 1732,
+    "surname_items_placed": 1732,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 15.4,
-    "decision_min": null,
+    "decision_min": 8.1,
     "ocr_halves_per_h": 1407
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 362,
+    "halves_written": 362,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 1938
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12213",
+    "xlsx_files": 362,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12213_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12229/": {
    "is_index": false,
@@ -1859,7 +2057,7 @@
     "state": "done",
     "halves_total": 220,
     "halves_done": 220,
-    "halves_missing": 0,
+    "halves_missing": 111,
     "flagged_after_retry": 1,
     "retried": 3,
     "errors": 0,
@@ -1875,41 +2073,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12229",
     "ocr_files": 220,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12229",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 220,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12229_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 1598,
+    "attested": 912,
+    "possible_misread": 74,
+    "new_or_rare": 612,
+    "stoplist_removals": 83,
+    "flagged_halves": 1,
+    "halves_expected": 0,
+    "xlsx_present": 220,
+    "missing_at_source": 111
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 109,
+    "single_pages": 2,
+    "aligned": 109,
+    "needs_review": 0,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1798,
+    "images": 111,
+    "missing_labels": "",
+    "surname_items": 1598,
+    "surname_items_placed": 1598,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 8.7,
-    "decision_min": null,
+    "decision_min": 5.3,
     "ocr_halves_per_h": 1519
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 220,
+    "halves_written": 220,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 1209
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12229",
+    "xlsx_files": 220,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12229_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/6074-TB-08/": {
    "is_index": false,
@@ -1928,7 +2159,7 @@
     "state": "done",
     "halves_total": 372,
     "halves_done": 372,
-    "halves_missing": 0,
+    "halves_missing": 187,
     "flagged_after_retry": 8,
     "retried": 82,
     "errors": 0,
@@ -1944,41 +2175,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/6074-TB-08",
     "ocr_files": 372,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/6074-TB-08",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 372,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_6074-TB-08_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 2856,
+    "attested": 1883,
+    "possible_misread": 125,
+    "new_or_rare": 848,
+    "stoplist_removals": 411,
+    "flagged_halves": 8,
+    "halves_expected": 0,
+    "xlsx_present": 372,
+    "missing_at_source": 187
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 185,
+    "single_pages": 2,
+    "aligned": 168,
+    "needs_review": 17,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 914,
+    "images": 187,
+    "missing_labels": "",
+    "surname_items": 2856,
+    "surname_items_placed": 2856,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 17.2,
-    "decision_min": null,
+    "decision_min": 9.1,
     "ocr_halves_per_h": 1297
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 372,
+    "halves_written": 372,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2444
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/6074-TB-08",
+    "xlsx_files": 372,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_6074-TB-08_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/frohnleiten/12215/": {
    "is_index": false,
@@ -1997,7 +2261,7 @@
     "state": "done",
     "halves_total": 302,
     "halves_done": 302,
-    "halves_missing": 0,
+    "halves_missing": 152,
     "flagged_after_retry": 20,
     "retried": 48,
     "errors": 0,
@@ -2013,41 +2277,74 @@
     "ocr": "/mnt/matricula/graz-seckau/frohnleiten/work/ocr/12215",
     "ocr_files": 302,
     "xlsx": "/mnt/matricula/graz-seckau/frohnleiten/out/xlsx/12215",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 302,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/books/frohnleiten_12215_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/qa_report.json",
+    "occurrences": 1825,
+    "attested": 1063,
+    "possible_misread": 50,
+    "new_or_rare": 712,
+    "stoplist_removals": 869,
+    "flagged_halves": 20,
+    "halves_expected": 0,
+    "xlsx_present": 302,
+    "missing_at_source": 152
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 150,
+    "single_pages": 2,
+    "aligned": 83,
+    "needs_review": 67,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 387,
+    "images": 152,
+    "missing_labels": "",
+    "surname_items": 1825,
+    "surname_items_placed": 1825,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 15.7,
-    "decision_min": null,
+    "decision_min": 7.9,
     "ocr_halves_per_h": 1151
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 302,
+    "halves_written": 302,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2021
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Frohnleiten/xlsx/12215",
+    "xlsx_files": 302,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Frohnleiten/surnames_v2/books/frohnleiten_12215_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/bruck-an-der-mur/12310/": {
    "is_index": false,
@@ -2066,7 +2363,7 @@
     "state": "done",
     "halves_total": 606,
     "halves_done": 606,
-    "halves_missing": 0,
+    "halves_missing": 304,
     "flagged_after_retry": 4,
     "retried": 21,
     "errors": 0,
@@ -2082,41 +2379,74 @@
     "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12310",
     "ocr_files": 606,
     "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12310",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 606,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12310_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2164,
+    "attested": 1133,
+    "possible_misread": 86,
+    "new_or_rare": 945,
+    "stoplist_removals": 674,
+    "flagged_halves": 4,
+    "halves_expected": 0,
+    "xlsx_present": 606,
+    "missing_at_source": 304
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 302,
+    "single_pages": 2,
+    "aligned": 299,
+    "needs_review": 3,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 3106,
+    "images": 304,
+    "missing_labels": "",
+    "surname_items": 2164,
+    "surname_items_placed": 2164,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 21.4,
-    "decision_min": null,
+    "decision_min": 9.8,
     "ocr_halves_per_h": 1700
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 606,
+    "halves_written": 606,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2606
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12310",
+    "xlsx_files": 606,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12310_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/bruck-an-der-mur/12290/": {
    "is_index": false,
@@ -2135,7 +2465,7 @@
     "state": "done",
     "halves_total": 598,
     "halves_done": 598,
-    "halves_missing": 0,
+    "halves_missing": 300,
     "flagged_after_retry": 27,
     "retried": 323,
     "errors": 0,
@@ -2151,41 +2481,74 @@
     "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12290",
     "ocr_files": 598,
     "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12290",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 598,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12290_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3704,
+    "attested": 2452,
+    "possible_misread": 197,
+    "new_or_rare": 1055,
+    "stoplist_removals": 1291,
+    "flagged_halves": 27,
+    "halves_expected": 0,
+    "xlsx_present": 598,
+    "missing_at_source": 300
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 298,
+    "single_pages": 2,
+    "aligned": 267,
+    "needs_review": 31,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1457,
+    "images": 300,
+    "missing_labels": "",
+    "surname_items": 3704,
+    "surname_items_placed": 3704,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 25.7,
-    "decision_min": null,
+    "decision_min": 11.9,
     "ocr_halves_per_h": 1395
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 598,
+    "halves_written": 598,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2794
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12290",
+    "xlsx_files": 598,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12290_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/bruck-an-der-mur/13707/": {
    "is_index": false,
@@ -2204,7 +2567,7 @@
     "state": "done",
     "halves_total": 402,
     "halves_done": 402,
-    "halves_missing": 0,
+    "halves_missing": 202,
     "flagged_after_retry": 18,
     "retried": 62,
     "errors": 0,
@@ -2220,41 +2583,74 @@
     "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/13707",
     "ocr_files": 402,
     "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/13707",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 402,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_13707_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 1597,
+    "attested": 912,
+    "possible_misread": 48,
+    "new_or_rare": 637,
+    "stoplist_removals": 763,
+    "flagged_halves": 18,
+    "halves_expected": 0,
+    "xlsx_present": 402,
+    "missing_at_source": 202
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 200,
+    "single_pages": 2,
+    "aligned": 154,
+    "needs_review": 46,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 426,
+    "images": 202,
+    "missing_labels": "",
+    "surname_items": 1597,
+    "surname_items_placed": 1597,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 17.4,
-    "decision_min": null,
+    "decision_min": 6.2,
     "ocr_halves_per_h": 1390
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 402,
+    "halves_written": 402,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 2850
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/13707",
+    "xlsx_files": 402,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_13707_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/bruck-an-der-mur/12291/": {
    "is_index": false,
@@ -2273,7 +2669,7 @@
     "state": "done",
     "halves_total": 600,
     "halves_done": 600,
-    "halves_missing": 0,
+    "halves_missing": 301,
     "flagged_after_retry": 25,
     "retried": 329,
     "errors": 0,
@@ -2289,41 +2685,74 @@
     "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12291",
     "ocr_files": 600,
     "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12291",
-    "xlsx_files": null,
-    "decision_csv": []
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12291_surnames.csv"
+    ]
    },
-   "surnames": null,
-   "spread_qa": null,
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3912,
+    "attested": 2736,
+    "possible_misread": 148,
+    "new_or_rare": 1028,
+    "stoplist_removals": 1168,
+    "flagged_halves": 25,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 261,
+    "needs_review": 38,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1476,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 3912,
+    "surname_items_placed": 3912,
+    "source": "mac"
+   },
    "runtime": {
     "ocr_min": 26.2,
-    "decision_min": null,
+    "decision_min": 188.4,
     "ocr_halves_per_h": 1373
    },
    "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
     "errors": 0,
-    "review_rows": 0
+    "review_rows": 3005
    },
    "written_on_mac": false,
-   "decision_state": "pending",
+   "decision_state": "done",
    "ladder": {
     "discovered": true,
     "inventoried": true,
     "downloaded": true,
     "validated": true,
     "ocr": true,
-    "decision": false,
-    "qa": false
+    "decision": true,
+    "qa": true
    },
-   "level": "ocr",
+   "level": "qa",
    "purged": true,
    "running": null,
-   "complete": false,
-   "mac": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12291",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12291_surnames.csv"
+    ]
+   },
    "validation": "purged after OCR",
-   "stage": "decision"
+   "stage": "complete"
   },
   "/de/oesterreich/graz-seckau/bruck-an-der-mur/12301/": {
    "is_index": false,
@@ -2342,7 +2771,7 @@
     "state": "done",
     "halves_total": 600,
     "halves_done": 600,
-    "halves_missing": 0,
+    "halves_missing": 301,
     "flagged_after_retry": 39,
     "retried": 115,
     "errors": 0,
@@ -2358,15 +2787,1851 @@
     "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12301",
     "ocr_files": 600,
     "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12301",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12301_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2606,
+    "attested": 1539,
+    "possible_misread": 88,
+    "new_or_rare": 979,
+    "stoplist_removals": 1190,
+    "flagged_halves": 39,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 223,
+    "needs_review": 76,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 612,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 2606,
+    "surname_items_placed": 2606,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 26.9,
+    "decision_min": 9.6,
+    "ocr_halves_per_h": 1337
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 5195
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12301",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12301_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12311/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T12:01:37",
+    "images_in_book": 303,
+    "images_expected": 303,
+    "images_on_disk": 303,
+    "failed": 0,
+    "bytes": 689005083,
+    "started_at": "2026-11-30T14:40:41",
+    "finished_at": "2026-11-30T14:50:35"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 604,
+    "halves_done": 604,
+    "halves_missing": 303,
+    "flagged_after_retry": 4,
+    "retried": 17,
+    "errors": 0,
+    "tokens": 941861,
+    "started": "2026-12-01T10:32:19+11:00",
+    "ended": "2026-12-01T10:52:38+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12311",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12311",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12311",
+    "ocr_files": 604,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12311",
+    "xlsx_files": 604,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12311_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2122,
+    "attested": 1194,
+    "possible_misread": 104,
+    "new_or_rare": 824,
+    "stoplist_removals": 619,
+    "flagged_halves": 4,
+    "halves_expected": 0,
+    "xlsx_present": 604,
+    "missing_at_source": 303
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 301,
+    "single_pages": 2,
+    "aligned": 298,
+    "needs_review": 3,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 3006,
+    "images": 303,
+    "missing_labels": "",
+    "surname_items": 2122,
+    "surname_items_placed": 2122,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 20.3,
+    "decision_min": 10.6,
+    "ocr_halves_per_h": 1784
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 604,
+    "halves_written": 604,
+    "errors": 0,
+    "review_rows": 2182
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12311",
+    "xlsx_files": 604,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12311_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12292/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T03:31:42",
+    "images_in_book": 302,
+    "images_expected": 302,
+    "images_on_disk": 302,
+    "failed": 0,
+    "bytes": 592604243,
+    "started_at": "2026-11-30T14:50:35",
+    "finished_at": "2026-11-30T15:00:25"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 602,
+    "halves_done": 602,
+    "halves_missing": 302,
+    "flagged_after_retry": 19,
+    "retried": 277,
+    "errors": 0,
+    "tokens": 1516939,
+    "started": "2026-12-01T05:58:13+11:00",
+    "ended": "2026-12-01T06:26:11+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12292",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12292",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12292",
+    "ocr_files": 602,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12292",
+    "xlsx_files": 602,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12292_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3842,
+    "attested": 2625,
+    "possible_misread": 166,
+    "new_or_rare": 1051,
+    "stoplist_removals": 1285,
+    "flagged_halves": 19,
+    "halves_expected": 0,
+    "xlsx_present": 602,
+    "missing_at_source": 302
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 300,
+    "single_pages": 2,
+    "aligned": 274,
+    "needs_review": 26,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1479,
+    "images": 302,
+    "missing_labels": "",
+    "surname_items": 3842,
+    "surname_items_placed": 3842,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 28.0,
+    "decision_min": 13.0,
+    "ocr_halves_per_h": 1291
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 602,
+    "halves_written": 602,
+    "errors": 0,
+    "review_rows": 2868
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12292",
+    "xlsx_files": 602,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12292_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12302/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T07:26:10",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 558138966,
+    "started_at": "2026-11-30T15:03:52",
+    "finished_at": "2026-11-30T15:09:54"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 10,
+    "retried": 65,
+    "errors": 0,
+    "tokens": 1120808,
+    "started": "2026-12-01T08:27:09+11:00",
+    "ended": "2026-12-01T08:50:51+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12302",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12302",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12302",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12302",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12302_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2451,
+    "attested": 1382,
+    "possible_misread": 62,
+    "new_or_rare": 1007,
+    "stoplist_removals": 1103,
+    "flagged_halves": 10,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 263,
+    "needs_review": 36,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 595,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 2451,
+    "surname_items_placed": 2451,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 23.7,
+    "decision_min": 9.6,
+    "ocr_halves_per_h": 1519
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 3348
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12302",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12302_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12293/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T04:15:48",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 641973614,
+    "started_at": "2026-11-30T15:09:55",
+    "finished_at": "2026-11-30T15:19:46"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 11,
+    "retried": 315,
+    "errors": 0,
+    "tokens": 1587682,
+    "started": "2026-12-01T06:23:08+11:00",
+    "ended": "2026-12-01T06:49:08+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12293",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12293",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12293",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12293",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12293_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3997,
+    "attested": 2747,
+    "possible_misread": 167,
+    "new_or_rare": 1083,
+    "stoplist_removals": 1365,
+    "flagged_halves": 11,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 281,
+    "needs_review": 18,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1468,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 3997,
+    "surname_items_placed": 3997,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 26.0,
+    "decision_min": 14.6,
+    "ocr_halves_per_h": 1385
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 3237
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12293",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12293_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12294/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T04:55:20",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 572573483,
+    "started_at": "2026-11-30T15:19:46",
+    "finished_at": "2026-11-30T15:29:03"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 16,
+    "retried": 320,
+    "errors": 0,
+    "tokens": 1599665,
+    "started": "2026-12-01T06:47:18+11:00",
+    "ended": "2026-12-01T07:14:24+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12294",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12294",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12294",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12294",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12294_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3612,
+    "attested": 2448,
+    "possible_misread": 141,
+    "new_or_rare": 1023,
+    "stoplist_removals": 1295,
+    "flagged_halves": 16,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 280,
+    "needs_review": 19,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1465,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 3612,
+    "surname_items_placed": 3612,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 27.1,
+    "decision_min": 150.7,
+    "ocr_halves_per_h": 1329
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 3017
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12294",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12294_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12303/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T08:07:04",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 538533207,
+    "started_at": "2026-11-30T15:29:03",
+    "finished_at": "2026-11-30T15:38:13"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 13,
+    "retried": 55,
+    "errors": 0,
+    "tokens": 1090721,
+    "started": "2026-12-01T08:47:45+11:00",
+    "ended": "2026-12-01T09:10:33+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12303",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12303",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12303",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12303",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12303_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2227,
+    "attested": 1185,
+    "possible_misread": 80,
+    "new_or_rare": 962,
+    "stoplist_removals": 1012,
+    "flagged_halves": 13,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 255,
+    "needs_review": 44,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 611,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 2227,
+    "surname_items_placed": 2227,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 22.8,
+    "decision_min": 9.4,
+    "ocr_halves_per_h": 1579
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 3630
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12303",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12303_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12312/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T13:11:09",
+    "images_in_book": 305,
+    "images_expected": 305,
+    "images_on_disk": 305,
+    "failed": 0,
+    "bytes": 613724130,
+    "started_at": "2026-11-30T15:38:14",
+    "finished_at": "2026-11-30T15:48:36"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 608,
+    "halves_done": 608,
+    "halves_missing": 305,
+    "flagged_after_retry": 5,
+    "retried": 15,
+    "errors": 0,
+    "tokens": 1063676,
+    "started": "2026-12-01T10:50:11+11:00",
+    "ended": "2026-12-01T11:12:55+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12312",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12312",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12312",
+    "ocr_files": 608,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12312",
+    "xlsx_files": 608,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12312_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2805,
+    "attested": 1413,
+    "possible_misread": 114,
+    "new_or_rare": 1278,
+    "stoplist_removals": 700,
+    "flagged_halves": 5,
+    "halves_expected": 0,
+    "xlsx_present": 608,
+    "missing_at_source": 305
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 303,
+    "single_pages": 2,
+    "aligned": 299,
+    "needs_review": 4,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 3324,
+    "images": 305,
+    "missing_labels": "",
+    "surname_items": 2805,
+    "surname_items_placed": 2805,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 22.7,
+    "decision_min": 12.7,
+    "ocr_halves_per_h": 1605
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 608,
+    "halves_written": 608,
+    "errors": 0,
+    "review_rows": 2392
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12312",
+    "xlsx_files": 608,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12312_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12304/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T08:46:00",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 530945224,
+    "started_at": "2026-11-30T15:48:37",
+    "finished_at": "2026-11-30T15:58:57"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 5,
+    "retried": 16,
+    "errors": 0,
+    "tokens": 843741,
+    "started": "2026-12-01T09:07:54+11:00",
+    "ended": "2026-12-01T09:30:09+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12304",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12304",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12304",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12304",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12304_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 1485,
+    "attested": 810,
+    "possible_misread": 65,
+    "new_or_rare": 610,
+    "stoplist_removals": 573,
+    "flagged_halves": 5,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 271,
+    "needs_review": 28,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 579,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 1485,
+    "surname_items_placed": 1485,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 22.3,
+    "decision_min": 8.2,
+    "ocr_halves_per_h": 1617
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 2436
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12304",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12304_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/6029-TB-16/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T05:34:33",
+    "images_in_book": 294,
+    "images_expected": 294,
+    "images_on_disk": 294,
+    "failed": 0,
+    "bytes": 573219490,
+    "started_at": "2026-11-30T15:58:57",
+    "finished_at": "2026-11-30T16:08:38"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 586,
+    "halves_done": 586,
+    "halves_missing": 294,
+    "flagged_after_retry": 9,
+    "retried": 269,
+    "errors": 0,
+    "tokens": 1450546,
+    "started": "2026-12-01T07:12:08+11:00",
+    "ended": "2026-12-01T07:36:32+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/6029-TB-16",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/6029-TB-16",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/6029-TB-16",
+    "ocr_files": 586,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/6029-TB-16",
+    "xlsx_files": 586,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_6029-TB-16_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 3784,
+    "attested": 2358,
+    "possible_misread": 230,
+    "new_or_rare": 1196,
+    "stoplist_removals": 1420,
+    "flagged_halves": 9,
+    "halves_expected": 0,
+    "xlsx_present": 586,
+    "missing_at_source": 294
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 292,
+    "single_pages": 2,
+    "aligned": 265,
+    "needs_review": 27,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1426,
+    "images": 294,
+    "missing_labels": "",
+    "surname_items": 3784,
+    "surname_items_placed": 3784,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 24.4,
+    "decision_min": 13.9,
+    "ocr_halves_per_h": 1441
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 586,
+    "halves_written": 586,
+    "errors": 0,
+    "review_rows": 3201
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/6029-TB-16",
+    "xlsx_files": 586,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_6029-TB-16_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12313/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T13:27:33",
+    "images_in_book": 203,
+    "images_expected": 203,
+    "images_on_disk": 203,
+    "failed": 0,
+    "bytes": 466606031,
+    "started_at": "2026-11-30T16:08:38",
+    "finished_at": "2026-11-30T16:15:07"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 404,
+    "halves_done": 404,
+    "halves_missing": 203,
+    "flagged_after_retry": 1,
+    "retried": 8,
+    "errors": 0,
+    "tokens": 729237,
+    "started": "2026-12-01T11:10:46+11:00",
+    "ended": "2026-12-01T11:27:24+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12313",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12313",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12313",
+    "ocr_files": 404,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12313",
+    "xlsx_files": 404,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12313_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 1856,
+    "attested": 1086,
+    "possible_misread": 68,
+    "new_or_rare": 702,
+    "stoplist_removals": 624,
+    "flagged_halves": 1,
+    "halves_expected": 0,
+    "xlsx_present": 404,
+    "missing_at_source": 203
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 201,
+    "single_pages": 2,
+    "aligned": 200,
+    "needs_review": 1,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 2306,
+    "images": 203,
+    "missing_labels": "",
+    "surname_items": 1856,
+    "surname_items_placed": 1856,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 16.6,
+    "decision_min": 9.2,
+    "ocr_halves_per_h": 1457
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 404,
+    "halves_written": 404,
+    "errors": 0,
+    "review_rows": 1531
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12313",
+    "xlsx_files": 404,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12313_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12305/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T09:23:33",
+    "images_in_book": 201,
+    "images_expected": 201,
+    "images_on_disk": 201,
+    "failed": 0,
+    "bytes": 369753877,
+    "started_at": "2026-11-30T16:15:07",
+    "finished_at": "2026-11-30T16:20:46"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 400,
+    "halves_done": 400,
+    "halves_missing": 201,
+    "flagged_after_retry": 3,
+    "retried": 10,
+    "errors": 0,
+    "tokens": 536017,
+    "started": "2026-12-01T09:25:33+11:00",
+    "ended": "2026-12-01T09:39:54+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12305",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12305",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12305",
+    "ocr_files": 400,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12305",
+    "xlsx_files": 400,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12305_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 1076,
+    "attested": 667,
+    "possible_misread": 43,
+    "new_or_rare": 366,
+    "stoplist_removals": 649,
+    "flagged_halves": 3,
+    "halves_expected": 0,
+    "xlsx_present": 400,
+    "missing_at_source": 201
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 199,
+    "single_pages": 2,
+    "aligned": 170,
+    "needs_review": 29,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 412,
+    "images": 201,
+    "missing_labels": "",
+    "surname_items": 1076,
+    "surname_items_placed": 1076,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 14.3,
+    "decision_min": 6.0,
+    "ocr_halves_per_h": 1673
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 400,
+    "halves_written": 400,
+    "errors": 0,
+    "review_rows": 1360
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12305",
+    "xlsx_files": 400,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12305_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/6029-TB-17/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T06:05:51",
+    "images_in_book": 188,
+    "images_expected": 188,
+    "images_on_disk": 188,
+    "failed": 0,
+    "bytes": 322927901,
+    "started_at": "2026-11-30T16:20:46",
+    "finished_at": "2026-11-30T16:26:27"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 374,
+    "halves_done": 374,
+    "halves_missing": 188,
+    "flagged_after_retry": 6,
+    "retried": 184,
+    "errors": 0,
+    "tokens": 980761,
+    "started": "2026-12-01T07:34:14+11:00",
+    "ended": "2026-12-01T07:52:01+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/6029-TB-17",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/6029-TB-17",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/6029-TB-17",
+    "ocr_files": 374,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/6029-TB-17",
+    "xlsx_files": 374,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_6029-TB-17_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2232,
+    "attested": 1509,
+    "possible_misread": 82,
+    "new_or_rare": 641,
+    "stoplist_removals": 925,
+    "flagged_halves": 6,
+    "halves_expected": 0,
+    "xlsx_present": 374,
+    "missing_at_source": 188
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 186,
+    "single_pages": 2,
+    "aligned": 177,
+    "needs_review": 9,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 914,
+    "images": 188,
+    "missing_labels": "",
+    "surname_items": 2232,
+    "surname_items_placed": 2232,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 17.8,
+    "decision_min": 9.2,
+    "ocr_halves_per_h": 1262
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 374,
+    "halves_written": 374,
+    "errors": 0,
+    "review_rows": 1923
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/6029-TB-17",
+    "xlsx_files": 374,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_6029-TB-17_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12306/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T09:57:30",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 564049788,
+    "started_at": "2026-11-30T16:26:27",
+    "finished_at": "2026-11-30T16:35:28"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 5,
+    "retried": 20,
+    "errors": 0,
+    "tokens": 898762,
+    "started": "2026-12-01T09:37:12+11:00",
+    "ended": "2026-12-01T09:58:53+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12306",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12306",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12306",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12306",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12306_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 2047,
+    "attested": 1030,
+    "possible_misread": 77,
+    "new_or_rare": 940,
+    "stoplist_removals": 1338,
+    "flagged_halves": 5,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 209,
+    "needs_review": 90,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 752,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 2047,
+    "surname_items_placed": 2047,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 21.7,
+    "decision_min": 10.3,
+    "ocr_halves_per_h": 1661
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 2506
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12306",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12306_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12497/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T13:27:33",
+    "images_in_book": 203,
+    "images_expected": 203,
+    "images_on_disk": 203,
+    "failed": 0,
+    "bytes": 353043619,
+    "started_at": "2026-11-30T16:35:28",
+    "finished_at": "2026-11-30T16:41:30"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 404,
+    "halves_done": 404,
+    "halves_missing": 203,
+    "flagged_after_retry": 1,
+    "retried": 6,
+    "errors": 0,
+    "tokens": 472754,
+    "started": "2026-12-01T11:24:16+11:00",
+    "ended": "2026-12-01T11:36:02+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12497",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12497",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12497",
+    "ocr_files": 404,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12497",
+    "xlsx_files": 404,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12497_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 149,
+    "attested": 140,
+    "possible_misread": 9,
+    "new_or_rare": 0,
+    "stoplist_removals": 437,
+    "flagged_halves": 1,
+    "halves_expected": 0,
+    "xlsx_present": 404,
+    "missing_at_source": 203
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 201,
+    "single_pages": 2,
+    "aligned": 200,
+    "needs_review": 1,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1945,
+    "images": 203,
+    "missing_labels": "",
+    "surname_items": 149,
+    "surname_items_placed": 149,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 11.8,
+    "decision_min": 4.7,
+    "ocr_halves_per_h": 2061
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 404,
+    "halves_written": 404,
+    "errors": 0,
+    "review_rows": 602
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12497",
+    "xlsx_files": 404,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12497_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12315/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T13:42:59",
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
+    "failed": 0,
+    "bytes": 569784011,
+    "started_at": "2026-11-30T16:41:30",
+    "finished_at": "2026-11-30T16:50:36"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 600,
+    "halves_done": 600,
+    "halves_missing": 301,
+    "flagged_after_retry": 1,
+    "retried": 4,
+    "errors": 0,
+    "tokens": 633310,
+    "started": "2026-12-01T11:35:25+11:00",
+    "ended": "2026-12-01T11:52:48+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12315",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12315",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12315",
+    "ocr_files": 600,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12315",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12315_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 515,
+    "attested": 410,
+    "possible_misread": 20,
+    "new_or_rare": 85,
+    "stoplist_removals": 944,
+    "flagged_halves": 1,
+    "halves_expected": 0,
+    "xlsx_present": 600,
+    "missing_at_source": 301
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 299,
+    "single_pages": 2,
+    "aligned": 299,
+    "needs_review": 0,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 2344,
+    "images": 301,
+    "missing_labels": "",
+    "surname_items": 515,
+    "surname_items_placed": 515,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 17.4,
+    "decision_min": 6.4,
+    "ocr_halves_per_h": 2072
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 600,
+    "halves_written": 600,
+    "errors": 0,
+    "review_rows": 1006
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12315",
+    "xlsx_files": 600,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12315_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12307/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T10:37:02",
+    "images_in_book": 258,
+    "images_expected": 258,
+    "images_on_disk": 258,
+    "failed": 0,
+    "bytes": 444181341,
+    "started_at": "2026-11-30T16:50:36",
+    "finished_at": "2026-11-30T16:57:52"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 514,
+    "halves_done": 514,
+    "halves_missing": 258,
+    "flagged_after_retry": 8,
+    "retried": 30,
+    "errors": 0,
+    "tokens": 837370,
+    "started": "2026-12-01T09:56:20+11:00",
+    "ended": "2026-12-01T10:16:49+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12307",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12307",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12307",
+    "ocr_files": 514,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12307",
+    "xlsx_files": 514,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12307_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 780,
+    "attested": 645,
+    "possible_misread": 25,
+    "new_or_rare": 110,
+    "stoplist_removals": 508,
+    "flagged_halves": 8,
+    "halves_expected": 0,
+    "xlsx_present": 514,
+    "missing_at_source": 258
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 256,
+    "single_pages": 2,
+    "aligned": 175,
+    "needs_review": 81,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 510,
+    "images": 258,
+    "missing_labels": "",
+    "surname_items": 780,
+    "surname_items_placed": 780,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 20.5,
+    "decision_min": 6.4,
+    "ocr_halves_per_h": 1505
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 514,
+    "halves_written": 514,
+    "errors": 0,
+    "review_rows": 1019
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12307",
+    "xlsx_files": 514,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12307_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12314/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T14:18:07",
+    "images_in_book": 141,
+    "images_expected": 141,
+    "images_on_disk": 141,
+    "failed": 0,
+    "bytes": 225888886,
+    "started_at": "2026-11-30T16:57:52",
+    "finished_at": "2026-11-30T17:02:03"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 280,
+    "halves_done": 280,
+    "halves_missing": 141,
+    "flagged_after_retry": 2,
+    "retried": 5,
+    "errors": 0,
+    "tokens": 305510,
+    "started": "2026-12-01T11:49:59+11:00",
+    "ended": "2026-12-01T11:57:47+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12314",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12314",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12314",
+    "ocr_files": 280,
+    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12314",
+    "xlsx_files": 280,
+    "decision_csv": [
+     "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/books/bruck-an-der-mur_12314_surnames.csv"
+    ]
+   },
+   "surnames": {
+    "report": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/qa_report.json",
+    "occurrences": 199,
+    "attested": 138,
+    "possible_misread": 16,
+    "new_or_rare": 45,
+    "stoplist_removals": 376,
+    "flagged_halves": 2,
+    "halves_expected": 0,
+    "xlsx_present": 280,
+    "missing_at_source": 141
+   },
+   "spread_qa": {
+    "file": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx_spreads/QA_book_summary.csv",
+    "spreads": 139,
+    "single_pages": 2,
+    "aligned": 138,
+    "needs_review": 1,
+    "missing": 0,
+    "verify_failed": 0,
+    "entries": 1081,
+    "images": 141,
+    "missing_labels": "",
+    "surname_items": 199,
+    "surname_items_placed": 199,
+    "source": "mac"
+   },
+   "runtime": {
+    "ocr_min": 7.8,
+    "decision_min": 2.8,
+    "ocr_halves_per_h": 2154
+   },
+   "qa": {
+    "state": "done",
+    "halves_decided": 280,
+    "halves_written": 280,
+    "errors": 0,
+    "review_rows": 392
+   },
+   "written_on_mac": false,
+   "decision_state": "done",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": true,
+    "qa": true
+   },
+   "level": "qa",
+   "purged": true,
+   "running": null,
+   "complete": true,
+   "mac": {
+    "xlsx": "Google Drive Excel outputs for Paul/Bruck an der Mur/xlsx/12314",
+    "xlsx_files": 280,
+    "decision_csv": [
+     "Google Drive Excel outputs for Paul/Bruck an der Mur/surnames_v2/books/bruck-an-der-mur_12314_surnames.csv"
+    ]
+   },
+   "validation": "purged after OCR",
+   "stage": "complete"
+  },
+  "/de/oesterreich/graz-seckau/tragoess/16728/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T14:18:08",
+    "images_in_book": 259,
+    "images_expected": 259,
+    "images_on_disk": 259,
+    "failed": 0,
+    "bytes": 473074105,
+    "started_at": "2026-11-30T17:02:03",
+    "finished_at": "2026-11-30T17:09:53"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 516,
+    "halves_done": 516,
+    "halves_missing": 0,
+    "flagged_after_retry": 19,
+    "retried": 63,
+    "errors": 0,
+    "tokens": 885555,
+    "started": "2026-12-02T00:51:02+11:00",
+    "ended": "2026-12-02T01:09:24+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16728",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16728",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16728",
+    "ocr_files": 516,
+    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16728",
     "xlsx_files": null,
     "decision_csv": []
    },
    "surnames": null,
    "spread_qa": null,
    "runtime": {
-    "ocr_min": 26.9,
+    "ocr_min": 18.4,
     "decision_min": null,
-    "ocr_halves_per_h": 1337
+    "ocr_halves_per_h": 1685
    },
    "qa": {
     "state": "pending",
@@ -2394,46 +4659,391 @@
    "validation": "purged after OCR",
    "stage": "decision"
   },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12311/": {
+  "/de/oesterreich/graz-seckau/tragoess/16725/": {
    "is_index": false,
    "download": {
     "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T12:01:37",
-    "images_in_book": 303,
-    "images_expected": 303,
-    "images_on_disk": 303,
+    "purged_at": "2026-12-01T14:18:07",
+    "images_in_book": 284,
+    "images_expected": 284,
+    "images_on_disk": 284,
     "failed": 0,
-    "bytes": 689005083,
-    "started_at": "2026-11-30T14:40:41",
-    "finished_at": "2026-11-30T14:50:35"
+    "bytes": 543998587,
+    "started_at": "2026-11-30T17:09:54",
+    "finished_at": "2026-11-30T17:18:35"
    },
    "ocr": {
     "state": "done",
-    "halves_total": 604,
-    "halves_done": 604,
+    "halves_total": 566,
+    "halves_done": 566,
     "halves_missing": 0,
-    "flagged_after_retry": 4,
-    "retried": 17,
+    "flagged_after_retry": 22,
+    "retried": 243,
     "errors": 0,
-    "tokens": 941861,
-    "started": "2026-12-01T10:32:19+11:00",
-    "ended": "2026-12-01T10:52:38+11:00"
+    "tokens": 1378640,
+    "started": "2026-12-02T00:24:29+11:00",
+    "ended": "2026-12-02T00:48:31+11:00"
    },
    "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12311",
+    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16725",
     "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12311",
+    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16725",
     "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12311",
-    "ocr_files": 604,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12311",
+    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16725",
+    "ocr_files": 566,
+    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16725",
     "xlsx_files": null,
     "decision_csv": []
    },
    "surnames": null,
    "spread_qa": null,
    "runtime": {
-    "ocr_min": 20.3,
+    "ocr_min": 24.0,
+    "decision_min": null,
+    "ocr_halves_per_h": 1413
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
+   "written_on_mac": false,
+   "decision_state": "pending",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": false,
+    "qa": false
+   },
+   "level": "ocr",
+   "purged": true,
+   "running": null,
+   "complete": false,
+   "mac": null,
+   "validation": "purged after OCR",
+   "stage": "decision"
+  },
+  "/de/oesterreich/graz-seckau/tragoess/16727/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T14:18:08",
+    "images_in_book": 105,
+    "images_expected": 105,
+    "images_on_disk": 105,
+    "failed": 0,
+    "bytes": 206337067,
+    "started_at": "2026-11-30T17:18:36",
+    "finished_at": "2026-11-30T17:21:32"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 208,
+    "halves_done": 208,
+    "halves_missing": 0,
+    "flagged_after_retry": 4,
+    "retried": 17,
+    "errors": 0,
+    "tokens": 376197,
+    "started": "2026-12-02T01:05:57+11:00",
+    "ended": "2026-12-02T01:13:44+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16727",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16727",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16727",
+    "ocr_files": 208,
+    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16727",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
+   "surnames": null,
+   "spread_qa": null,
+   "runtime": {
+    "ocr_min": 7.8,
+    "decision_min": null,
+    "ocr_halves_per_h": 1603
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
+   "written_on_mac": false,
+   "decision_state": "pending",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": false,
+    "qa": false
+   },
+   "level": "ocr",
+   "purged": true,
+   "running": null,
+   "complete": false,
+   "mac": null,
+   "validation": "purged after OCR",
+   "stage": "decision"
+  },
+  "/de/oesterreich/graz-seckau/tragoess/6527-TB-10/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T14:18:07",
+    "images_in_book": 63,
+    "images_expected": 63,
+    "images_on_disk": 63,
+    "failed": 0,
+    "bytes": 111973528,
+    "started_at": "2026-11-30T17:21:33",
+    "finished_at": "2026-11-30T17:23:38"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 124,
+    "halves_done": 124,
+    "halves_missing": 0,
+    "flagged_after_retry": 10,
+    "retried": 51,
+    "errors": 0,
+    "tokens": 355196,
+    "started": "2026-12-02T00:45:33+11:00",
+    "ended": "2026-12-02T00:54:58+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/6527-TB-10",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/6527-TB-10",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/6527-TB-10",
+    "ocr_files": 124,
+    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/6527-TB-10",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
+   "surnames": null,
+   "spread_qa": null,
+   "runtime": {
+    "ocr_min": 9.4,
+    "decision_min": null,
+    "ocr_halves_per_h": 790
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
+   "written_on_mac": false,
+   "decision_state": "pending",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": false,
+    "qa": false
+   },
+   "level": "ocr",
+   "purged": true,
+   "running": null,
+   "complete": false,
+   "mac": null,
+   "validation": "purged after OCR",
+   "stage": "decision"
+  },
+  "/de/oesterreich/graz-seckau/uebelbach/16003/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T16:14:13",
+    "images_in_book": 308,
+    "images_expected": 308,
+    "images_on_disk": 308,
+    "failed": 0,
+    "bytes": 599808106,
+    "started_at": "2026-11-30T17:23:38",
+    "finished_at": "2026-11-30T17:32:38"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 614,
+    "halves_done": 614,
+    "halves_missing": 0,
+    "flagged_after_retry": 57,
+    "retried": 140,
+    "errors": 0,
+    "tokens": 1368322,
+    "started": "2026-12-02T02:09:29+11:00",
+    "ended": "2026-12-02T02:33:46+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/16003",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/16003",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/16003",
+    "ocr_files": 614,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/16003",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
+   "surnames": null,
+   "spread_qa": null,
+   "runtime": {
+    "ocr_min": 24.3,
+    "decision_min": null,
+    "ocr_halves_per_h": 1518
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
+   "written_on_mac": false,
+   "decision_state": "pending",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": false,
+    "qa": false
+   },
+   "level": "ocr",
+   "purged": true,
+   "running": null,
+   "complete": false,
+   "mac": null,
+   "validation": "purged after OCR",
+   "stage": "decision"
+  },
+  "/de/oesterreich/graz-seckau/uebelbach/15920/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T14:48:09",
+    "images_in_book": 304,
+    "images_expected": 304,
+    "images_on_disk": 304,
+    "failed": 0,
+    "bytes": 608226226,
+    "started_at": "2026-11-30T17:32:38",
+    "finished_at": "2026-11-30T17:42:22"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 606,
+    "halves_done": 606,
+    "halves_missing": 0,
+    "flagged_after_retry": 83,
+    "retried": 278,
+    "errors": 0,
+    "tokens": 2004281,
+    "started": "2026-12-02T01:14:47+11:00",
+    "ended": "2026-12-02T01:45:38+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/15920",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/15920",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/15920",
+    "ocr_files": 606,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/15920",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
+   "surnames": null,
+   "spread_qa": null,
+   "runtime": {
+    "ocr_min": 30.8,
+    "decision_min": null,
+    "ocr_halves_per_h": 1179
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
+   "written_on_mac": false,
+   "decision_state": "pending",
+   "ladder": {
+    "discovered": true,
+    "inventoried": true,
+    "downloaded": true,
+    "validated": true,
+    "ocr": true,
+    "decision": false,
+    "qa": false
+   },
+   "level": "ocr",
+   "purged": true,
+   "running": null,
+   "complete": false,
+   "mac": null,
+   "validation": "purged after OCR",
+   "stage": "decision"
+  },
+  "/de/oesterreich/graz-seckau/uebelbach/8568/": {
+   "is_index": false,
+   "download": {
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T16:14:13",
+    "images_in_book": 200,
+    "images_expected": 200,
+    "images_on_disk": 200,
+    "failed": 0,
+    "bytes": 305780001,
+    "started_at": "2026-11-30T17:42:22",
+    "finished_at": "2026-11-30T17:48:13"
+   },
+   "ocr": {
+    "state": "done",
+    "halves_total": 398,
+    "halves_done": 398,
+    "halves_missing": 0,
+    "flagged_after_retry": 6,
+    "retried": 25,
+    "errors": 0,
+    "tokens": 603923,
+    "started": "2026-12-02T02:44:32+11:00",
+    "ended": "2026-12-02T02:57:55+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/8568",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/8568",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/8568",
+    "ocr_files": 398,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/8568",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
+   "surnames": null,
+   "spread_qa": null,
+   "runtime": {
+    "ocr_min": 13.4,
     "decision_min": null,
     "ocr_halves_per_h": 1784
    },
@@ -2463,1493 +5073,11 @@
    "validation": "purged after OCR",
    "stage": "decision"
   },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12292/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T03:31:42",
-    "images_in_book": 302,
-    "images_expected": 302,
-    "images_on_disk": 302,
-    "failed": 0,
-    "bytes": 592604243,
-    "started_at": "2026-11-30T14:50:35",
-    "finished_at": "2026-11-30T15:00:25"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 602,
-    "halves_done": 602,
-    "halves_missing": 0,
-    "flagged_after_retry": 19,
-    "retried": 277,
-    "errors": 0,
-    "tokens": 1516939,
-    "started": "2026-12-01T05:58:13+11:00",
-    "ended": "2026-12-01T06:26:11+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12292",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12292",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12292",
-    "ocr_files": 602,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12292",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 28.0,
-    "decision_min": null,
-    "ocr_halves_per_h": 1291
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12302/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T07:26:10",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 558138966,
-    "started_at": "2026-11-30T15:03:52",
-    "finished_at": "2026-11-30T15:09:54"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 10,
-    "retried": 65,
-    "errors": 0,
-    "tokens": 1120808,
-    "started": "2026-12-01T08:27:09+11:00",
-    "ended": "2026-12-01T08:50:51+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12302",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12302",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12302",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12302",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 23.7,
-    "decision_min": null,
-    "ocr_halves_per_h": 1519
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12293/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T04:15:48",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 641973614,
-    "started_at": "2026-11-30T15:09:55",
-    "finished_at": "2026-11-30T15:19:46"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 11,
-    "retried": 315,
-    "errors": 0,
-    "tokens": 1587682,
-    "started": "2026-12-01T06:23:08+11:00",
-    "ended": "2026-12-01T06:49:08+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12293",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12293",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12293",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12293",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 26.0,
-    "decision_min": null,
-    "ocr_halves_per_h": 1385
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12294/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T04:55:20",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 572573483,
-    "started_at": "2026-11-30T15:19:46",
-    "finished_at": "2026-11-30T15:29:03"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 16,
-    "retried": 320,
-    "errors": 0,
-    "tokens": 1599665,
-    "started": "2026-12-01T06:47:18+11:00",
-    "ended": "2026-12-01T07:14:24+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12294",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12294",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12294",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12294",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 27.1,
-    "decision_min": null,
-    "ocr_halves_per_h": 1329
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12303/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T08:07:04",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 538533207,
-    "started_at": "2026-11-30T15:29:03",
-    "finished_at": "2026-11-30T15:38:13"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 13,
-    "retried": 55,
-    "errors": 0,
-    "tokens": 1090721,
-    "started": "2026-12-01T08:47:45+11:00",
-    "ended": "2026-12-01T09:10:33+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12303",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12303",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12303",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12303",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 22.8,
-    "decision_min": null,
-    "ocr_halves_per_h": 1579
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12312/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T13:11:09",
-    "images_in_book": 305,
-    "images_expected": 305,
-    "images_on_disk": 305,
-    "failed": 0,
-    "bytes": 613724130,
-    "started_at": "2026-11-30T15:38:14",
-    "finished_at": "2026-11-30T15:48:36"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 608,
-    "halves_done": 608,
-    "halves_missing": 0,
-    "flagged_after_retry": 5,
-    "retried": 15,
-    "errors": 0,
-    "tokens": 1063676,
-    "started": "2026-12-01T10:50:11+11:00",
-    "ended": "2026-12-01T11:12:55+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12312",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12312",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12312",
-    "ocr_files": 608,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12312",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 22.7,
-    "decision_min": null,
-    "ocr_halves_per_h": 1605
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12304/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T08:46:00",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 530945224,
-    "started_at": "2026-11-30T15:48:37",
-    "finished_at": "2026-11-30T15:58:57"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 5,
-    "retried": 16,
-    "errors": 0,
-    "tokens": 843741,
-    "started": "2026-12-01T09:07:54+11:00",
-    "ended": "2026-12-01T09:30:09+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12304",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12304",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12304",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12304",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 22.3,
-    "decision_min": null,
-    "ocr_halves_per_h": 1617
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/6029-TB-16/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T05:34:33",
-    "images_in_book": 294,
-    "images_expected": 294,
-    "images_on_disk": 294,
-    "failed": 0,
-    "bytes": 573219490,
-    "started_at": "2026-11-30T15:58:57",
-    "finished_at": "2026-11-30T16:08:38"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 586,
-    "halves_done": 586,
-    "halves_missing": 0,
-    "flagged_after_retry": 9,
-    "retried": 269,
-    "errors": 0,
-    "tokens": 1450546,
-    "started": "2026-12-01T07:12:08+11:00",
-    "ended": "2026-12-01T07:36:32+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/6029-TB-16",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/6029-TB-16",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/6029-TB-16",
-    "ocr_files": 586,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/6029-TB-16",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 24.4,
-    "decision_min": null,
-    "ocr_halves_per_h": 1441
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12313/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T13:27:33",
-    "images_in_book": 203,
-    "images_expected": 203,
-    "images_on_disk": 203,
-    "failed": 0,
-    "bytes": 466606031,
-    "started_at": "2026-11-30T16:08:38",
-    "finished_at": "2026-11-30T16:15:07"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 404,
-    "halves_done": 404,
-    "halves_missing": 0,
-    "flagged_after_retry": 1,
-    "retried": 8,
-    "errors": 0,
-    "tokens": 729237,
-    "started": "2026-12-01T11:10:46+11:00",
-    "ended": "2026-12-01T11:27:24+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12313",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12313",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12313",
-    "ocr_files": 404,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12313",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 16.6,
-    "decision_min": null,
-    "ocr_halves_per_h": 1457
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12305/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T09:23:33",
-    "images_in_book": 201,
-    "images_expected": 201,
-    "images_on_disk": 201,
-    "failed": 0,
-    "bytes": 369753877,
-    "started_at": "2026-11-30T16:15:07",
-    "finished_at": "2026-11-30T16:20:46"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 400,
-    "halves_done": 400,
-    "halves_missing": 0,
-    "flagged_after_retry": 3,
-    "retried": 10,
-    "errors": 0,
-    "tokens": 536017,
-    "started": "2026-12-01T09:25:33+11:00",
-    "ended": "2026-12-01T09:39:54+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12305",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12305",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12305",
-    "ocr_files": 400,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12305",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 14.3,
-    "decision_min": null,
-    "ocr_halves_per_h": 1673
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/6029-TB-17/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T06:05:51",
-    "images_in_book": 188,
-    "images_expected": 188,
-    "images_on_disk": 188,
-    "failed": 0,
-    "bytes": 322927901,
-    "started_at": "2026-11-30T16:20:46",
-    "finished_at": "2026-11-30T16:26:27"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 374,
-    "halves_done": 374,
-    "halves_missing": 0,
-    "flagged_after_retry": 6,
-    "retried": 184,
-    "errors": 0,
-    "tokens": 980761,
-    "started": "2026-12-01T07:34:14+11:00",
-    "ended": "2026-12-01T07:52:01+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/6029-TB-17",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/6029-TB-17",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/6029-TB-17",
-    "ocr_files": 374,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/6029-TB-17",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 17.8,
-    "decision_min": null,
-    "ocr_halves_per_h": 1262
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12306/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T09:57:30",
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 564049788,
-    "started_at": "2026-11-30T16:26:27",
-    "finished_at": "2026-11-30T16:35:28"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 5,
-    "retried": 20,
-    "errors": 0,
-    "tokens": 898762,
-    "started": "2026-12-01T09:37:12+11:00",
-    "ended": "2026-12-01T09:58:53+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12306",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12306",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12306",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12306",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 21.7,
-    "decision_min": null,
-    "ocr_halves_per_h": 1661
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12497/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T13:27:33",
-    "images_in_book": 203,
-    "images_expected": 203,
-    "images_on_disk": 203,
-    "failed": 0,
-    "bytes": 353043619,
-    "started_at": "2026-11-30T16:35:28",
-    "finished_at": "2026-11-30T16:41:30"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 404,
-    "halves_done": 404,
-    "halves_missing": 0,
-    "flagged_after_retry": 1,
-    "retried": 6,
-    "errors": 0,
-    "tokens": 472754,
-    "started": "2026-12-01T11:24:16+11:00",
-    "ended": "2026-12-01T11:36:02+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12497",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12497",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12497",
-    "ocr_files": 404,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12497",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 11.8,
-    "decision_min": null,
-    "ocr_halves_per_h": 2061
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12315/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 301,
-    "images_expected": 301,
-    "images_on_disk": 301,
-    "failed": 0,
-    "bytes": 569784011,
-    "started_at": "2026-11-30T16:41:30",
-    "finished_at": "2026-11-30T16:50:36"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 600,
-    "halves_done": 600,
-    "halves_missing": 0,
-    "flagged_after_retry": 1,
-    "retried": 4,
-    "errors": 0,
-    "tokens": 633310,
-    "started": "2026-12-01T11:35:25+11:00",
-    "ended": "2026-12-01T11:52:48+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12315",
-    "raw_images": 301,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12315",
-    "halves_files": 601,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12315",
-    "ocr_files": 600,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12315",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 17.4,
-    "decision_min": null,
-    "ocr_halves_per_h": 2072
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": false,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12307/": {
-   "is_index": false,
-   "download": {
-    "state": "ocr_done_purged",
-    "purged_at": "2026-12-01T10:37:02",
-    "images_in_book": 258,
-    "images_expected": 258,
-    "images_on_disk": 258,
-    "failed": 0,
-    "bytes": 444181341,
-    "started_at": "2026-11-30T16:50:36",
-    "finished_at": "2026-11-30T16:57:52"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 514,
-    "halves_done": 514,
-    "halves_missing": 0,
-    "flagged_after_retry": 8,
-    "retried": 30,
-    "errors": 0,
-    "tokens": 837370,
-    "started": "2026-12-01T09:56:20+11:00",
-    "ended": "2026-12-01T10:16:49+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12307",
-    "raw_images": 0,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12307",
-    "halves_files": null,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12307",
-    "ocr_files": 514,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12307",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 20.5,
-    "decision_min": null,
-    "ocr_halves_per_h": 1505
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": true,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "purged after OCR",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/bruck-an-der-mur/12314/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 141,
-    "images_expected": 141,
-    "images_on_disk": 141,
-    "failed": 0,
-    "bytes": 225888886,
-    "started_at": "2026-11-30T16:57:52",
-    "finished_at": "2026-11-30T17:02:03"
-   },
-   "ocr": {
-    "state": "done",
-    "halves_total": 280,
-    "halves_done": 280,
-    "halves_missing": 0,
-    "flagged_after_retry": 2,
-    "retried": 5,
-    "errors": 0,
-    "tokens": 305510,
-    "started": "2026-12-01T11:49:59+11:00",
-    "ended": "2026-12-01T11:57:47+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/bruck-an-der-mur/12314",
-    "raw_images": 141,
-    "halves": "/mnt/matricula/graz-seckau/bruck-an-der-mur/halves/12314",
-    "halves_files": 281,
-    "ocr": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/ocr/12314",
-    "ocr_files": 280,
-    "xlsx": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/xlsx/12314",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 7.8,
-    "decision_min": null,
-    "ocr_halves_per_h": 2154
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": true,
-    "decision": false,
-    "qa": false
-   },
-   "level": "ocr",
-   "purged": false,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "decision"
-  },
-  "/de/oesterreich/graz-seckau/tragoess/16728/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 259,
-    "images_expected": 259,
-    "images_on_disk": 259,
-    "failed": 0,
-    "bytes": 473074105,
-    "started_at": "2026-11-30T17:02:03",
-    "finished_at": "2026-11-30T17:09:53"
-   },
-   "ocr": {
-    "state": "running",
-    "halves_total": 516,
-    "halves_done": 0,
-    "halves_missing": 0,
-    "flagged_after_retry": 0,
-    "retried": 0,
-    "errors": 0,
-    "tokens": 0,
-    "started": null,
-    "ended": null
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16728",
-    "raw_images": 259,
-    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16728",
-    "halves_files": 517,
-    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16728",
-    "ocr_files": null,
-    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16728",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": null,
-    "decision_min": null,
-    "ocr_halves_per_h": null
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": "ocr",
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/tragoess/16725/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 284,
-    "images_expected": 284,
-    "images_on_disk": 284,
-    "failed": 0,
-    "bytes": 543998587,
-    "started_at": "2026-11-30T17:09:54",
-    "finished_at": "2026-11-30T17:18:35"
-   },
-   "ocr": {
-    "state": "running",
-    "halves_total": 566,
-    "halves_done": 456,
-    "halves_missing": 0,
-    "flagged_after_retry": 13,
-    "retried": 192,
-    "errors": 0,
-    "tokens": 1058546,
-    "started": "2026-12-02T00:24:29+11:00",
-    "ended": "2026-12-02T00:42:14+11:00"
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16725",
-    "raw_images": 284,
-    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16725",
-    "halves_files": 567,
-    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16725",
-    "ocr_files": 456,
-    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16725",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": 17.8,
-    "decision_min": null,
-    "ocr_halves_per_h": 1541
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": "ocr",
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/tragoess/16727/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 105,
-    "images_expected": 105,
-    "images_on_disk": 105,
-    "failed": 0,
-    "bytes": 206337067,
-    "started_at": "2026-11-30T17:18:36",
-    "finished_at": "2026-11-30T17:21:32"
-   },
-   "ocr": {
-    "state": "running",
-    "halves_total": 208,
-    "halves_done": 0,
-    "halves_missing": 0,
-    "flagged_after_retry": 0,
-    "retried": 0,
-    "errors": 0,
-    "tokens": 0,
-    "started": null,
-    "ended": null
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/16727",
-    "raw_images": 105,
-    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/16727",
-    "halves_files": 209,
-    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/16727",
-    "ocr_files": null,
-    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/16727",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": null,
-    "decision_min": null,
-    "ocr_halves_per_h": null
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": "ocr",
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/tragoess/6527-TB-10/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 63,
-    "images_expected": 63,
-    "images_on_disk": 63,
-    "failed": 0,
-    "bytes": 111973528,
-    "started_at": "2026-11-30T17:21:33",
-    "finished_at": "2026-11-30T17:23:38"
-   },
-   "ocr": {
-    "state": "running",
-    "halves_total": 124,
-    "halves_done": 0,
-    "halves_missing": 0,
-    "flagged_after_retry": 0,
-    "retried": 0,
-    "errors": 0,
-    "tokens": 0,
-    "started": null,
-    "ended": null
-   },
-   "loc": {
-    "raw": "/mnt/matricula/graz-seckau/raw/tragoess/6527-TB-10",
-    "raw_images": 63,
-    "halves": "/mnt/matricula/graz-seckau/tragoess/halves/6527-TB-10",
-    "halves_files": 125,
-    "ocr": "/mnt/matricula/graz-seckau/tragoess/work/ocr/6527-TB-10",
-    "ocr_files": null,
-    "xlsx": "/mnt/matricula/graz-seckau/tragoess/out/xlsx/6527-TB-10",
-    "xlsx_files": null,
-    "decision_csv": []
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "runtime": {
-    "ocr_min": null,
-    "decision_min": null,
-    "ocr_halves_per_h": null
-   },
-   "qa": {
-    "state": "pending",
-    "halves_decided": 0,
-    "halves_written": 0,
-    "errors": 0,
-    "review_rows": 0
-   },
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": "ocr",
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/uebelbach/16003/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 308,
-    "images_expected": 308,
-    "images_on_disk": 308,
-    "failed": 0,
-    "bytes": 599808106,
-    "started_at": "2026-11-30T17:23:38",
-    "finished_at": "2026-11-30T17:32:38"
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/uebelbach/15920/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 304,
-    "images_expected": 304,
-    "images_on_disk": 304,
-    "failed": 0,
-    "bytes": 608226226,
-    "started_at": "2026-11-30T17:32:38",
-    "finished_at": "2026-11-30T17:42:22"
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
-  "/de/oesterreich/graz-seckau/uebelbach/8568/": {
-   "is_index": false,
-   "download": {
-    "state": "done",
-    "purged_at": null,
-    "images_in_book": 200,
-    "images_expected": 200,
-    "images_on_disk": 200,
-    "failed": 0,
-    "bytes": 305780001,
-    "started_at": "2026-11-30T17:42:22",
-    "finished_at": "2026-11-30T17:48:13"
-   },
-   "surnames": null,
-   "spread_qa": null,
-   "written_on_mac": false,
-   "decision_state": "pending",
-   "ladder": {
-    "discovered": true,
-    "inventoried": true,
-    "downloaded": true,
-    "validated": true,
-    "ocr": false,
-    "decision": false,
-    "qa": false
-   },
-   "level": "validated",
-   "purged": false,
-   "running": null,
-   "complete": false,
-   "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
-  },
   "/de/oesterreich/graz-seckau/uebelbach/16466/": {
    "is_index": false,
    "download": {
-    "state": "done",
-    "purged_at": null,
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T15:18:11",
     "images_in_book": 297,
     "images_expected": 297,
     "images_on_disk": 297,
@@ -3958,8 +5086,43 @@
     "started_at": "2026-11-30T17:48:14",
     "finished_at": "2026-11-30T17:57:52"
    },
+   "ocr": {
+    "state": "done",
+    "halves_total": 592,
+    "halves_done": 592,
+    "halves_missing": 0,
+    "flagged_after_retry": 20,
+    "retried": 132,
+    "errors": 0,
+    "tokens": 1455352,
+    "started": "2026-12-02T01:43:27+11:00",
+    "ended": "2026-12-02T02:10:13+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/16466",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/16466",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/16466",
+    "ocr_files": 592,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/16466",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": 26.8,
+    "decision_min": null,
+    "ocr_halves_per_h": 1327
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -3967,23 +5130,23 @@
     "inventoried": true,
     "downloaded": true,
     "validated": true,
-    "ocr": false,
+    "ocr": true,
     "decision": false,
     "qa": false
    },
-   "level": "validated",
-   "purged": false,
+   "level": "ocr",
+   "purged": true,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
+   "validation": "purged after OCR",
+   "stage": "decision"
   },
   "/de/oesterreich/graz-seckau/uebelbach/16004/": {
    "is_index": false,
    "download": {
-    "state": "done",
-    "purged_at": null,
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T16:14:14",
     "images_in_book": 110,
     "images_expected": 110,
     "images_on_disk": 110,
@@ -3992,8 +5155,43 @@
     "started_at": "2026-11-30T17:57:52",
     "finished_at": "2026-11-30T18:01:43"
    },
+   "ocr": {
+    "state": "done",
+    "halves_total": 218,
+    "halves_done": 218,
+    "halves_missing": 0,
+    "flagged_after_retry": 8,
+    "retried": 20,
+    "errors": 0,
+    "tokens": 473837,
+    "started": "2026-12-02T02:57:09+11:00",
+    "ended": "2026-12-02T03:05:32+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/16004",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/16004",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/16004",
+    "ocr_files": 218,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/16004",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": 8.4,
+    "decision_min": null,
+    "ocr_halves_per_h": 1561
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4001,23 +5199,23 @@
     "inventoried": true,
     "downloaded": true,
     "validated": true,
-    "ocr": false,
+    "ocr": true,
     "decision": false,
     "qa": false
    },
-   "level": "validated",
-   "purged": false,
+   "level": "ocr",
+   "purged": true,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
+   "validation": "purged after OCR",
+   "stage": "decision"
   },
   "/de/oesterreich/graz-seckau/uebelbach/16467/": {
    "is_index": false,
    "download": {
-    "state": "done",
-    "purged_at": null,
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T16:14:13",
     "images_in_book": 179,
     "images_expected": 179,
     "images_on_disk": 179,
@@ -4026,8 +5224,43 @@
     "started_at": "2026-11-30T18:01:44",
     "finished_at": "2026-11-30T18:07:27"
    },
+   "ocr": {
+    "state": "done",
+    "halves_total": 356,
+    "halves_done": 356,
+    "halves_missing": 0,
+    "flagged_after_retry": 15,
+    "retried": 49,
+    "errors": 0,
+    "tokens": 689156,
+    "started": "2026-12-02T02:31:50+11:00",
+    "ended": "2026-12-02T02:48:23+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/16467",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/16467",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/16467",
+    "ocr_files": 356,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/16467",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": 16.6,
+    "decision_min": null,
+    "ocr_halves_per_h": 1290
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4035,23 +5268,23 @@
     "inventoried": true,
     "downloaded": true,
     "validated": true,
-    "ocr": false,
+    "ocr": true,
     "decision": false,
     "qa": false
    },
-   "level": "validated",
-   "purged": false,
+   "level": "ocr",
+   "purged": true,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
+   "validation": "purged after OCR",
+   "stage": "decision"
   },
   "/de/oesterreich/graz-seckau/uebelbach/6540-TB-10/": {
    "is_index": false,
    "download": {
-    "state": "done",
-    "purged_at": null,
+    "state": "ocr_done_purged",
+    "purged_at": "2026-12-01T16:14:12",
     "images_in_book": 33,
     "images_expected": 33,
     "images_on_disk": 33,
@@ -4060,8 +5293,43 @@
     "started_at": "2026-11-30T18:07:27",
     "finished_at": "2026-11-30T18:08:39"
    },
+   "ocr": {
+    "state": "done",
+    "halves_total": 64,
+    "halves_done": 64,
+    "halves_missing": 0,
+    "flagged_after_retry": 3,
+    "retried": 20,
+    "errors": 0,
+    "tokens": 162379,
+    "started": "2026-12-02T02:06:50+11:00",
+    "ended": "2026-12-02T02:12:13+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/uebelbach/6540-TB-10",
+    "raw_images": 0,
+    "halves": "/mnt/matricula/graz-seckau/uebelbach/halves/6540-TB-10",
+    "halves_files": null,
+    "ocr": "/mnt/matricula/graz-seckau/uebelbach/work/ocr/6540-TB-10",
+    "ocr_files": 64,
+    "xlsx": "/mnt/matricula/graz-seckau/uebelbach/out/xlsx/6540-TB-10",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": 5.4,
+    "decision_min": null,
+    "ocr_halves_per_h": 715
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4069,17 +5337,17 @@
     "inventoried": true,
     "downloaded": true,
     "validated": true,
-    "ocr": false,
+    "ocr": true,
     "decision": false,
     "qa": false
    },
-   "level": "validated",
-   "purged": false,
+   "level": "ocr",
+   "purged": true,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "ok",
-   "stage": "ocr"
+   "validation": "purged after OCR",
+   "stage": "decision"
   },
   "/de/oesterreich/graz-seckau/semriach/16179/": {
    "is_index": false,
@@ -4094,8 +5362,43 @@
     "started_at": "2026-11-30T18:08:39",
     "finished_at": "2026-11-30T18:18:12"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 580,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16179",
+    "raw_images": 291,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16179",
+    "halves_files": 581,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16179",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16179",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4128,8 +5431,43 @@
     "started_at": "2026-11-30T18:18:15",
     "finished_at": "2026-11-30T18:23:45"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 388,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/8602",
+    "raw_images": 195,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/8602",
+    "halves_files": 389,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/8602",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/8602",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4162,8 +5500,43 @@
     "started_at": "2026-11-30T18:23:45",
     "finished_at": "2026-11-30T18:33:23"
    },
+   "ocr": {
+    "state": "running",
+    "halves_total": 600,
+    "halves_done": 206,
+    "halves_missing": 0,
+    "flagged_after_retry": 1,
+    "retried": 101,
+    "errors": 0,
+    "tokens": 463350,
+    "started": "2026-12-02T03:06:39+11:00",
+    "ended": "2026-12-02T03:15:00+11:00"
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16174",
+    "raw_images": 301,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16174",
+    "halves_files": 601,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16174",
+    "ocr_files": 206,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16174",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": 8.4,
+    "decision_min": null,
+    "ocr_halves_per_h": 1479
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4177,7 +5550,7 @@
    },
    "level": "validated",
    "purged": false,
-   "running": null,
+   "running": "ocr",
    "complete": false,
    "mac": null,
    "validation": "ok",
@@ -4196,8 +5569,43 @@
     "started_at": "2026-11-30T18:33:24",
     "finished_at": "2026-11-30T18:43:41"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 600,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16175",
+    "raw_images": 301,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16175",
+    "halves_files": 601,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16175",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16175",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4230,8 +5638,43 @@
     "started_at": "2026-11-30T18:43:41",
     "finished_at": "2026-11-30T18:49:29"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 402,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16182",
+    "raw_images": 202,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16182",
+    "halves_files": 403,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16182",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16182",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4264,8 +5707,43 @@
     "started_at": "2026-11-30T18:49:30",
     "finished_at": "2026-11-30T18:53:31"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 260,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16178",
+    "raw_images": 131,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16178",
+    "halves_files": 261,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16178",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16178",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4298,8 +5776,43 @@
     "started_at": "2026-11-30T18:53:31",
     "finished_at": "2026-11-30T18:57:38"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 258,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/6403-TB-18",
+    "raw_images": 130,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/6403-TB-18",
+    "halves_files": 259,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/6403-TB-18",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/6403-TB-18",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4332,8 +5845,43 @@
     "started_at": "2026-11-30T18:57:38",
     "finished_at": "2026-11-30T18:59:22"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 116,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16180",
+    "raw_images": 59,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16180",
+    "halves_files": 117,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16180",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16180",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -4366,8 +5914,43 @@
     "started_at": "2026-11-30T18:59:22",
     "finished_at": "2026-11-30T19:01:42"
    },
+   "ocr": {
+    "state": "pending",
+    "halves_total": 132,
+    "halves_done": 0,
+    "halves_missing": 0,
+    "flagged_after_retry": 0,
+    "retried": 0,
+    "errors": 0,
+    "tokens": 0,
+    "started": null,
+    "ended": null
+   },
+   "loc": {
+    "raw": "/mnt/matricula/graz-seckau/raw/semriach/16181",
+    "raw_images": 67,
+    "halves": "/mnt/matricula/graz-seckau/semriach/halves/16181",
+    "halves_files": 133,
+    "ocr": "/mnt/matricula/graz-seckau/semriach/work/ocr/16181",
+    "ocr_files": null,
+    "xlsx": "/mnt/matricula/graz-seckau/semriach/out/xlsx/16181",
+    "xlsx_files": null,
+    "decision_csv": []
+   },
    "surnames": null,
    "spread_qa": null,
+   "runtime": {
+    "ocr_min": null,
+    "decision_min": null,
+    "ocr_halves_per_h": null
+   },
+   "qa": {
+    "state": "pending",
+    "halves_decided": 0,
+    "halves_written": 0,
+    "errors": 0,
+    "review_rows": 0
+   },
    "written_on_mac": false,
    "decision_state": "pending",
    "ladder": {
@@ -14794,15 +16377,15 @@
   "/de/oesterreich/graz-seckau/weichselboden/18427/": {
    "is_index": false,
    "download": {
-    "state": "downloading",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 238,
+    "images_expected": 238,
+    "images_on_disk": 238,
     "failed": 0,
-    "bytes": null,
+    "bytes": 562935249,
     "started_at": "2026-12-01T13:34:19",
-    "finished_at": null
+    "finished_at": "2026-12-01T13:42:58"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14811,32 +16394,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
-   "running": "download",
+   "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weichselboden/18382/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 67,
+    "images_expected": 67,
+    "images_on_disk": 67,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 128911243,
+    "started_at": "2026-12-01T13:42:59",
+    "finished_at": "2026-12-01T13:45:07"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14845,32 +16428,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weichselboden/18386/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 120,
+    "images_expected": 120,
+    "images_on_disk": 120,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 219752437,
+    "started_at": "2026-12-01T13:45:07",
+    "finished_at": "2026-12-01T13:48:33"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14879,32 +16462,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weichselboden/6560-TB-05/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 8,
+    "images_expected": 8,
+    "images_on_disk": 8,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 17394535,
+    "started_at": "2026-12-01T13:48:34",
+    "finished_at": "2026-12-01T13:48:58"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14913,32 +16496,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weng/19141/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 231,
+    "images_expected": 231,
+    "images_on_disk": 231,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 501670904,
+    "started_at": "2026-12-01T13:48:58",
+    "finished_at": "2026-12-01T13:56:42"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14947,32 +16530,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weng/19147/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 126,
+    "images_expected": 126,
+    "images_on_disk": 126,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 276937923,
+    "started_at": "2026-12-01T13:56:42",
+    "finished_at": "2026-12-01T14:01:14"
    },
    "surnames": null,
    "spread_qa": null,
@@ -14981,32 +16564,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weng/19297/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 103,
+    "images_expected": 103,
+    "images_on_disk": 103,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 199602770,
+    "started_at": "2026-12-01T14:01:14",
+    "finished_at": "2026-12-01T14:04:47"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15015,32 +16598,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/weng/19299/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 51,
+    "images_expected": 51,
+    "images_on_disk": 51,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 97762566,
+    "started_at": "2026-12-01T14:04:47",
+    "finished_at": "2026-12-01T14:06:28"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15049,32 +16632,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/wildalpen/18918/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 145,
+    "images_expected": 145,
+    "images_on_disk": 145,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 373098237,
+    "started_at": "2026-12-01T14:06:28",
+    "finished_at": "2026-12-01T14:11:57"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15083,32 +16666,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/wildalpen/19370/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 180,
+    "images_expected": 180,
+    "images_on_disk": 180,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 394839868,
+    "started_at": "2026-12-01T14:11:57",
+    "finished_at": "2026-12-01T14:18:06"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15117,32 +16700,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/wildalpen/19394/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 58,
+    "images_expected": 58,
+    "images_on_disk": 58,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 142751292,
+    "started_at": "2026-12-01T15:18:11",
+    "finished_at": "2026-12-01T15:20:27"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15151,32 +16734,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/wildalpen/19374/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 63,
+    "images_expected": 63,
+    "images_on_disk": 63,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 144950921,
+    "started_at": "2026-12-01T15:20:28",
+    "finished_at": "2026-12-01T15:22:50"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15185,32 +16768,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/woerschach/13584/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 254,
+    "images_expected": 254,
+    "images_on_disk": 254,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 529390757,
+    "started_at": "2026-12-01T15:22:50",
+    "finished_at": "2026-12-01T15:31:29"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15219,32 +16802,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/woerschach/13593/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 182,
+    "images_expected": 182,
+    "images_on_disk": 182,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 396093097,
+    "started_at": "2026-12-01T15:31:30",
+    "finished_at": "2026-12-01T15:38:00"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15253,32 +16836,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/woerschach/13600/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 95,
+    "images_expected": 95,
+    "images_on_disk": 95,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 160523103,
+    "started_at": "2026-12-01T15:38:00",
+    "finished_at": "2026-12-01T15:41:04"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15287,32 +16870,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/woerschach/6571-TB-05/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "failed",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
-    "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "images_in_book": 34,
+    "images_expected": 34,
+    "images_on_disk": 33,
+    "failed": 1,
+    "bytes": 58784637,
+    "started_at": "2026-12-01T15:41:04",
+    "finished_at": "2026-12-01T15:42:18"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15332,21 +16915,21 @@
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "1 image(s) missing at source",
+   "stage": "failed"
   },
   "/de/oesterreich/graz-seckau/eibiswald/1145/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 200,
+    "images_expected": 200,
+    "images_on_disk": 200,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 373443359,
+    "started_at": "2026-12-01T15:42:18",
+    "finished_at": "2026-12-01T15:49:03"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15355,32 +16938,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/eibiswald/1265/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 301,
+    "images_expected": 301,
+    "images_on_disk": 301,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 510935386,
+    "started_at": "2026-12-01T15:49:03",
+    "finished_at": "2026-12-01T15:58:41"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15389,32 +16972,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/eibiswald/955/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 198,
+    "images_expected": 198,
+    "images_on_disk": 198,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 354348032,
+    "started_at": "2026-12-01T15:58:41",
+    "finished_at": "2026-12-01T16:05:19"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15423,32 +17006,32 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/eibiswald/891/": {
    "is_index": false,
    "download": {
-    "state": "queued",
+    "state": "done",
     "purged_at": null,
-    "images_in_book": null,
-    "images_expected": null,
-    "images_on_disk": null,
+    "images_in_book": 299,
+    "images_expected": 299,
+    "images_on_disk": 299,
     "failed": 0,
-    "bytes": null,
-    "started_at": null,
-    "finished_at": null
+    "bytes": 491637846,
+    "started_at": "2026-12-01T16:05:20",
+    "finished_at": "2026-12-01T16:14:12"
    },
    "surnames": null,
    "spread_qa": null,
@@ -15457,19 +17040,19 @@
    "ladder": {
     "discovered": true,
     "inventoried": true,
-    "downloaded": false,
-    "validated": false,
+    "downloaded": true,
+    "validated": true,
     "ocr": false,
     "decision": false,
     "qa": false
    },
-   "level": "inventoried",
+   "level": "validated",
    "purged": false,
    "running": null,
    "complete": false,
    "mac": null,
-   "validation": "pending",
-   "stage": "download"
+   "validation": "ok",
+   "stage": "ocr"
   },
   "/de/oesterreich/graz-seckau/eibiswald/1148/": {
    "is_index": false,
@@ -158108,6 +159691,40 @@
     "possible_misread": 522
    }
   },
+  "/de/oesterreich/graz-seckau/bruck-an-der-mur/": {
+   "file": "/mnt/matricula/graz-seckau/bruck-an-der-mur/out/surnames_v2/summary.json",
+   "generated": "2026-12-01 21:08:24",
+   "occurrences": 49162,
+   "distinct_forms": 24679,
+   "parish_lexicon_forms": 24679,
+   "by_form": {
+    "new_or_rare": 15879,
+    "attested": 7592,
+    "possible_misread": 1208
+   },
+   "by_occurrence": {
+    "new_or_rare": 16567,
+    "attested": 30559,
+    "possible_misread": 2036
+   }
+  },
+  "/de/oesterreich/graz-seckau/frohnleiten/": {
+   "file": "/mnt/matricula/graz-seckau/frohnleiten/out/surnames_v2/summary.json",
+   "generated": "2026-12-01 21:03:23",
+   "occurrences": 25767,
+   "distinct_forms": 13969,
+   "parish_lexicon_forms": 13969,
+   "by_form": {
+    "attested": 4350,
+    "new_or_rare": 8976,
+    "possible_misread": 643
+   },
+   "by_occurrence": {
+    "attested": 15368,
+    "new_or_rare": 9410,
+    "possible_misread": 989
+   }
+  },
   "/de/oesterreich/graz-seckau/roethelstein/": {
    "file": "/mnt/matricula/graz-seckau/roethelstein/out/surnames_v2/summary.json",
    "generated": "2026-11-30 14:27:15",
@@ -158363,6 +159980,21 @@
     "concurrency": 28
    },
    {
+    "db": "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/state.sqlite",
+    "run": 2,
+    "kind": "decider",
+    "started": "2026-12-02T04:39:44+11:00",
+    "ended": "2026-12-02T07:59:29+11:00",
+    "active": false,
+    "ocr_halves": 0,
+    "ocr_wall_min": 0,
+    "ocr_halves_per_h": null,
+    "written_halves": 11782,
+    "written_wall_min": 199.6,
+    "written_halves_per_h": 3541,
+    "concurrency": 16
+   },
+   {
     "db": "/mnt/matricula/graz-seckau/frohnleiten/work/state.sqlite",
     "run": 1,
     "kind": "OCR + decider",
@@ -158376,6 +160008,21 @@
     "written_wall_min": 0,
     "written_halves_per_h": null,
     "concurrency": 28
+   },
+   {
+    "db": "/mnt/matricula/graz-seckau/frohnleiten/work/state.sqlite",
+    "run": 2,
+    "kind": "decider",
+    "started": "2026-12-02T03:15:54+11:00",
+    "ended": "2026-12-02T04:39:09+11:00",
+    "active": false,
+    "ocr_halves": 0,
+    "ocr_wall_min": 0,
+    "ocr_halves_per_h": null,
+    "written_halves": 3926,
+    "written_wall_min": 83.2,
+    "written_halves_per_h": 2832,
+    "concurrency": 16
    },
    {
     "db": "/mnt/matricula/graz-seckau/roethelstein/work/state.sqlite",
@@ -158421,6 +160068,21 @@
     "written_wall_min": 0,
     "written_halves_per_h": null,
     "concurrency": 16
+   },
+   {
+    "db": "/mnt/matricula/graz-seckau/semriach/work/state.sqlite",
+    "run": 1,
+    "kind": "OCR + decider",
+    "started": "2026-12-02T03:06:39+11:00",
+    "ended": null,
+    "active": false,
+    "ocr_halves": 206,
+    "ocr_wall_min": 8.4,
+    "ocr_halves_per_h": 1479,
+    "written_halves": 0,
+    "written_wall_min": 0,
+    "written_halves_per_h": null,
+    "concurrency": 28
    },
    {
     "db": "/mnt/matricula/graz-seckau/st-dionysen-oberaich/work/state.sqlite",
@@ -158502,27 +160164,33 @@
     "run": 1,
     "kind": "OCR + decider",
     "started": "2026-12-02T00:23:59+11:00",
-    "ended": null,
-    "active": true,
-    "ocr_halves": 456,
-    "ocr_wall_min": 17.8,
-    "ocr_halves_per_h": 1541,
+    "ended": "2026-12-02T01:13:44+11:00",
+    "active": false,
+    "ocr_halves": 1414,
+    "ocr_wall_min": 49.2,
+    "ocr_halves_per_h": 1723,
+    "written_halves": 0,
+    "written_wall_min": 0,
+    "written_halves_per_h": null,
+    "concurrency": 28
+   },
+   {
+    "db": "/mnt/matricula/graz-seckau/uebelbach/work/state.sqlite",
+    "run": 1,
+    "kind": "OCR + decider",
+    "started": "2026-12-02T01:14:47+11:00",
+    "ended": "2026-12-02T03:05:32+11:00",
+    "active": false,
+    "ocr_halves": 2848,
+    "ocr_wall_min": 110.7,
+    "ocr_halves_per_h": 1543,
     "written_halves": 0,
     "written_wall_min": 0,
     "written_halves_per_h": null,
     "concurrency": 28
    }
   ],
-  "active": [
-   {
-    "run": 1,
-    "kind": "OCR + decider",
-    "db": "/mnt/matricula/graz-seckau/tragoess/work/state.sqlite",
-    "halves_left_in_db": 1414,
-    "halves_per_h_last_10min": 1620,
-    "eta_min": 52
-   }
-  ],
+  "active": [],
   "measured": {
    "non-index OCR": {
     "halves_per_h": 1703,
@@ -158536,18 +160204,23 @@
     "run": 7,
     "halves": 480
    },
-   "decider": null
+   "decider": {
+    "halves_per_h": 3541,
+    "images_per_h": 1770,
+    "run": 2,
+    "halves": 11782
+   }
   },
   "download": {
    "graz-seckau": {
     "books": 4554,
-    "done": 325,
-    "downloading": 1,
-    "queued": 1993,
-    "failed": 3,
-    "images_on_disk": 53638,
-    "images_per_h": 1685,
-    "file_updated": "2026-12-02T00:34:19+11:00"
+    "done": 331,
+    "downloading": 0,
+    "queued": 1974,
+    "failed": 4,
+    "images_on_disk": 56590,
+    "images_per_h": 1540,
+    "file_updated": "2026-12-02T03:14:14+11:00"
    }
   }
  },
@@ -158562,13 +160235,15 @@
    "/mnt/matricula/graz-seckau/bruck-an-der-mur/work/state.sqlite",
    "/mnt/matricula/graz-seckau/frohnleiten/work/state.sqlite",
    "/mnt/matricula/graz-seckau/roethelstein/work/state.sqlite",
+   "/mnt/matricula/graz-seckau/semriach/work/state.sqlite",
    "/mnt/matricula/graz-seckau/st-dionysen-oberaich/work/state.sqlite",
-   "/mnt/matricula/graz-seckau/tragoess/work/state.sqlite"
+   "/mnt/matricula/graz-seckau/tragoess/work/state.sqlite",
+   "/mnt/matricula/graz-seckau/uebelbach/work/state.sqlite"
   ],
   "errors": []
  },
- "synced_at": "2026-12-02T00:42:17+11:00",
- "vm_time": "2026-12-02T00:42:16+11:00",
+ "synced_at": "2026-12-02T09:15:21+11:00",
+ "vm_time": "2026-12-02T09:15:19+11:00",
  "stale": false,
  "last_error": null
 }
