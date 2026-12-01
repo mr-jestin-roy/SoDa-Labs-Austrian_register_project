@@ -18,7 +18,8 @@ Page 269 ("Seite 264 (K)") of Pernegg book 12276 is missing on Matricula itself.
 
 | Folder / file | What it holds |
 |---|---|
-| `xlsx_spreads/<book>/<page>.xlsx` | **Main deliverable.** One Excel file per scanned double page. The left and right halves (OCR'd separately) are rejoined so each register entry is one row, with the same columns throughout a book. Next to each surname column: the suggested surname, its confidence and the outcome. |
+| `xlsx_spreads_clean/<book>/<page>.xlsx` | **Main deliverable, easiest to read.** One Excel file per scanned double page with the left and right halves rejoined, so each register entry is one row. Only the register's own columns, header in row 1, no added columns. Sheets: `Entries` (rejoined), `Left_Page` / `Right_Page` (each half as OCR'd). |
+| `xlsx_spreads/<book>/<page>.xlsx` | The same spreads, annotated: entry number and year, and next to each surname column the suggested surname, its confidence, the outcome and alternatives, plus QA columns. |
 | `xlsx_spreads/<parish>_parish_all_books.xlsx` | All books of the parish in one workbook, plus the surname dictionary and QA. |
 | `xlsx_spreads/QA_*.csv` | Verification per page and per book: every spread present, both halves included, no cell lost, aligned or needs review. |
 | `surnames_v2/books/<parish>_<book>_surnames.csv` | **Surname suggestions, one CSV per book**: every surname read, with page, row, the OCR text, suggested surname, alternatives, confidence, the RTB 1942 record it relies on, the reason, and review status. |
