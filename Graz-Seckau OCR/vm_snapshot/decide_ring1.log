@@ -223,3 +223,434 @@
 15:29:22 INFO pipeline:   12876 Trauungsbuch 6 1912-1938     halves  270 done  270 rows  2662 flagged  40 ->   6 review rows 1596 pages/h 693.4
 15:29:22 INFO pipeline:   8791 Sterbebuch 5 1847-1911        halves  460 done  460 rows  4127 flagged  37 ->   6 review rows 2037 pages/h 955.1
 15:29:22 INFO pipeline:   12880 Sterbebuch 6 1912-1938       halves  152 done  152 rows   996 flagged   9 ->   3 review rows  577 pages/h 783.0
+16:15:50 INFO pipeline: [12105] 12105 Taufbuch 6 1897-1905: 283 images in manifest, 0 halves listed, 283 missing
+16:15:51 INFO pipeline: [12119] 12119 Taufbuch 7 1906-1920: 403 images in manifest, 0 halves listed, 403 missing
+16:15:51 INFO pipeline: [6074-TB-08] 6074-TB-08 Taufbuch 8 1920-1930: 187 images in manifest, 0 halves listed, 187 missing
+16:15:52 INFO pipeline: [12207] 12207 Trauungsbuch 5 1881-1901: 233 images in manifest, 0 halves listed, 233 missing
+16:15:52 INFO pipeline: [12210] 12210 Trauungsbuch 6 1902-1916: 221 images in manifest, 0 halves listed, 221 missing
+16:15:53 INFO pipeline: [12213] 12213 Trauungsbuch 7 1917-1927: 182 images in manifest, 0 halves listed, 182 missing
+16:15:53 INFO pipeline: [12215] 12215 Trauungsbuch 8 1928-1938: 152 images in manifest, 0 halves listed, 152 missing
+16:15:53 INFO pipeline: [12228] 12228 Sterbebuch 5 1896-1916: 200 images in manifest, 0 halves listed, 200 missing
+16:15:54 INFO pipeline: [12229] 12229 Sterbebuch 6 1917-1938: 111 images in manifest, 0 halves listed, 111 missing
+16:15:54 INFO pipeline: books ['12105', '12119', '6074-TB-08', '12207', '12210', '12213', '12215', '12228', '12229'] | halves by status {'missing': 1972, 'parsed': 3926} | to process now: 3926
+16:15:54 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+16:15:54 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+16:16:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3879 | total OCR 0, written 47, avg 0.0 halves/min, 0 tok/s
+16:17:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3827 | total OCR 0, written 99, avg 0.0 halves/min, 0 tok/s
+16:18:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3779 | total OCR 0, written 147, avg 0.0 halves/min, 0 tok/s
+16:19:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3733 | total OCR 0, written 193, avg 0.0 halves/min, 0 tok/s
+16:20:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3685 | total OCR 0, written 241, avg 0.0 halves/min, 0 tok/s
+16:21:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3634 | total OCR 0, written 292, avg 0.0 halves/min, 0 tok/s
+16:22:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3588 | total OCR 0, written 338, avg 0.0 halves/min, 0 tok/s
+16:23:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3540 | total OCR 0, written 386, avg 0.0 halves/min, 0 tok/s
+16:24:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3495 | total OCR 0, written 431, avg 0.0 halves/min, 0 tok/s
+16:25:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3450 | total OCR 0, written 476, avg 0.0 halves/min, 0 tok/s
+16:26:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3404 | total OCR 0, written 522, avg 0.0 halves/min, 0 tok/s
+16:27:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3358 | total OCR 0, written 568, avg 0.0 halves/min, 0 tok/s
+16:28:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3312 | total OCR 0, written 614, avg 0.0 halves/min, 0 tok/s
+16:29:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3266 | total OCR 0, written 660, avg 0.0 halves/min, 0 tok/s
+16:30:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3221 | total OCR 0, written 705, avg 0.0 halves/min, 0 tok/s
+16:31:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3178 | total OCR 0, written 748, avg 0.0 halves/min, 0 tok/s
+16:32:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3130 | total OCR 0, written 796, avg 0.0 halves/min, 0 tok/s
+16:33:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3083 | total OCR 0, written 843, avg 0.0 halves/min, 0 tok/s
+16:34:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3036 | total OCR 0, written 890, avg 0.0 halves/min, 0 tok/s
+16:35:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2992 | total OCR 0, written 934, avg 0.0 halves/min, 0 tok/s
+16:36:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2948 | total OCR 0, written 978, avg 0.0 halves/min, 0 tok/s
+16:37:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2905 | total OCR 0, written 1021, avg 0.0 halves/min, 0 tok/s
+16:38:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2860 | total OCR 0, written 1066, avg 0.0 halves/min, 0 tok/s
+16:39:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2816 | total OCR 0, written 1110, avg 0.0 halves/min, 0 tok/s
+16:40:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2769 | total OCR 0, written 1157, avg 0.0 halves/min, 0 tok/s
+16:41:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2724 | total OCR 0, written 1202, avg 0.0 halves/min, 0 tok/s
+16:42:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2680 | total OCR 0, written 1246, avg 0.0 halves/min, 0 tok/s
+16:43:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2636 | total OCR 0, written 1290, avg 0.0 halves/min, 0 tok/s
+16:44:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2591 | total OCR 0, written 1335, avg 0.0 halves/min, 0 tok/s
+16:45:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2544 | total OCR 0, written 1382, avg 0.0 halves/min, 0 tok/s
+16:46:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2496 | total OCR 0, written 1430, avg 0.0 halves/min, 0 tok/s
+16:47:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2453 | total OCR 0, written 1473, avg 0.0 halves/min, 0 tok/s
+16:48:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2411 | total OCR 0, written 1515, avg 0.0 halves/min, 0 tok/s
+16:49:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2369 | total OCR 0, written 1557, avg 0.0 halves/min, 0 tok/s
+16:50:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2324 | total OCR 0, written 1602, avg 0.0 halves/min, 0 tok/s
+16:51:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2285 | total OCR 0, written 1641, avg 0.0 halves/min, 0 tok/s
+16:52:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2241 | total OCR 0, written 1685, avg 0.0 halves/min, 0 tok/s
+16:53:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2197 | total OCR 0, written 1729, avg 0.0 halves/min, 0 tok/s
+16:54:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2131 | total OCR 0, written 1795, avg 0.0 halves/min, 0 tok/s
+16:55:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2053 | total OCR 0, written 1873, avg 0.0 halves/min, 0 tok/s
+16:56:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1982 | total OCR 0, written 1944, avg 0.0 halves/min, 0 tok/s
+16:57:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1914 | total OCR 0, written 2012, avg 0.0 halves/min, 0 tok/s
+16:58:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1843 | total OCR 0, written 2083, avg 0.0 halves/min, 0 tok/s
+16:59:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1783 | total OCR 0, written 2143, avg 0.0 halves/min, 0 tok/s
+17:00:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1726 | total OCR 0, written 2200, avg 0.0 halves/min, 0 tok/s
+17:01:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1670 | total OCR 0, written 2256, avg 0.0 halves/min, 0 tok/s
+17:02:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1623 | total OCR 0, written 2303, avg 0.0 halves/min, 0 tok/s
+17:03:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1580 | total OCR 0, written 2346, avg 0.0 halves/min, 0 tok/s
+17:04:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1539 | total OCR 0, written 2387, avg 0.0 halves/min, 0 tok/s
+17:05:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1493 | total OCR 0, written 2433, avg 0.0 halves/min, 0 tok/s
+17:06:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1447 | total OCR 0, written 2479, avg 0.0 halves/min, 0 tok/s
+17:07:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1403 | total OCR 0, written 2523, avg 0.0 halves/min, 0 tok/s
+17:08:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1338 | total OCR 0, written 2588, avg 0.0 halves/min, 0 tok/s
+17:09:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1269 | total OCR 0, written 2657, avg 0.0 halves/min, 0 tok/s
+17:10:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1212 | total OCR 0, written 2714, avg 0.0 halves/min, 0 tok/s
+17:11:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1161 | total OCR 0, written 2765, avg 0.0 halves/min, 0 tok/s
+17:12:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1114 | total OCR 0, written 2812, avg 0.0 halves/min, 0 tok/s
+17:13:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1071 | total OCR 0, written 2855, avg 0.0 halves/min, 0 tok/s
+17:14:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1027 | total OCR 0, written 2899, avg 0.0 halves/min, 0 tok/s
+17:15:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 981 | total OCR 0, written 2945, avg 0.0 halves/min, 0 tok/s
+17:16:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 931 | total OCR 0, written 2995, avg 0.0 halves/min, 0 tok/s
+17:17:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 888 | total OCR 0, written 3038, avg 0.0 halves/min, 0 tok/s
+17:18:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 839 | total OCR 0, written 3087, avg 0.0 halves/min, 0 tok/s
+17:19:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 795 | total OCR 0, written 3131, avg 0.0 halves/min, 0 tok/s
+17:20:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 755 | total OCR 0, written 3171, avg 0.0 halves/min, 0 tok/s
+17:21:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 715 | total OCR 0, written 3211, avg 0.0 halves/min, 0 tok/s
+17:22:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 672 | total OCR 0, written 3254, avg 0.0 halves/min, 0 tok/s
+17:23:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 634 | total OCR 0, written 3292, avg 0.0 halves/min, 0 tok/s
+17:24:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 590 | total OCR 0, written 3336, avg 0.0 halves/min, 0 tok/s
+17:25:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 547 | total OCR 0, written 3379, avg 0.0 halves/min, 0 tok/s
+17:26:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 507 | total OCR 0, written 3419, avg 0.0 halves/min, 0 tok/s
+17:27:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 463 | total OCR 0, written 3463, avg 0.0 halves/min, 0 tok/s
+17:28:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 423 | total OCR 0, written 3503, avg 0.0 halves/min, 0 tok/s
+17:29:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 391 | total OCR 0, written 3535, avg 0.0 halves/min, 0 tok/s
+17:30:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 357 | total OCR 0, written 3569, avg 0.0 halves/min, 0 tok/s
+17:31:37 WARNING decider: decider call failed (attempt 1): 
+17:31:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 319 | total OCR 0, written 3607, avg 0.0 halves/min, 0 tok/s
+17:32:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 271 | total OCR 0, written 3655, avg 0.0 halves/min, 0 tok/s
+17:33:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 221 | total OCR 0, written 3705, avg 0.0 halves/min, 0 tok/s
+17:34:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 178 | total OCR 0, written 3748, avg 0.0 halves/min, 0 tok/s
+17:35:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 141 | total OCR 0, written 3785, avg 0.0 halves/min, 0 tok/s
+17:36:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 99 | total OCR 0, written 3827, avg 0.0 halves/min, 0 tok/s
+17:37:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 55 | total OCR 0, written 3871, avg 0.0 halves/min, 0 tok/s
+17:38:56 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 11, post queue 11 | total OCR 0, written 3915, avg 0.0 halves/min, 0 tok/s
+17:39:09 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 3926, avg 0.0 halves/min, 0 tok/s
+17:39:16 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/frohnleiten/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/frohnleiten/out/run_summary.json
+17:39:16 INFO pipeline:   12105 Taufbuch 6 1897-1905         halves  564 done  564 rows  3707 flagged 293 ->  13 review rows 2741 pages/h 708.2
+17:39:16 INFO pipeline:   12119 Taufbuch 7 1906-1920         halves  804 done  804 rows  5916 flagged 411 ->  14 review rows 4320 pages/h 657.8
+17:39:16 INFO pipeline:   6074-TB-08 Taufbuch 8 1920-1930    halves  372 done  372 rows  3085 flagged  82 ->   8 review rows 2444 pages/h 648.6
+17:39:16 INFO pipeline:   12207 Trauungsbuch 5 1881-1901     halves  464 done  464 rows  1953 flagged  29 ->   1 review rows 1350 pages/h 806.0
+17:39:16 INFO pipeline:   12210 Trauungsbuch 6 1902-1916     halves  440 done  440 rows  5323 flagged  95 ->  33 review rows 4110 pages/h 628.7
+17:39:16 INFO pipeline:   12213 Trauungsbuch 7 1917-1927     halves  362 done  362 rows  3075 flagged  41 ->  16 review rows 1938 pages/h 703.6
+17:39:16 INFO pipeline:   12215 Trauungsbuch 8 1928-1938     halves  302 done  302 rows  3059 flagged  48 ->  20 review rows 2021 pages/h 575.4
+17:39:16 INFO pipeline:   12228 Sterbebuch 5 1896-1916       halves  398 done  398 rows  3587 flagged  27 ->   5 review rows 2305 pages/h 755.4
+17:39:16 INFO pipeline:   12229 Sterbebuch 6 1917-1938       halves  220 done  220 rows  1888 flagged   3 ->   1 review rows 1209 pages/h 759.3
+17:39:18 INFO pipeline: [12105] 12105 Taufbuch 6 1897-1905: 283 images in manifest, 0 halves listed, 283 missing
+17:39:19 INFO pipeline: [12119] 12119 Taufbuch 7 1906-1920: 403 images in manifest, 0 halves listed, 403 missing
+17:39:19 INFO pipeline: [6074-TB-08] 6074-TB-08 Taufbuch 8 1920-1930: 187 images in manifest, 0 halves listed, 187 missing
+17:39:20 INFO pipeline: [12207] 12207 Trauungsbuch 5 1881-1901: 233 images in manifest, 0 halves listed, 233 missing
+17:39:20 INFO pipeline: [12210] 12210 Trauungsbuch 6 1902-1916: 221 images in manifest, 0 halves listed, 221 missing
+17:39:21 INFO pipeline: [12213] 12213 Trauungsbuch 7 1917-1927: 182 images in manifest, 0 halves listed, 182 missing
+17:39:21 INFO pipeline: [12215] 12215 Trauungsbuch 8 1928-1938: 152 images in manifest, 0 halves listed, 152 missing
+17:39:22 INFO pipeline: [12228] 12228 Sterbebuch 5 1896-1916: 200 images in manifest, 0 halves listed, 200 missing
+17:39:22 INFO pipeline: [12229] 12229 Sterbebuch 6 1917-1938: 111 images in manifest, 0 halves listed, 111 missing
+17:39:22 INFO pipeline: [12935] 12935 Taufindex AM 1788-1938: 0 images in manifest, 0 halves listed, 0 missing
+17:39:22 INFO pipeline: [13073] 13073 Taufindex NZ 1788-1938: 0 images in manifest, 0 halves listed, 0 missing
+17:39:22 INFO pipeline: [12158] 12158 Taufindex 1897-1905: 0 images in manifest, 0 halves listed, 0 missing
+17:39:22 INFO pipeline: [12785] 12785 Trauungsindex 1788-1938: 0 images in manifest, 0 halves listed, 0 missing
+17:39:22 INFO pipeline: [13112] 13112 Sterbeindex AM 1788-1938: 0 images in manifest, 0 halves listed, 0 missing
+17:39:22 INFO pipeline: [13113] 13113 Sterbeindex NZ 1788-1938: 0 images in manifest, 0 halves listed, 0 missing
+17:39:29 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/frohnleiten/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/frohnleiten/out/run_summary.json
+17:39:29 INFO pipeline:   12105 Taufbuch 6 1897-1905         halves  564 done  564 rows  3707 flagged 293 ->  13 review rows 2741 pages/h 708.2
+17:39:29 INFO pipeline:   12119 Taufbuch 7 1906-1920         halves  804 done  804 rows  5916 flagged 411 ->  14 review rows 4320 pages/h 657.8
+17:39:29 INFO pipeline:   6074-TB-08 Taufbuch 8 1920-1930    halves  372 done  372 rows  3085 flagged  82 ->   8 review rows 2444 pages/h 648.6
+17:39:29 INFO pipeline:   12207 Trauungsbuch 5 1881-1901     halves  464 done  464 rows  1953 flagged  29 ->   1 review rows 1350 pages/h 806.0
+17:39:29 INFO pipeline:   12210 Trauungsbuch 6 1902-1916     halves  440 done  440 rows  5323 flagged  95 ->  33 review rows 4110 pages/h 628.7
+17:39:29 INFO pipeline:   12213 Trauungsbuch 7 1917-1927     halves  362 done  362 rows  3075 flagged  41 ->  16 review rows 1938 pages/h 703.6
+17:39:29 INFO pipeline:   12215 Trauungsbuch 8 1928-1938     halves  302 done  302 rows  3059 flagged  48 ->  20 review rows 2021 pages/h 575.4
+17:39:29 INFO pipeline:   12228 Sterbebuch 5 1896-1916       halves  398 done  398 rows  3587 flagged  27 ->   5 review rows 2305 pages/h 755.4
+17:39:29 INFO pipeline:   12229 Sterbebuch 6 1917-1938       halves  220 done  220 rows  1888 flagged   3 ->   1 review rows 1209 pages/h 759.3
+17:39:30 INFO pipeline: [12290] 12290 Taufbuch 11 1897-1902: 300 images in manifest, 0 halves listed, 300 missing
+17:39:31 INFO pipeline: [12291] 12291 Taufbuch 12 1902-1906: 301 images in manifest, 0 halves listed, 301 missing
+17:39:32 INFO pipeline: [12292] 12292 Taufbuch 13 1906-1909: 302 images in manifest, 0 halves listed, 302 missing
+17:39:33 INFO pipeline: [12293] 12293 Taufbuch 14 1909-1913: 301 images in manifest, 0 halves listed, 301 missing
+17:39:33 INFO pipeline: [12294] 12294 Taufbuch 15 1913-1919: 301 images in manifest, 0 halves listed, 301 missing
+17:39:34 INFO pipeline: [6029-TB-16] 6029-TB-16 Taufbuch 16 1919-1923: 294 images in manifest, 0 halves listed, 294 missing
+17:39:35 INFO pipeline: [6029-TB-17] 6029-TB-17 Taufbuch 17 1923-1927: 188 images in manifest, 0 halves listed, 188 missing
+17:39:35 INFO pipeline: [13707] 13707 Trauungsbuch 7 1898-1902: 202 images in manifest, 0 halves listed, 202 missing
+17:39:36 INFO pipeline: [12301] 12301 Trauungsbuch 8 1902-1908: 301 images in manifest, 0 halves listed, 301 missing
+17:39:37 INFO pipeline: [12302] 12302 Trauungsbuch 9 1908-1913: 301 images in manifest, 0 halves listed, 301 missing
+17:39:37 INFO pipeline: [12303] 12303 Trauungsbuch 10 1913-1919: 301 images in manifest, 0 halves listed, 301 missing
+17:39:38 INFO pipeline: [12304] 12304 Trauungsbuch 11 1919-1923: 301 images in manifest, 0 halves listed, 301 missing
+17:39:39 INFO pipeline: [12305] 12305 Trauungsbuch 12 1923-1926: 201 images in manifest, 0 halves listed, 201 missing
+17:39:40 INFO pipeline: [12306] 12306 Trauungsbuch 13 1926-1934: 301 images in manifest, 0 halves listed, 301 missing
+17:39:40 INFO pipeline: [12307] 12307 Trauungsbuch 14 1934-1938: 258 images in manifest, 0 halves listed, 258 missing
+17:39:41 INFO pipeline: [12310] 12310 Sterbebuch 6 1893-1904: 304 images in manifest, 0 halves listed, 304 missing
+17:39:42 INFO pipeline: [12311] 12311 Sterbebuch 7 1904-1913: 303 images in manifest, 0 halves listed, 303 missing
+17:39:42 INFO pipeline: [12312] 12312 Sterbebuch 8 1913-1921: 305 images in manifest, 0 halves listed, 305 missing
+17:39:43 INFO pipeline: [12313] 12313 Sterbebuch 9 1921-1929: 203 images in manifest, 0 halves listed, 203 missing
+17:39:43 INFO pipeline: [12497] 12497 Sterbebuch 10 1929-1932: 203 images in manifest, 0 halves listed, 203 missing
+17:39:44 INFO pipeline: [12315] 12315 Sterbebuch 11 1932-1937: 301 images in manifest, 0 halves listed, 301 missing
+17:39:44 INFO pipeline: [12314] 12314 Sterbebuch 12 1937-1938: 141 images in manifest, 0 halves listed, 141 missing
+17:39:44 INFO pipeline: books ['12290', '12291', '12292', '12293', '12294', '6029-TB-16', '6029-TB-17', '13707', '12301', '12302', '12303', '12304', '12305', '12306', '12307', '12310', '12311', '12312', '12313', '12497', '12315', '12314'] | halves by status {'missing': 5913, 'parsed': 11782} | to process now: 11782
+17:39:44 INFO pipeline: Chandra prompt: chandra_prompts.py (chandra-ocr 0.3.0) ocr_layout (2161 chars); concurrency 12; decider http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+17:39:44 INFO pipeline: mode decide+write only | max_tokens 4096 | first-pass repetition_penalty None | retry repetition_penalty 1.05
+17:40:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11726 | total OCR 0, written 56, avg 0.0 halves/min, 0 tok/s
+17:41:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11672 | total OCR 0, written 110, avg 0.0 halves/min, 0 tok/s
+17:42:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11619 | total OCR 0, written 163, avg 0.0 halves/min, 0 tok/s
+17:43:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11568 | total OCR 0, written 214, avg 0.0 halves/min, 0 tok/s
+17:44:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11518 | total OCR 0, written 264, avg 0.0 halves/min, 0 tok/s
+17:45:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11466 | total OCR 0, written 316, avg 0.0 halves/min, 0 tok/s
+17:46:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11416 | total OCR 0, written 366, avg 0.0 halves/min, 0 tok/s
+17:47:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11363 | total OCR 0, written 419, avg 0.0 halves/min, 0 tok/s
+17:48:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11310 | total OCR 0, written 472, avg 0.0 halves/min, 0 tok/s
+17:49:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11257 | total OCR 0, written 525, avg 0.0 halves/min, 0 tok/s
+17:50:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11208 | total OCR 0, written 574, avg 0.0 halves/min, 0 tok/s
+17:51:15 WARNING decider: decider call failed (attempt 1): 
+17:51:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11155 | total OCR 0, written 627, avg 0.0 halves/min, 0 tok/s
+17:52:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11104 | total OCR 0, written 678, avg 0.0 halves/min, 0 tok/s
+17:53:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11055 | total OCR 0, written 727, avg 0.0 halves/min, 0 tok/s
+17:54:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 11003 | total OCR 0, written 779, avg 0.0 halves/min, 0 tok/s
+17:55:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10955 | total OCR 0, written 827, avg 0.0 halves/min, 0 tok/s
+17:56:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10904 | total OCR 0, written 878, avg 0.0 halves/min, 0 tok/s
+17:57:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10853 | total OCR 0, written 929, avg 0.0 halves/min, 0 tok/s
+17:58:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10803 | total OCR 0, written 979, avg 0.0 halves/min, 0 tok/s
+17:59:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10754 | total OCR 0, written 1028, avg 0.0 halves/min, 0 tok/s
+18:00:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10709 | total OCR 0, written 1073, avg 0.0 halves/min, 0 tok/s
+18:01:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10660 | total OCR 0, written 1122, avg 0.0 halves/min, 0 tok/s
+18:02:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10612 | total OCR 0, written 1170, avg 0.0 halves/min, 0 tok/s
+18:03:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10561 | total OCR 0, written 1221, avg 0.0 halves/min, 0 tok/s
+18:04:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10508 | total OCR 0, written 1274, avg 0.0 halves/min, 0 tok/s
+18:05:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10458 | total OCR 0, written 1324, avg 0.0 halves/min, 0 tok/s
+18:06:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10411 | total OCR 0, written 1371, avg 0.0 halves/min, 0 tok/s
+18:07:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10360 | total OCR 0, written 1422, avg 0.0 halves/min, 0 tok/s
+18:08:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10308 | total OCR 0, written 1474, avg 0.0 halves/min, 0 tok/s
+18:09:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10261 | total OCR 0, written 1521, avg 0.0 halves/min, 0 tok/s
+18:10:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10215 | total OCR 0, written 1567, avg 0.0 halves/min, 0 tok/s
+18:11:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10168 | total OCR 0, written 1614, avg 0.0 halves/min, 0 tok/s
+18:12:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10117 | total OCR 0, written 1665, avg 0.0 halves/min, 0 tok/s
+18:13:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10069 | total OCR 0, written 1713, avg 0.0 halves/min, 0 tok/s
+18:14:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 10021 | total OCR 0, written 1761, avg 0.0 halves/min, 0 tok/s
+18:15:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9973 | total OCR 0, written 1809, avg 0.0 halves/min, 0 tok/s
+18:16:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9927 | total OCR 0, written 1855, avg 0.0 halves/min, 0 tok/s
+18:17:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9881 | total OCR 0, written 1901, avg 0.0 halves/min, 0 tok/s
+18:18:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9836 | total OCR 0, written 1946, avg 0.0 halves/min, 0 tok/s
+18:19:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9794 | total OCR 0, written 1988, avg 0.0 halves/min, 0 tok/s
+18:20:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9749 | total OCR 0, written 2033, avg 0.0 halves/min, 0 tok/s
+18:21:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9708 | total OCR 0, written 2074, avg 0.0 halves/min, 0 tok/s
+18:22:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9665 | total OCR 0, written 2117, avg 0.0 halves/min, 0 tok/s
+18:23:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9621 | total OCR 0, written 2161, avg 0.0 halves/min, 0 tok/s
+18:24:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9576 | total OCR 0, written 2206, avg 0.0 halves/min, 0 tok/s
+18:25:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9531 | total OCR 0, written 2251, avg 0.0 halves/min, 0 tok/s
+18:26:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9485 | total OCR 0, written 2297, avg 0.0 halves/min, 0 tok/s
+18:27:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9441 | total OCR 0, written 2341, avg 0.0 halves/min, 0 tok/s
+18:28:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9397 | total OCR 0, written 2385, avg 0.0 halves/min, 0 tok/s
+18:29:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9355 | total OCR 0, written 2427, avg 0.0 halves/min, 0 tok/s
+18:30:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9311 | total OCR 0, written 2471, avg 0.0 halves/min, 0 tok/s
+18:31:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9265 | total OCR 0, written 2517, avg 0.0 halves/min, 0 tok/s
+18:32:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9221 | total OCR 0, written 2561, avg 0.0 halves/min, 0 tok/s
+18:32:51 WARNING decider: decider call failed (attempt 1): 
+18:33:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9176 | total OCR 0, written 2606, avg 0.0 halves/min, 0 tok/s
+18:34:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9126 | total OCR 0, written 2656, avg 0.0 halves/min, 0 tok/s
+18:35:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9078 | total OCR 0, written 2704, avg 0.0 halves/min, 0 tok/s
+18:36:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 9032 | total OCR 0, written 2750, avg 0.0 halves/min, 0 tok/s
+18:37:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8988 | total OCR 0, written 2794, avg 0.0 halves/min, 0 tok/s
+18:38:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8944 | total OCR 0, written 2838, avg 0.0 halves/min, 0 tok/s
+18:39:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8899 | total OCR 0, written 2883, avg 0.0 halves/min, 0 tok/s
+18:40:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8852 | total OCR 0, written 2930, avg 0.0 halves/min, 0 tok/s
+18:41:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8804 | total OCR 0, written 2978, avg 0.0 halves/min, 0 tok/s
+18:42:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8755 | total OCR 0, written 3027, avg 0.0 halves/min, 0 tok/s
+18:43:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8710 | total OCR 0, written 3072, avg 0.0 halves/min, 0 tok/s
+18:44:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8668 | total OCR 0, written 3114, avg 0.0 halves/min, 0 tok/s
+18:45:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8622 | total OCR 0, written 3160, avg 0.0 halves/min, 0 tok/s
+18:46:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8577 | total OCR 0, written 3205, avg 0.0 halves/min, 0 tok/s
+18:47:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8530 | total OCR 0, written 3252, avg 0.0 halves/min, 0 tok/s
+18:48:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8488 | total OCR 0, written 3294, avg 0.0 halves/min, 0 tok/s
+18:49:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8445 | total OCR 0, written 3337, avg 0.0 halves/min, 0 tok/s
+18:50:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8402 | total OCR 0, written 3380, avg 0.0 halves/min, 0 tok/s
+18:51:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8356 | total OCR 0, written 3426, avg 0.0 halves/min, 0 tok/s
+18:52:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8313 | total OCR 0, written 3469, avg 0.0 halves/min, 0 tok/s
+18:53:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8266 | total OCR 0, written 3516, avg 0.0 halves/min, 0 tok/s
+18:54:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8222 | total OCR 0, written 3560, avg 0.0 halves/min, 0 tok/s
+18:55:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8176 | total OCR 0, written 3606, avg 0.0 halves/min, 0 tok/s
+18:56:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8131 | total OCR 0, written 3651, avg 0.0 halves/min, 0 tok/s
+18:57:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8087 | total OCR 0, written 3695, avg 0.0 halves/min, 0 tok/s
+18:58:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8044 | total OCR 0, written 3738, avg 0.0 halves/min, 0 tok/s
+18:59:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 8000 | total OCR 0, written 3782, avg 0.0 halves/min, 0 tok/s
+19:00:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7957 | total OCR 0, written 3825, avg 0.0 halves/min, 0 tok/s
+19:01:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7914 | total OCR 0, written 3868, avg 0.0 halves/min, 0 tok/s
+19:02:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7869 | total OCR 0, written 3913, avg 0.0 halves/min, 0 tok/s
+19:03:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7823 | total OCR 0, written 3959, avg 0.0 halves/min, 0 tok/s
+19:04:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7748 | total OCR 0, written 4034, avg 0.0 halves/min, 0 tok/s
+19:05:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7679 | total OCR 0, written 4103, avg 0.0 halves/min, 0 tok/s
+19:06:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7605 | total OCR 0, written 4177, avg 0.0 halves/min, 0 tok/s
+19:07:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7536 | total OCR 0, written 4246, avg 0.0 halves/min, 0 tok/s
+19:08:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7469 | total OCR 0, written 4313, avg 0.0 halves/min, 0 tok/s
+19:09:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7402 | total OCR 0, written 4380, avg 0.0 halves/min, 0 tok/s
+19:10:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7328 | total OCR 0, written 4454, avg 0.0 halves/min, 0 tok/s
+19:11:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7265 | total OCR 0, written 4517, avg 0.0 halves/min, 0 tok/s
+19:12:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7200 | total OCR 0, written 4582, avg 0.0 halves/min, 0 tok/s
+19:13:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7137 | total OCR 0, written 4645, avg 0.0 halves/min, 0 tok/s
+19:14:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7067 | total OCR 0, written 4715, avg 0.0 halves/min, 0 tok/s
+19:15:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 7000 | total OCR 0, written 4782, avg 0.0 halves/min, 0 tok/s
+19:16:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6946 | total OCR 0, written 4836, avg 0.0 halves/min, 0 tok/s
+19:17:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6875 | total OCR 0, written 4907, avg 0.0 halves/min, 0 tok/s
+19:18:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6806 | total OCR 0, written 4976, avg 0.0 halves/min, 0 tok/s
+19:19:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6742 | total OCR 0, written 5040, avg 0.0 halves/min, 0 tok/s
+19:20:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6678 | total OCR 0, written 5104, avg 0.0 halves/min, 0 tok/s
+19:21:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6615 | total OCR 0, written 5167, avg 0.0 halves/min, 0 tok/s
+19:22:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6548 | total OCR 0, written 5234, avg 0.0 halves/min, 0 tok/s
+19:23:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6492 | total OCR 0, written 5290, avg 0.0 halves/min, 0 tok/s
+19:24:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6419 | total OCR 0, written 5363, avg 0.0 halves/min, 0 tok/s
+19:25:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6351 | total OCR 0, written 5431, avg 0.0 halves/min, 0 tok/s
+19:26:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6293 | total OCR 0, written 5489, avg 0.0 halves/min, 0 tok/s
+19:27:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6222 | total OCR 0, written 5560, avg 0.0 halves/min, 0 tok/s
+19:28:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6150 | total OCR 0, written 5632, avg 0.0 halves/min, 0 tok/s
+19:29:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6078 | total OCR 0, written 5704, avg 0.0 halves/min, 0 tok/s
+19:30:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 6013 | total OCR 0, written 5769, avg 0.0 halves/min, 0 tok/s
+19:31:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5941 | total OCR 0, written 5841, avg 0.0 halves/min, 0 tok/s
+19:32:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5882 | total OCR 0, written 5900, avg 0.0 halves/min, 0 tok/s
+19:33:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5820 | total OCR 0, written 5962, avg 0.0 halves/min, 0 tok/s
+19:34:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5744 | total OCR 0, written 6038, avg 0.0 halves/min, 0 tok/s
+19:35:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5676 | total OCR 0, written 6106, avg 0.0 halves/min, 0 tok/s
+19:36:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5605 | total OCR 0, written 6177, avg 0.0 halves/min, 0 tok/s
+19:37:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5520 | total OCR 0, written 6262, avg 0.0 halves/min, 0 tok/s
+19:38:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5448 | total OCR 0, written 6334, avg 0.0 halves/min, 0 tok/s
+19:39:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5371 | total OCR 0, written 6411, avg 0.0 halves/min, 0 tok/s
+19:40:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5292 | total OCR 0, written 6490, avg 0.0 halves/min, 0 tok/s
+19:41:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5224 | total OCR 0, written 6558, avg 0.0 halves/min, 0 tok/s
+19:42:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5147 | total OCR 0, written 6635, avg 0.0 halves/min, 0 tok/s
+19:43:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 5069 | total OCR 0, written 6713, avg 0.0 halves/min, 0 tok/s
+19:44:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4993 | total OCR 0, written 6789, avg 0.0 halves/min, 0 tok/s
+19:45:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4917 | total OCR 0, written 6865, avg 0.0 halves/min, 0 tok/s
+19:46:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4840 | total OCR 0, written 6942, avg 0.0 halves/min, 0 tok/s
+19:47:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4763 | total OCR 0, written 7019, avg 0.0 halves/min, 0 tok/s
+19:48:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4695 | total OCR 0, written 7087, avg 0.0 halves/min, 0 tok/s
+19:49:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4639 | total OCR 0, written 7143, avg 0.0 halves/min, 0 tok/s
+19:50:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4589 | total OCR 0, written 7193, avg 0.0 halves/min, 0 tok/s
+19:51:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4537 | total OCR 0, written 7245, avg 0.0 halves/min, 0 tok/s
+19:52:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4485 | total OCR 0, written 7297, avg 0.0 halves/min, 0 tok/s
+19:53:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4433 | total OCR 0, written 7349, avg 0.0 halves/min, 0 tok/s
+19:54:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4380 | total OCR 0, written 7402, avg 0.0 halves/min, 0 tok/s
+19:55:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4331 | total OCR 0, written 7451, avg 0.0 halves/min, 0 tok/s
+19:56:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4263 | total OCR 0, written 7519, avg 0.0 halves/min, 0 tok/s
+19:57:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4183 | total OCR 0, written 7599, avg 0.0 halves/min, 0 tok/s
+19:58:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4102 | total OCR 0, written 7680, avg 0.0 halves/min, 0 tok/s
+19:59:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 4029 | total OCR 0, written 7753, avg 0.0 halves/min, 0 tok/s
+20:00:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3941 | total OCR 0, written 7841, avg 0.0 halves/min, 0 tok/s
+20:01:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3853 | total OCR 0, written 7929, avg 0.0 halves/min, 0 tok/s
+20:02:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3765 | total OCR 0, written 8017, avg 0.0 halves/min, 0 tok/s
+20:03:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3675 | total OCR 0, written 8107, avg 0.0 halves/min, 0 tok/s
+20:04:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3597 | total OCR 0, written 8185, avg 0.0 halves/min, 0 tok/s
+20:05:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3507 | total OCR 0, written 8275, avg 0.0 halves/min, 0 tok/s
+20:06:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3444 | total OCR 0, written 8338, avg 0.0 halves/min, 0 tok/s
+20:07:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3386 | total OCR 0, written 8396, avg 0.0 halves/min, 0 tok/s
+20:08:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3325 | total OCR 0, written 8457, avg 0.0 halves/min, 0 tok/s
+20:09:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3258 | total OCR 0, written 8524, avg 0.0 halves/min, 0 tok/s
+20:10:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3193 | total OCR 0, written 8589, avg 0.0 halves/min, 0 tok/s
+20:11:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3129 | total OCR 0, written 8653, avg 0.0 halves/min, 0 tok/s
+20:12:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 3064 | total OCR 0, written 8718, avg 0.0 halves/min, 0 tok/s
+20:13:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2998 | total OCR 0, written 8784, avg 0.0 halves/min, 0 tok/s
+20:14:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2933 | total OCR 0, written 8849, avg 0.0 halves/min, 0 tok/s
+20:15:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2863 | total OCR 0, written 8919, avg 0.0 halves/min, 0 tok/s
+20:16:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2794 | total OCR 0, written 8988, avg 0.0 halves/min, 0 tok/s
+20:17:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2728 | total OCR 0, written 9054, avg 0.0 halves/min, 0 tok/s
+20:18:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2669 | total OCR 0, written 9113, avg 0.0 halves/min, 0 tok/s
+20:19:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2614 | total OCR 0, written 9168, avg 0.0 halves/min, 0 tok/s
+20:20:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2559 | total OCR 0, written 9223, avg 0.0 halves/min, 0 tok/s
+20:21:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2504 | total OCR 0, written 9278, avg 0.0 halves/min, 0 tok/s
+20:22:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2449 | total OCR 0, written 9333, avg 0.0 halves/min, 0 tok/s
+20:23:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2394 | total OCR 0, written 9388, avg 0.0 halves/min, 0 tok/s
+20:24:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2339 | total OCR 0, written 9443, avg 0.0 halves/min, 0 tok/s
+20:25:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2280 | total OCR 0, written 9502, avg 0.0 halves/min, 0 tok/s
+20:26:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2225 | total OCR 0, written 9557, avg 0.0 halves/min, 0 tok/s
+20:27:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2170 | total OCR 0, written 9612, avg 0.0 halves/min, 0 tok/s
+20:28:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2118 | total OCR 0, written 9664, avg 0.0 halves/min, 0 tok/s
+20:29:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2068 | total OCR 0, written 9714, avg 0.0 halves/min, 0 tok/s
+20:30:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 2019 | total OCR 0, written 9763, avg 0.0 halves/min, 0 tok/s
+20:31:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1970 | total OCR 0, written 9812, avg 0.0 halves/min, 0 tok/s
+20:32:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1922 | total OCR 0, written 9860, avg 0.0 halves/min, 0 tok/s
+20:33:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1878 | total OCR 0, written 9904, avg 0.0 halves/min, 0 tok/s
+20:34:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1834 | total OCR 0, written 9948, avg 0.0 halves/min, 0 tok/s
+20:35:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1788 | total OCR 0, written 9994, avg 0.0 halves/min, 0 tok/s
+20:36:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1740 | total OCR 0, written 10042, avg 0.0 halves/min, 0 tok/s
+20:37:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1690 | total OCR 0, written 10092, avg 0.0 halves/min, 0 tok/s
+20:38:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1640 | total OCR 0, written 10142, avg 0.0 halves/min, 0 tok/s
+20:39:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1593 | total OCR 0, written 10189, avg 0.0 halves/min, 0 tok/s
+20:40:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1548 | total OCR 0, written 10234, avg 0.0 halves/min, 0 tok/s
+20:41:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1498 | total OCR 0, written 10284, avg 0.0 halves/min, 0 tok/s
+20:42:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1451 | total OCR 0, written 10331, avg 0.0 halves/min, 0 tok/s
+20:43:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1404 | total OCR 0, written 10378, avg 0.0 halves/min, 0 tok/s
+20:44:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1361 | total OCR 0, written 10421, avg 0.0 halves/min, 0 tok/s
+20:45:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1315 | total OCR 0, written 10467, avg 0.0 halves/min, 0 tok/s
+20:46:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1262 | total OCR 0, written 10520, avg 0.0 halves/min, 0 tok/s
+20:47:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1196 | total OCR 0, written 10586, avg 0.0 halves/min, 0 tok/s
+20:48:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 1090 | total OCR 0, written 10692, avg 0.0 halves/min, 0 tok/s
+20:49:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 980 | total OCR 0, written 10802, avg 0.0 halves/min, 0 tok/s
+20:50:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 870 | total OCR 0, written 10912, avg 0.0 halves/min, 0 tok/s
+20:51:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 776 | total OCR 0, written 11006, avg 0.0 halves/min, 0 tok/s
+20:52:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 679 | total OCR 0, written 11103, avg 0.0 halves/min, 0 tok/s
+20:53:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 579 | total OCR 0, written 11203, avg 0.0 halves/min, 0 tok/s
+20:54:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 485 | total OCR 0, written 11297, avg 0.0 halves/min, 0 tok/s
+20:55:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 386 | total OCR 0, written 11396, avg 0.0 halves/min, 0 tok/s
+20:56:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 279 | total OCR 0, written 11503, avg 0.0 halves/min, 0 tok/s
+20:57:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 176 | total OCR 0, written 11606, avg 0.0 halves/min, 0 tok/s
+20:58:50 INFO pipeline: throughput: 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 16, post queue 71 | total OCR 0, written 11711, avg 0.0 halves/min, 0 tok/s
+20:59:29 INFO pipeline: FINAL 0 halves/min (0 pages/h), 0 tok/s | OCR in flight 0, decider in flight 0, post queue 0 | total OCR 0, written 11782, avg 0.0 halves/min, 0 tok/s
+20:59:45 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/bruck-an-der-mur/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/bruck-an-der-mur/out/run_summary.json
+20:59:45 INFO pipeline:   12290 Taufbuch 11 1897-1902        halves  598 done  598 rows  3938 flagged 323 ->  27 review rows 2794 pages/h 697.7
+20:59:45 INFO pipeline:   12291 Taufbuch 12 1902-1906        halves  600 done  600 rows  4364 flagged 329 ->  25 review rows 3005 pages/h 686.5
+20:59:45 INFO pipeline:   12292 Taufbuch 13 1906-1909        halves  602 done  602 rows  4361 flagged 277 ->  19 review rows 2868 pages/h 645.7
+20:59:45 INFO pipeline:   12293 Taufbuch 14 1909-1913        halves  600 done  600 rows  4650 flagged 315 ->  11 review rows 3237 pages/h 692.6
+20:59:45 INFO pipeline:   12294 Taufbuch 15 1913-1919        halves  600 done  600 rows  4446 flagged 320 ->  16 review rows 3017 pages/h 664.3
+20:59:45 INFO pipeline:   6029-TB-16 Taufbuch 16 1919-1923   halves  586 done  586 rows  4412 flagged 269 ->   9 review rows 3201 pages/h 720.6
+20:59:45 INFO pipeline:   6029-TB-17 Taufbuch 17 1923-1927   halves  374 done  374 rows  3070 flagged 184 ->   6 review rows 1923 pages/h 630.8
+20:59:45 INFO pipeline:   13707 Trauungsbuch 7 1898-1902     halves  402 done  402 rows  4323 flagged  62 ->  18 review rows 2850 pages/h 694.8
+20:59:45 INFO pipeline:   12301 Trauungsbuch 8 1902-1908     halves  600 done  600 rows  7611 flagged 115 ->  39 review rows 5195 pages/h 668.7
+20:59:45 INFO pipeline:   12302 Trauungsbuch 9 1908-1913     halves  600 done  600 rows  5094 flagged  65 ->  10 review rows 3348 pages/h 759.4
+20:59:45 INFO pipeline:   12303 Trauungsbuch 10 1913-1919    halves  600 done  600 rows  5391 flagged  55 ->  13 review rows 3630 pages/h 789.6
+20:59:45 INFO pipeline:   12304 Trauungsbuch 11 1919-1923    halves  600 done  600 rows  4462 flagged  16 ->   5 review rows 2436 pages/h 808.5
+20:59:45 INFO pipeline:   12305 Trauungsbuch 12 1923-1926    halves  400 done  400 rows  2463 flagged  10 ->   3 review rows 1360 pages/h 836.3
+20:59:45 INFO pipeline:   12306 Trauungsbuch 13 1926-1934    halves  600 done  600 rows  4195 flagged  20 ->   5 review rows 2506 pages/h 830.3
+20:59:45 INFO pipeline:   12307 Trauungsbuch 14 1934-1938    halves  514 done  514 rows  1786 flagged  30 ->   8 review rows 1019 pages/h 752.7
+20:59:45 INFO pipeline:   12310 Sterbebuch 6 1893-1904       halves  606 done  606 rows  3746 flagged  21 ->   4 review rows 2606 pages/h 850.0
+20:59:45 INFO pipeline:   12311 Sterbebuch 7 1904-1913       halves  604 done  604 rows  3600 flagged  17 ->   4 review rows 2182 pages/h 891.9
+20:59:45 INFO pipeline:   12312 Sterbebuch 8 1913-1921       halves  608 done  608 rows  4240 flagged  15 ->   5 review rows 2392 pages/h 802.5
+20:59:45 INFO pipeline:   12313 Sterbebuch 9 1921-1929       halves  404 done  404 rows  3032 flagged   8 ->   1 review rows 1531 pages/h 728.7
+20:59:45 INFO pipeline:   12497 Sterbebuch 10 1929-1932      halves  404 done  404 rows  2305 flagged   6 ->   1 review rows  602 pages/h 1030.3
+20:59:45 INFO pipeline:   12315 Sterbebuch 11 1932-1937      halves  600 done  600 rows  2791 flagged   4 ->   1 review rows 1006 pages/h 1036.0
+20:59:45 INFO pipeline:   12314 Sterbebuch 12 1937-1938      halves  280 done  280 rows  1118 flagged   5 ->   2 review rows  392 pages/h 1076.8
+20:59:46 INFO pipeline: [12290] 12290 Taufbuch 11 1897-1902: 300 images in manifest, 0 halves listed, 300 missing
+20:59:47 INFO pipeline: [12291] 12291 Taufbuch 12 1902-1906: 301 images in manifest, 0 halves listed, 301 missing
+20:59:48 INFO pipeline: [12292] 12292 Taufbuch 13 1906-1909: 302 images in manifest, 0 halves listed, 302 missing
+20:59:49 INFO pipeline: [12293] 12293 Taufbuch 14 1909-1913: 301 images in manifest, 0 halves listed, 301 missing
+20:59:50 INFO pipeline: [12294] 12294 Taufbuch 15 1913-1919: 301 images in manifest, 0 halves listed, 301 missing
+20:59:50 INFO pipeline: [6029-TB-16] 6029-TB-16 Taufbuch 16 1919-1923: 294 images in manifest, 0 halves listed, 294 missing
+20:59:51 INFO pipeline: [6029-TB-17] 6029-TB-17 Taufbuch 17 1923-1927: 188 images in manifest, 0 halves listed, 188 missing
+20:59:51 INFO pipeline: [13707] 13707 Trauungsbuch 7 1898-1902: 202 images in manifest, 0 halves listed, 202 missing
+20:59:52 INFO pipeline: [12301] 12301 Trauungsbuch 8 1902-1908: 301 images in manifest, 0 halves listed, 301 missing
+20:59:53 INFO pipeline: [12302] 12302 Trauungsbuch 9 1908-1913: 301 images in manifest, 0 halves listed, 301 missing
+20:59:53 INFO pipeline: [12303] 12303 Trauungsbuch 10 1913-1919: 301 images in manifest, 0 halves listed, 301 missing
+20:59:54 INFO pipeline: [12304] 12304 Trauungsbuch 11 1919-1923: 301 images in manifest, 0 halves listed, 301 missing
+20:59:54 INFO pipeline: [12305] 12305 Trauungsbuch 12 1923-1926: 201 images in manifest, 0 halves listed, 201 missing
+20:59:55 INFO pipeline: [12306] 12306 Trauungsbuch 13 1926-1934: 301 images in manifest, 0 halves listed, 301 missing
+20:59:56 INFO pipeline: [12307] 12307 Trauungsbuch 14 1934-1938: 258 images in manifest, 0 halves listed, 258 missing
+20:59:56 INFO pipeline: [12310] 12310 Sterbebuch 6 1893-1904: 304 images in manifest, 0 halves listed, 304 missing
+20:59:57 INFO pipeline: [12311] 12311 Sterbebuch 7 1904-1913: 303 images in manifest, 0 halves listed, 303 missing
+20:59:58 INFO pipeline: [12312] 12312 Sterbebuch 8 1913-1921: 305 images in manifest, 0 halves listed, 305 missing
+20:59:58 INFO pipeline: [12313] 12313 Sterbebuch 9 1921-1929: 203 images in manifest, 0 halves listed, 203 missing
+20:59:59 INFO pipeline: [12497] 12497 Sterbebuch 10 1929-1932: 203 images in manifest, 0 halves listed, 203 missing
+20:59:59 INFO pipeline: [12315] 12315 Sterbebuch 11 1932-1937: 301 images in manifest, 0 halves listed, 301 missing
+21:00:00 INFO pipeline: [12314] 12314 Sterbebuch 12 1937-1938: 141 images in manifest, 0 halves listed, 141 missing
+21:00:00 INFO pipeline: [12786] 12786 Taufindex 1864-1938: 0 images in manifest, 0 halves listed, 0 missing
+21:00:00 INFO pipeline: [8827] 8827 Trauungsindex 1795-1905: 0 images in manifest, 0 halves listed, 0 missing
+21:00:00 INFO pipeline: [12308] 12308 Trauungsindex 1906-1938: 0 images in manifest, 0 halves listed, 0 missing
+21:00:00 INFO pipeline: [12787] 12787 Sterbeindex 1864-1938: 0 images in manifest, 0 halves listed, 0 missing
+21:00:15 INFO pipeline: review workbook: /mnt/matricula/graz-seckau/bruck-an-der-mur/out/review/review_list_consolidated.xlsx | summary: /mnt/matricula/graz-seckau/bruck-an-der-mur/out/run_summary.json
+21:00:15 INFO pipeline:   12290 Taufbuch 11 1897-1902        halves  598 done  598 rows  3938 flagged 323 ->  27 review rows 2794 pages/h 697.7
+21:00:15 INFO pipeline:   12291 Taufbuch 12 1902-1906        halves  600 done  600 rows  4364 flagged 329 ->  25 review rows 3005 pages/h 686.5
+21:00:15 INFO pipeline:   12292 Taufbuch 13 1906-1909        halves  602 done  602 rows  4361 flagged 277 ->  19 review rows 2868 pages/h 645.7
+21:00:15 INFO pipeline:   12293 Taufbuch 14 1909-1913        halves  600 done  600 rows  4650 flagged 315 ->  11 review rows 3237 pages/h 692.6
+21:00:15 INFO pipeline:   12294 Taufbuch 15 1913-1919        halves  600 done  600 rows  4446 flagged 320 ->  16 review rows 3017 pages/h 664.3
+21:00:15 INFO pipeline:   6029-TB-16 Taufbuch 16 1919-1923   halves  586 done  586 rows  4412 flagged 269 ->   9 review rows 3201 pages/h 720.6
+21:00:15 INFO pipeline:   6029-TB-17 Taufbuch 17 1923-1927   halves  374 done  374 rows  3070 flagged 184 ->   6 review rows 1923 pages/h 630.8
+21:00:15 INFO pipeline:   13707 Trauungsbuch 7 1898-1902     halves  402 done  402 rows  4323 flagged  62 ->  18 review rows 2850 pages/h 694.8
+21:00:15 INFO pipeline:   12301 Trauungsbuch 8 1902-1908     halves  600 done  600 rows  7611 flagged 115 ->  39 review rows 5195 pages/h 668.7
+21:00:15 INFO pipeline:   12302 Trauungsbuch 9 1908-1913     halves  600 done  600 rows  5094 flagged  65 ->  10 review rows 3348 pages/h 759.4
+21:00:15 INFO pipeline:   12303 Trauungsbuch 10 1913-1919    halves  600 done  600 rows  5391 flagged  55 ->  13 review rows 3630 pages/h 789.6
+21:00:15 INFO pipeline:   12304 Trauungsbuch 11 1919-1923    halves  600 done  600 rows  4462 flagged  16 ->   5 review rows 2436 pages/h 808.5
+21:00:15 INFO pipeline:   12305 Trauungsbuch 12 1923-1926    halves  400 done  400 rows  2463 flagged  10 ->   3 review rows 1360 pages/h 836.3
+21:00:15 INFO pipeline:   12306 Trauungsbuch 13 1926-1934    halves  600 done  600 rows  4195 flagged  20 ->   5 review rows 2506 pages/h 830.3
+21:00:15 INFO pipeline:   12307 Trauungsbuch 14 1934-1938    halves  514 done  514 rows  1786 flagged  30 ->   8 review rows 1019 pages/h 752.7
+21:00:15 INFO pipeline:   12310 Sterbebuch 6 1893-1904       halves  606 done  606 rows  3746 flagged  21 ->   4 review rows 2606 pages/h 850.0
+21:00:15 INFO pipeline:   12311 Sterbebuch 7 1904-1913       halves  604 done  604 rows  3600 flagged  17 ->   4 review rows 2182 pages/h 891.9
+21:00:15 INFO pipeline:   12312 Sterbebuch 8 1913-1921       halves  608 done  608 rows  4240 flagged  15 ->   5 review rows 2392 pages/h 802.5
+21:00:15 INFO pipeline:   12313 Sterbebuch 9 1921-1929       halves  404 done  404 rows  3032 flagged   8 ->   1 review rows 1531 pages/h 728.7
+21:00:15 INFO pipeline:   12497 Sterbebuch 10 1929-1932      halves  404 done  404 rows  2305 flagged   6 ->   1 review rows  602 pages/h 1030.3
+21:00:15 INFO pipeline:   12315 Sterbebuch 11 1932-1937      halves  600 done  600 rows  2791 flagged   4 ->   1 review rows 1006 pages/h 1036.0
+21:00:15 INFO pipeline:   12314 Sterbebuch 12 1937-1938      halves  280 done  280 rows  1118 flagged   5 ->   2 review rows  392 pages/h 1076.8

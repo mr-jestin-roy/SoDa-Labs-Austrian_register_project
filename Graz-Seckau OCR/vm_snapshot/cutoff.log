@@ -1,0 +1,23 @@
+2026-12-01 13:44:06 waiting until 2026-12-02 00:00 UTC (615 min)
+2026-12-01 13:48:25 waiting until 2026-12-01 17:00 UTC (191 min)
+2026-12-01 13:50:35 waiting until 2026-12-01 16:15 UTC (144 min)
+2026-12-01 16:15:00 cutoff: stopping OCR
+2026-12-01 16:15:06 GPU 0 MiB; starting 4 deciders at 16384 tokens
+GPU after stop: 0 MiB
+GPU with 4 idle copies: 36840 MiB
+gs_decide started with 4 copies: http://127.0.0.1:8020,http://127.0.0.1:8021,http://127.0.0.1:8022,http://127.0.0.1:8023
+2026-12-01 21:00:51 decide finished; running surnames
+== frohnleiten 21:00:51
+21:02:05 INFO surnames_v2: prepared 25767 surname readings from 3926 halves in 71s
+lexicon: 23856 entries, 13969 forms in 0.18s
+scored 13969 distinct forms with 16 workers in 48.27s (289.4 forms/s)
+per-book CSVs: [('frohnleiten_12105_surnames.csv', 4082), ('frohnleiten_12119_surnames.csv', 6248), ('frohnleiten_6074-TB-08_surnames.csv', 2856), ('frohnleiten_12207_surnames.csv', 1845), ('frohnleiten_12210_surnames.csv', 2908), ('frohnleiten_12213_surnames.csv', 1732), ('frohnleiten_12215_surnames.csv', 1825), ('frohnleiten_12228_surnames.csv', 2673), ('frohnleiten_12229_surnames.csv', 1598)] in 0.3s
+{
+== bruck-an-der-mur 21:03:24
+21:05:42 INFO surnames_v2: prepared 49162 surname readings from 11782 halves in 135s
+lexicon: 44984 entries, 24679 forms in 0.35s
+scored 24679 distinct forms with 16 workers in 86.98s (283.7 forms/s)
+per-book CSVs: [('bruck-an-der-mur_12290_surnames.csv', 3704), ('bruck-an-der-mur_12291_surnames.csv', 3912), ('bruck-an-der-mur_12292_surnames.csv', 3842), ('bruck-an-der-mur_12293_surnames.csv', 3997), ('bruck-an-der-mur_12294_surnames.csv', 3612), ('bruck-an-der-mur_6029-TB-16_surnames.csv', 3784), ('bruck-an-der-mur_6029-TB-17_surnames.csv', 2232), ('bruck-an-der-mur_13707_surnames.csv', 1597), ('bruck-an-der-mur_12301_surnames.csv', 2606), ('bruck-an-der-mur_12302_surnames.csv', 2451), ('bruck-an-der-mur_12303_surnames.csv', 2227), ('bruck-an-der-mur_12304_surnames.csv', 1485), ('bruck-an-der-mur_12305_surnames.csv', 1076), ('bruck-an-der-mur_12306_surnames.csv', 2047), ('bruck-an-der-mur_12307_surnames.csv', 780), ('bruck-an-der-mur_12310_surnames.csv', 2164), ('bruck-an-der-mur_12311_surnames.csv', 2122), ('bruck-an-der-mur_12312_surnames.csv', 2805), ('bruck-an-der-mur_12313_surnames.csv', 1856), ('bruck-an-der-mur_12497_surnames.csv', 149), ('bruck-an-der-mur_12315_surnames.csv', 515), ('bruck-an-der-mur_12314_surnames.csv', 199)] in 0.52s
+{
+RING1B SURNAMES DONE 21:08:25
+2026-12-01 21:08:25 all done

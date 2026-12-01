@@ -1,6 +1,6 @@
 # Austrian parish registers 1900–1938: Excel outputs
 
-OCR and surname-suggestion outputs for four parishes of the Diocese of Graz-Seckau (Styria), from the Matricula scans. Pernegg includes its index books; the three neighbouring parishes cover their main (non-index) registers only.
+OCR and surname-suggestion outputs for six parishes of the Diocese of Graz-Seckau (Styria), from the Matricula scans: Pernegg and its five neighbours (Ring 1). Pernegg includes its index books; the neighbouring parishes cover their main (non-index) registers only.
 
 | Parish | Books | Half-pages | Spread Excel files (aligned / total) | Surnames read | Attested | Possible misreads | New / rare |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -8,9 +8,13 @@ OCR and surname-suggestion outputs for four parishes of the Diocese of Graz-Seck
 | Breitenau | 6 | 2,420 | 970 / 1,204 | 13,899 | 8,930 | 522 | 4,447 |
 | St. Dionysen-Oberaich | 4 | 948 | 303 / 470 | 3,543 | 2,096 | 111 | 1,336 |
 | Roethelstein | 4 | 482 | 187 / 237 | 1,993 | 1,089 | 61 | 843 |
-| **Total** | **23** | **6,909** | **2,573 / 3,431** | **49,938** | **30,977** | **3,508** | **15,453** |
+| Frohnleiten | 9 | 3,926 | 1,606 / 1,954 | 25,767 | 15,368 | 989 | 9,410 |
+| Bruck an der Mur | 22 | 11,782 | 5,258 / 5,869 | 49,162 | 30,559 | 2,036 | 16,567 |
+| **Total** | **54** | **22,617** | **9,437 / 11,254** | **124,867** | **76,904** | **6,533** | **41,430** |
 
 Page 269 ("Seite 264 (K)") of Pernegg book 12276 is missing on Matricula itself.
+
+**OCR only (no decision, surnames or spread Excel yet):** `semriach/`, `tragoess/`, `uebelbach/` hold the raw OCR HTML from the last hours of the Nectar reservation (ended 2 Dec 2026), before the GPU switched to finishing Ring 1.
 
 ## What is in each parish folder
 

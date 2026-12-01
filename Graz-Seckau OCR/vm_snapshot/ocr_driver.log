@@ -13,3 +13,761 @@
 2026-11-30 12:47:57 INFO driver: finished st-dionysen-oberaich books ['18659', '18657'] in 9.4 min (exit 0)
 2026-11-30 12:47:59 INFO driver: books: 45 total, 8 OCR'd, 4 downloaded and to do, 33 still downloading/queued, 0 failed or not scheduled
 2026-11-30 12:47:59 INFO driver: run breitenau books ['12877', '12878', '8788', '8791']
+2026-11-30 15:37:24 INFO driver: parishes ['frohnleiten', 'bruck-an-der-mur'] | non-index-only True | concurrency 28 | penalties 1.05 / 1.08
+2026-11-30 15:37:24 INFO driver: books: 31 total, 0 OCR'd, 19 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-11-30 15:37:24 INFO driver: run frohnleiten books ['12105', '12119', '6074-TB-08', '12207', '12210', '12213', '12215', '12228', '12229']
+2026-11-30 18:08:14 INFO driver: finished frohnleiten books ['12105', '12119', '6074-TB-08', '12207', '12210', '12213', '12215', '12228', '12229'] in 150.8 min (exit 0)
+2026-11-30 18:08:15 INFO driver: books: 31 total, 9 OCR'd, 22 downloaded and to do, 0 still downloading/queued, 0 failed or not scheduled
+2026-11-30 18:08:15 INFO driver: run bruck-an-der-mur books ['12290', '12291', '12292', '12293', '12294', '6029-TB-16', '6029-TB-17', '13707', '12301', '12302', '12303', '12304', '12305', '12306', '12307', '12310', '12311', '12312', '12313', '12497', '12315', '12314']
+2026-12-01 00:57:48 INFO driver: finished bruck-an-der-mur books ['12290', '12291', '12292', '12293', '12294', '6029-TB-16', '6029-TB-17', '13707', '12301', '12302', '12303', '12304', '12305', '12306', '12307', '12310', '12311', '12312', '12313', '12497', '12315', '12314'] in 409.6 min (exit 0)
+2026-12-01 00:57:49 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 00:57:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 0 min)
+2026-12-01 00:59:50 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 00:59:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 2 min)
+2026-12-01 01:01:50 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:01:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 4 min)
+2026-12-01 01:03:51 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:03:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 6 min)
+2026-12-01 01:05:51 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:05:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 8 min)
+2026-12-01 01:07:52 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:07:52 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 10 min)
+2026-12-01 01:09:53 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:09:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 12 min)
+2026-12-01 01:11:53 INFO driver: books: 31 total, 24 OCR'd, 0 downloaded and to do, 7 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:11:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 14 min)
+2026-12-01 01:13:54 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:13:54 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 16 min)
+2026-12-01 01:15:55 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:15:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 18 min)
+2026-12-01 01:17:55 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:17:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 20 min)
+2026-12-01 01:19:56 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:19:56 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 22 min)
+2026-12-01 01:21:57 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:21:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 24 min)
+2026-12-01 01:23:57 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:23:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 26 min)
+2026-12-01 01:25:58 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:25:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 28 min)
+2026-12-01 01:27:58 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:27:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 30 min)
+2026-12-01 01:29:59 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:29:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 32 min)
+2026-12-01 01:32:00 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:32:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 34 min)
+2026-12-01 01:34:00 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:34:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 36 min)
+2026-12-01 01:36:01 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:36:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 38 min)
+2026-12-01 01:38:02 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:38:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 40 min)
+2026-12-01 01:40:02 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:40:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 42 min)
+2026-12-01 01:42:03 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:42:03 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 44 min)
+2026-12-01 01:44:04 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:44:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 46 min)
+2026-12-01 01:46:04 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:46:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 48 min)
+2026-12-01 01:48:05 INFO driver: books: 31 total, 23 OCR'd, 0 downloaded and to do, 8 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:48:05 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 50 min)
+2026-12-01 01:50:06 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:50:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 52 min)
+2026-12-01 01:52:06 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:52:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 54 min)
+2026-12-01 01:54:07 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:54:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 56 min)
+2026-12-01 01:56:07 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:56:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 58 min)
+2026-12-01 01:58:08 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 01:58:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 60 min)
+2026-12-01 02:00:09 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:00:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 62 min)
+2026-12-01 02:02:09 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:02:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 64 min)
+2026-12-01 02:04:10 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:04:10 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 66 min)
+2026-12-01 02:06:11 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:06:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 68 min)
+2026-12-01 02:08:11 INFO driver: books: 31 total, 22 OCR'd, 0 downloaded and to do, 9 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:08:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 70 min)
+2026-12-01 02:10:12 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:10:12 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 72 min)
+2026-12-01 02:12:13 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:12:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 74 min)
+2026-12-01 02:14:13 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:14:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 76 min)
+2026-12-01 02:16:14 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:16:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 78 min)
+2026-12-01 02:18:14 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:18:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 80 min)
+2026-12-01 02:20:15 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:20:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 82 min)
+2026-12-01 02:22:16 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:22:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 84 min)
+2026-12-01 02:24:16 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:24:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 86 min)
+2026-12-01 02:26:17 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:26:17 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 88 min)
+2026-12-01 02:28:18 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:28:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 90 min)
+2026-12-01 02:30:18 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:30:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 92 min)
+2026-12-01 02:32:19 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:32:19 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 94 min)
+2026-12-01 02:34:20 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:34:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 97 min)
+2026-12-01 02:36:20 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:36:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 99 min)
+2026-12-01 02:38:21 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:38:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 101 min)
+2026-12-01 02:40:21 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:40:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 103 min)
+2026-12-01 02:42:22 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:42:22 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 105 min)
+2026-12-01 02:44:23 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:44:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 107 min)
+2026-12-01 02:46:23 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:46:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 109 min)
+2026-12-01 02:48:24 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:48:24 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 111 min)
+2026-12-01 02:50:25 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:50:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 113 min)
+2026-12-01 02:52:25 INFO driver: books: 31 total, 21 OCR'd, 0 downloaded and to do, 10 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:52:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 115 min)
+2026-12-01 02:54:26 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:54:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 117 min)
+2026-12-01 02:56:27 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:56:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 119 min)
+2026-12-01 02:58:27 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 02:58:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 121 min)
+2026-12-01 03:00:28 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:00:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 123 min)
+2026-12-01 03:02:28 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:02:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 125 min)
+2026-12-01 03:04:29 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:04:29 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 127 min)
+2026-12-01 03:06:30 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:06:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 129 min)
+2026-12-01 03:08:30 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:08:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 131 min)
+2026-12-01 03:10:31 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:10:31 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 133 min)
+2026-12-01 03:12:32 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:12:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 135 min)
+2026-12-01 03:14:32 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:14:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 137 min)
+2026-12-01 03:16:33 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:16:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 139 min)
+2026-12-01 03:18:33 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:18:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 141 min)
+2026-12-01 03:20:34 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:20:34 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 143 min)
+2026-12-01 03:22:35 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:22:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 145 min)
+2026-12-01 03:24:35 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:24:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 147 min)
+2026-12-01 03:26:36 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:26:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 149 min)
+2026-12-01 03:28:37 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:28:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 151 min)
+2026-12-01 03:30:37 INFO driver: books: 31 total, 20 OCR'd, 0 downloaded and to do, 11 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:30:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 153 min)
+2026-12-01 03:32:38 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:32:38 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 155 min)
+2026-12-01 03:34:39 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:34:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 157 min)
+2026-12-01 03:36:39 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:36:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 159 min)
+2026-12-01 03:38:40 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:38:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 161 min)
+2026-12-01 03:40:40 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:40:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 163 min)
+2026-12-01 03:42:41 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:42:41 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 165 min)
+2026-12-01 03:44:42 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:44:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 167 min)
+2026-12-01 03:46:42 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:46:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 169 min)
+2026-12-01 03:48:43 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:48:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 171 min)
+2026-12-01 03:50:44 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:50:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 173 min)
+2026-12-01 03:52:44 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:52:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 175 min)
+2026-12-01 03:54:45 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:54:45 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 177 min)
+2026-12-01 03:56:46 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:56:46 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 179 min)
+2026-12-01 03:58:46 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 03:58:46 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 181 min)
+2026-12-01 04:00:47 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:00:47 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 183 min)
+2026-12-01 04:02:48 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:02:48 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 185 min)
+2026-12-01 04:04:48 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:04:48 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 187 min)
+2026-12-01 04:06:49 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:06:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 189 min)
+2026-12-01 04:08:49 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:08:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 191 min)
+2026-12-01 04:10:50 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:10:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 193 min)
+2026-12-01 04:12:51 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:12:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 195 min)
+2026-12-01 04:14:51 INFO driver: books: 31 total, 19 OCR'd, 0 downloaded and to do, 12 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:14:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 197 min)
+2026-12-01 04:16:52 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:16:52 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 199 min)
+2026-12-01 04:18:53 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:18:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 201 min)
+2026-12-01 04:20:53 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:20:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 203 min)
+2026-12-01 04:22:54 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:22:54 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 205 min)
+2026-12-01 04:24:55 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:24:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 207 min)
+2026-12-01 04:26:55 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:26:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 209 min)
+2026-12-01 04:28:56 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:28:56 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 211 min)
+2026-12-01 04:30:57 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:30:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 213 min)
+2026-12-01 04:32:57 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:32:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 215 min)
+2026-12-01 04:34:58 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:34:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 217 min)
+2026-12-01 04:36:59 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:36:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 219 min)
+2026-12-01 04:38:59 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:38:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 221 min)
+2026-12-01 04:41:00 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:41:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 223 min)
+2026-12-01 04:43:01 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:43:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 225 min)
+2026-12-01 04:45:01 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:45:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 227 min)
+2026-12-01 04:47:02 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:47:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 229 min)
+2026-12-01 04:49:03 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:49:03 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 231 min)
+2026-12-01 04:51:03 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:51:03 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 233 min)
+2026-12-01 04:53:04 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:53:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 235 min)
+2026-12-01 04:55:04 INFO driver: books: 31 total, 18 OCR'd, 0 downloaded and to do, 13 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:55:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 237 min)
+2026-12-01 04:57:05 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:57:05 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 239 min)
+2026-12-01 04:59:06 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 04:59:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 241 min)
+2026-12-01 05:01:06 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:01:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 243 min)
+2026-12-01 05:03:07 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:03:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 245 min)
+2026-12-01 05:05:08 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:05:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 247 min)
+2026-12-01 05:07:08 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:07:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 249 min)
+2026-12-01 05:09:09 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:09:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 251 min)
+2026-12-01 05:11:09 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:11:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 253 min)
+2026-12-01 05:13:10 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:13:10 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 255 min)
+2026-12-01 05:15:11 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:15:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 257 min)
+2026-12-01 05:17:11 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:17:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 259 min)
+2026-12-01 05:19:12 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:19:12 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 261 min)
+2026-12-01 05:21:13 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:21:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 263 min)
+2026-12-01 05:23:13 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:23:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 265 min)
+2026-12-01 05:25:14 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:25:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 267 min)
+2026-12-01 05:27:15 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:27:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 269 min)
+2026-12-01 05:29:15 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:29:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 271 min)
+2026-12-01 05:31:16 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:31:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 273 min)
+2026-12-01 05:33:16 INFO driver: books: 31 total, 17 OCR'd, 0 downloaded and to do, 14 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:33:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 275 min)
+2026-12-01 05:35:17 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:35:17 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 277 min)
+2026-12-01 05:37:18 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:37:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 279 min)
+2026-12-01 05:39:18 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:39:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 281 min)
+2026-12-01 05:41:19 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:41:19 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 284 min)
+2026-12-01 05:43:20 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:43:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 286 min)
+2026-12-01 05:45:20 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:45:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 288 min)
+2026-12-01 05:47:21 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:47:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 290 min)
+2026-12-01 05:49:22 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:49:22 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 292 min)
+2026-12-01 05:51:22 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:51:22 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 294 min)
+2026-12-01 05:53:23 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:53:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 296 min)
+2026-12-01 05:55:23 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:55:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 298 min)
+2026-12-01 05:57:24 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:57:24 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 300 min)
+2026-12-01 05:59:25 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 05:59:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 302 min)
+2026-12-01 06:01:25 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:01:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 304 min)
+2026-12-01 06:03:26 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:03:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 306 min)
+2026-12-01 06:05:27 INFO driver: books: 31 total, 16 OCR'd, 0 downloaded and to do, 15 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:05:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 308 min)
+2026-12-01 06:07:27 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:07:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 310 min)
+2026-12-01 06:09:28 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:09:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 312 min)
+2026-12-01 06:11:29 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:11:29 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 314 min)
+2026-12-01 06:13:29 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:13:29 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 316 min)
+2026-12-01 06:15:30 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:15:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 318 min)
+2026-12-01 06:17:30 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:17:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 320 min)
+2026-12-01 06:19:31 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:19:31 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 322 min)
+2026-12-01 06:21:32 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:21:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 324 min)
+2026-12-01 06:23:32 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:23:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 326 min)
+2026-12-01 06:25:33 INFO driver: books: 31 total, 15 OCR'd, 0 downloaded and to do, 16 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:25:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 328 min)
+2026-12-01 06:27:34 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:27:34 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 330 min)
+2026-12-01 06:29:34 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:29:34 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 332 min)
+2026-12-01 06:31:35 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:31:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 334 min)
+2026-12-01 06:33:36 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:33:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 336 min)
+2026-12-01 06:35:36 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:35:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 338 min)
+2026-12-01 06:37:37 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:37:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 340 min)
+2026-12-01 06:39:37 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:39:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 342 min)
+2026-12-01 06:41:38 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:41:38 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 344 min)
+2026-12-01 06:43:39 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:43:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 346 min)
+2026-12-01 06:45:39 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:45:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 348 min)
+2026-12-01 06:47:40 INFO driver: books: 31 total, 14 OCR'd, 0 downloaded and to do, 17 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:47:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 350 min)
+2026-12-01 06:49:41 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:49:41 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 352 min)
+2026-12-01 06:51:41 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:51:41 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 354 min)
+2026-12-01 06:53:42 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:53:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 356 min)
+2026-12-01 06:55:43 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:55:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 358 min)
+2026-12-01 06:57:43 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:57:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 360 min)
+2026-12-01 06:59:44 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 06:59:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 362 min)
+2026-12-01 07:01:44 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:01:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 364 min)
+2026-12-01 07:03:45 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:03:45 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 366 min)
+2026-12-01 07:05:46 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:05:46 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 368 min)
+2026-12-01 07:07:46 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:07:46 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 370 min)
+2026-12-01 07:09:47 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:09:47 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 372 min)
+2026-12-01 07:11:48 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:11:48 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 374 min)
+2026-12-01 07:13:48 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:13:48 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 376 min)
+2026-12-01 07:15:49 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:15:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 378 min)
+2026-12-01 07:17:50 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:17:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 380 min)
+2026-12-01 07:19:50 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:19:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 382 min)
+2026-12-01 07:21:51 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:21:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 384 min)
+2026-12-01 07:23:51 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:23:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 386 min)
+2026-12-01 07:25:52 INFO driver: books: 31 total, 13 OCR'd, 0 downloaded and to do, 18 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:25:52 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 388 min)
+2026-12-01 07:27:53 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:27:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 390 min)
+2026-12-01 07:29:53 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:29:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 392 min)
+2026-12-01 07:31:54 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:31:54 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 394 min)
+2026-12-01 07:33:55 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:33:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 396 min)
+2026-12-01 07:35:55 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:35:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 398 min)
+2026-12-01 07:37:56 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:37:56 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 400 min)
+2026-12-01 07:39:57 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:39:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 402 min)
+2026-12-01 07:41:57 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:41:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 404 min)
+2026-12-01 07:43:58 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:43:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 406 min)
+2026-12-01 07:45:58 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:45:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 408 min)
+2026-12-01 07:47:59 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:47:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 410 min)
+2026-12-01 07:50:00 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:50:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 412 min)
+2026-12-01 07:52:00 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:52:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 414 min)
+2026-12-01 07:54:01 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:54:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 416 min)
+2026-12-01 07:56:02 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:56:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 418 min)
+2026-12-01 07:58:02 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 07:58:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 420 min)
+2026-12-01 08:00:03 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:00:03 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 422 min)
+2026-12-01 08:02:04 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:02:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 424 min)
+2026-12-01 08:04:04 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:04:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 426 min)
+2026-12-01 08:06:05 INFO driver: books: 31 total, 12 OCR'd, 0 downloaded and to do, 19 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:06:05 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 428 min)
+2026-12-01 08:08:05 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:08:05 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 430 min)
+2026-12-01 08:10:06 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:10:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 432 min)
+2026-12-01 08:12:07 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:12:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 434 min)
+2026-12-01 08:14:07 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:14:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 436 min)
+2026-12-01 08:16:08 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:16:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 438 min)
+2026-12-01 08:18:09 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:18:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 440 min)
+2026-12-01 08:20:09 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:20:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 442 min)
+2026-12-01 08:22:10 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:22:10 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 444 min)
+2026-12-01 08:24:10 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:24:10 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 446 min)
+2026-12-01 08:26:11 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:26:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 448 min)
+2026-12-01 08:28:12 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:28:12 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 450 min)
+2026-12-01 08:30:12 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:30:12 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 452 min)
+2026-12-01 08:32:13 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:32:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 454 min)
+2026-12-01 08:34:14 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:34:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 456 min)
+2026-12-01 08:36:14 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:36:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 458 min)
+2026-12-01 08:38:15 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:38:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 460 min)
+2026-12-01 08:40:16 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:40:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 462 min)
+2026-12-01 08:42:16 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:42:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 464 min)
+2026-12-01 08:44:17 INFO driver: books: 31 total, 11 OCR'd, 0 downloaded and to do, 20 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:44:17 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 466 min)
+2026-12-01 08:46:17 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:46:17 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 468 min)
+2026-12-01 08:48:18 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:48:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 470 min)
+2026-12-01 08:50:19 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:50:19 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 472 min)
+2026-12-01 08:52:19 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:52:19 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 475 min)
+2026-12-01 08:54:20 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:54:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 477 min)
+2026-12-01 08:56:21 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:56:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 479 min)
+2026-12-01 08:58:21 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 08:58:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 481 min)
+2026-12-01 09:00:22 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:00:22 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 483 min)
+2026-12-01 09:02:23 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:02:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 485 min)
+2026-12-01 09:04:23 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:04:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 487 min)
+2026-12-01 09:06:24 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:06:24 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 489 min)
+2026-12-01 09:08:24 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:08:24 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 491 min)
+2026-12-01 09:10:25 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:10:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 493 min)
+2026-12-01 09:12:26 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:12:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 495 min)
+2026-12-01 09:14:26 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:14:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 497 min)
+2026-12-01 09:16:27 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:16:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 499 min)
+2026-12-01 09:18:28 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:18:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 501 min)
+2026-12-01 09:20:28 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:20:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 503 min)
+2026-12-01 09:22:29 INFO driver: books: 31 total, 10 OCR'd, 0 downloaded and to do, 21 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:22:29 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 505 min)
+2026-12-01 09:24:30 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:24:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 507 min)
+2026-12-01 09:26:30 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:26:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 509 min)
+2026-12-01 09:28:31 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:28:31 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 511 min)
+2026-12-01 09:30:31 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:30:31 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 513 min)
+2026-12-01 09:32:32 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:32:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 515 min)
+2026-12-01 09:34:33 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:34:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 517 min)
+2026-12-01 09:36:33 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:36:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 519 min)
+2026-12-01 09:38:34 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:38:34 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 521 min)
+2026-12-01 09:40:35 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:40:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 523 min)
+2026-12-01 09:42:35 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:42:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 525 min)
+2026-12-01 09:44:36 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:44:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 527 min)
+2026-12-01 09:46:36 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:46:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 529 min)
+2026-12-01 09:48:37 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:48:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 531 min)
+2026-12-01 09:50:38 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:50:38 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 533 min)
+2026-12-01 09:52:38 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:52:38 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 535 min)
+2026-12-01 09:54:39 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:54:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 537 min)
+2026-12-01 09:56:40 INFO driver: books: 31 total, 9 OCR'd, 0 downloaded and to do, 22 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:56:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 539 min)
+2026-12-01 09:58:40 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 09:58:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 541 min)
+2026-12-01 10:00:41 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:00:41 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 543 min)
+2026-12-01 10:02:42 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:02:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 545 min)
+2026-12-01 10:04:42 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:04:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 547 min)
+2026-12-01 10:06:43 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:06:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 549 min)
+2026-12-01 10:08:43 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:08:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 551 min)
+2026-12-01 10:10:44 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:10:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 553 min)
+2026-12-01 10:12:45 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:12:45 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 555 min)
+2026-12-01 10:14:45 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:14:45 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 557 min)
+2026-12-01 10:16:46 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:16:46 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 559 min)
+2026-12-01 10:18:47 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:18:47 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 561 min)
+2026-12-01 10:20:47 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:20:47 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 563 min)
+2026-12-01 10:22:48 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:22:48 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 565 min)
+2026-12-01 10:24:49 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:24:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 567 min)
+2026-12-01 10:26:49 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:26:49 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 569 min)
+2026-12-01 10:28:50 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:28:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 571 min)
+2026-12-01 10:30:50 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:30:50 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 573 min)
+2026-12-01 10:32:51 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:32:51 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 575 min)
+2026-12-01 10:34:52 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:34:52 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 577 min)
+2026-12-01 10:36:52 INFO driver: books: 31 total, 8 OCR'd, 0 downloaded and to do, 23 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:36:52 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 579 min)
+2026-12-01 10:38:53 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:38:53 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 581 min)
+2026-12-01 10:40:54 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:40:54 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 583 min)
+2026-12-01 10:42:54 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:42:54 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 585 min)
+2026-12-01 10:44:55 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:44:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 587 min)
+2026-12-01 10:46:55 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:46:55 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 589 min)
+2026-12-01 10:48:56 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:48:56 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 591 min)
+2026-12-01 10:50:57 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:50:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 593 min)
+2026-12-01 10:52:57 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:52:57 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 595 min)
+2026-12-01 10:54:58 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:54:58 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 597 min)
+2026-12-01 10:56:59 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:56:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 599 min)
+2026-12-01 10:58:59 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 10:58:59 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 601 min)
+2026-12-01 11:01:00 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:01:00 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 603 min)
+2026-12-01 11:03:01 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:03:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 605 min)
+2026-12-01 11:05:01 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:05:01 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 607 min)
+2026-12-01 11:07:02 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:07:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 609 min)
+2026-12-01 11:09:02 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:09:02 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 611 min)
+2026-12-01 11:11:03 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:11:03 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 613 min)
+2026-12-01 11:13:04 INFO driver: books: 31 total, 7 OCR'd, 0 downloaded and to do, 24 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:13:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 615 min)
+2026-12-01 11:15:04 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:15:04 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 617 min)
+2026-12-01 11:17:05 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:17:05 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 619 min)
+2026-12-01 11:19:06 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:19:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 621 min)
+2026-12-01 11:21:06 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:21:06 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 623 min)
+2026-12-01 11:23:07 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:23:07 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 625 min)
+2026-12-01 11:25:08 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:25:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 627 min)
+2026-12-01 11:27:08 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:27:08 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 629 min)
+2026-12-01 11:29:09 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:29:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 631 min)
+2026-12-01 11:31:09 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:31:09 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 633 min)
+2026-12-01 11:33:10 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:33:10 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 635 min)
+2026-12-01 11:35:11 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:35:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 637 min)
+2026-12-01 11:37:11 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:37:11 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 639 min)
+2026-12-01 11:39:12 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:39:12 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 641 min)
+2026-12-01 11:41:13 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:41:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 643 min)
+2026-12-01 11:43:13 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:43:13 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 645 min)
+2026-12-01 11:45:14 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:45:14 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 647 min)
+2026-12-01 11:47:15 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:47:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 649 min)
+2026-12-01 11:49:15 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:49:15 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 651 min)
+2026-12-01 11:51:16 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:51:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 653 min)
+2026-12-01 11:53:16 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:53:16 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 655 min)
+2026-12-01 11:55:17 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:55:17 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 657 min)
+2026-12-01 11:57:18 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:57:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 659 min)
+2026-12-01 11:59:18 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 11:59:18 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 661 min)
+2026-12-01 12:01:19 INFO driver: books: 31 total, 6 OCR'd, 0 downloaded and to do, 25 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:01:19 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 664 min)
+2026-12-01 12:03:20 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:03:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 666 min)
+2026-12-01 12:05:20 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:05:20 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 668 min)
+2026-12-01 12:07:21 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:07:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 670 min)
+2026-12-01 12:09:21 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:09:21 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 672 min)
+2026-12-01 12:11:22 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:11:22 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 674 min)
+2026-12-01 12:13:23 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:13:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 676 min)
+2026-12-01 12:15:23 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:15:23 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 678 min)
+2026-12-01 12:17:24 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:17:24 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 680 min)
+2026-12-01 12:19:25 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:19:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 682 min)
+2026-12-01 12:21:25 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:21:25 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 684 min)
+2026-12-01 12:23:26 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:23:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 686 min)
+2026-12-01 12:25:26 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:25:26 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 688 min)
+2026-12-01 12:27:27 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:27:27 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 690 min)
+2026-12-01 12:29:28 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:29:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 692 min)
+2026-12-01 12:31:28 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:31:28 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 694 min)
+2026-12-01 12:33:29 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:33:29 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 696 min)
+2026-12-01 12:35:30 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:35:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 698 min)
+2026-12-01 12:37:30 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:37:30 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 700 min)
+2026-12-01 12:39:31 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:39:31 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 702 min)
+2026-12-01 12:41:32 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:41:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 704 min)
+2026-12-01 12:43:32 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:43:32 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 706 min)
+2026-12-01 12:45:33 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:45:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 708 min)
+2026-12-01 12:47:33 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:47:33 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 710 min)
+2026-12-01 12:49:34 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:49:34 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 712 min)
+2026-12-01 12:51:35 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:51:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 714 min)
+2026-12-01 12:53:35 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:53:35 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 716 min)
+2026-12-01 12:55:36 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:55:36 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 718 min)
+2026-12-01 12:57:37 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:57:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 720 min)
+2026-12-01 12:59:37 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 12:59:37 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 722 min)
+2026-12-01 13:01:38 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:01:38 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 724 min)
+2026-12-01 13:03:39 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:03:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 726 min)
+2026-12-01 13:05:39 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:05:39 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 728 min)
+2026-12-01 13:07:40 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:07:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 730 min)
+2026-12-01 13:09:40 INFO driver: books: 31 total, 5 OCR'd, 0 downloaded and to do, 26 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:09:40 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 732 min)
+2026-12-01 13:11:41 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:11:41 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 734 min)
+2026-12-01 13:13:42 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:13:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 736 min)
+2026-12-01 13:15:42 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:15:42 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 738 min)
+2026-12-01 13:17:43 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:17:43 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 740 min)
+2026-12-01 13:19:44 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:19:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 742 min)
+2026-12-01 13:21:44 INFO driver: books: 31 total, 4 OCR'd, 0 downloaded and to do, 27 still downloading/queued, 0 failed or not scheduled
+2026-12-01 13:21:44 INFO driver: nothing downloaded to OCR yet; waiting 120s (idle 744 min)
+2026-12-01 13:23:15 INFO driver: parishes ['tragoess', 'uebelbach', 'semriach', 'st-katharein-an-der-laming', 'deutschfeistritz', 'kapfenberg-st-oswald', 'graz-st-andrae-stadt', 'eichkoegl', 'kloech', 'deutsch-goritz', 'graz-don-bosco', 'graz-hl-schutzengel', 'graz-st-vinzenz', 'hall', 'mettersdorf', 'miesenbach', 'oberhaag', 'schoenberg-bei-niederwoelz', 'arzberg', 'donnersbachwald', 'frojach', 'gabersdorf', 'graz-kh-elisabethinen', 'modriach', 'predlitz', 'schoenberg-bei-knittelfeld', 'st-georgen-bei-obdach', 'st-margarethen-bei-lebring', 'st-martin-am-woellmissberg', 'st-veit-am-veitsberg', 'steirisch-lassnitz', 'zeutschach', 'bretstein', 'graz-kh-barmherzige-brueder', 'greith-bei-neumarkt', 'gutenberg-an-der-raabklamm', 'johnsbach', 'kleinfeistritz', 'muerzsteg', 'pichl-an-der-enns', 'poellau-bei-neumarkt', 'schoeder', 'seewiesen', 'selzthal', 'st-johann-am-tauern', 'st-pankrazen', 'st-peter-ob-judenburg', 'traboch', 'wiel', 'zeltweg', 'allerheiligen-bei-poels', 'allerheiligen-bei-wildon', 'breitenfeld-a-d-rittschein', 'edelschrott', 'frauenburg', 'gaal', 'gasen', 'glashuetten', 'grosssoelk', 'hainersdorf', 'kapfenstein', 'kleinsoelk', 'krakaudorf', 'kulm-in-der-ramsau', 'niederwoelz', 'noreia', 'osterwitz', 'palfau', 'perchau-am-sattel', 'rachau', 'scheiben', 'st-anna-am-lavantegg', 'st-anna-ob-schwanberg', 'st-johann-ob-hohenburg', 'st-josef-in-der-weststeiermark', 'st-magdalena-bei-hartberg', 'st-margarethen-bei-knittelfeld', 'st-ruprecht-ob-murau', 'st-wolfgang-bei-obdach', 'stiwoll', 'strallegg', 'tauplitz', 'teufenbach', 'tieschen', 'turrach', 'wald-am-schoberpass'] | non-index-only True | concurrency 28 | penalties 1.05 / 1.08
+2026-12-01 13:23:41 INFO driver: books: 325 total, 0 OCR'd, 319 downloaded and to do, 3 still downloading/queued, 3 failed or not scheduled
+2026-12-01 13:23:41 INFO driver: run tragoess books ['16725', '6527-TB-10', '16728', '16727']
+2026-12-01 14:13:44 INFO driver: finished tragoess books ['16725', '6527-TB-10', '16728', '16727'] in 50.1 min (exit 0)
+2026-12-01 14:14:10 INFO driver: books: 325 total, 4 OCR'd, 318 downloaded and to do, 0 still downloading/queued, 3 failed or not scheduled
+2026-12-01 14:14:10 INFO driver: run uebelbach books ['15920', '16466', '6540-TB-10', '16003', '16467', '8568', '16004']
+2026-12-01 16:05:32 INFO driver: finished uebelbach books ['15920', '16466', '6540-TB-10', '16003', '16467', '8568', '16004'] in 111.4 min (exit 0)
+2026-12-01 16:05:58 INFO driver: books: 325 total, 5 OCR'd, 311 downloaded and to do, 6 still downloading/queued, 3 failed or not scheduled
+2026-12-01 16:05:58 INFO driver: run semriach books ['16174', '16175', '6403-TB-18', '16179', '16178', '16180', '8602', '16182', '16181']

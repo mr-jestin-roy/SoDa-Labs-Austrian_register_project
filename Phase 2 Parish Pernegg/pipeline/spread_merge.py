@@ -1093,8 +1093,9 @@ def book_verdict(parish, out_dir, sig, info, found, qa):
         problems.append("raw manifest not available")
     if listed is None:
         problems.append("state db not available")
-    ok_labels = [m["label"] for m in man or [] if m.get("status") == "ok"]
-    source_missing = [m["label"] for m in man or [] if m.get("status") != "ok"]
+    # "exists" = already on disk from an earlier download session; it was downloaded, not missing
+    ok_labels = [m["label"] for m in man or [] if m.get("status") in ("ok", "exists")]
+    source_missing = [m["label"] for m in man or [] if m.get("status") not in ("ok", "exists")]
     if parish == "pernegg":
         source_missing += [x for x in KNOWN_MISSING.get(sig, [])
                            if not any(x in y or y in x for y in source_missing)]
