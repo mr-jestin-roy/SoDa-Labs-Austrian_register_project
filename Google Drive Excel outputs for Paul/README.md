@@ -14,8 +14,6 @@ OCR and surname-suggestion outputs for six parishes of the Diocese of Graz-Secka
 
 Page 269 ("Seite 264 (K)") of Pernegg book 12276 is missing on Matricula itself.
 
-**OCR only (no decision, surnames or spread Excel yet):** `semriach/`, `tragoess/`, `uebelbach/` hold the raw OCR HTML from the last hours of the Nectar reservation (ended 2 Dec 2026), before the GPU switched to finishing Ring 1.
-
 ## What is in each parish folder
 
 | Folder / file | What it holds |
